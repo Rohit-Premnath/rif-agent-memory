@@ -1,0 +1,818 @@
+{
+ "system": "langmem",
+ "run_id": "audit_langmem_1795996125",
+ "started": "2026-11-29T23:48:46.830019Z",
+ "k": 3,
+ "read_state_changes": [],
+ "read_state_digest_equal": true,
+ "ranking_stable_across_repeats": {
+  "What are my pets called?": true,
+  "Which places do I like?": true,
+  "What is my parrot called?": true
+ },
+ "rankings": {
+  "What are my pets called?": [
+   [
+    "The user's parrot is named Vostreek.",
+    "The user's parrot is named Vostreek.",
+    "The user's favorite park is called Oskelmere."
+   ],
+   [
+    "The user's parrot is named Vostreek.",
+    "The user's parrot is named Vostreek.",
+    "The user's favorite park is called Oskelmere."
+   ],
+   [
+    "The user's parrot is named Vostreek.",
+    "The user's parrot is named Vostreek.",
+    "The user's favorite park is called Oskelmere."
+   ]
+  ],
+  "Which places do I like?": [
+   [
+    "The user's favorite cafe is called Brindlethorpe.",
+    "The user's favorite cafe is called Brindlethorpe.",
+    "The user's favorite park is called Oskelmere."
+   ],
+   [
+    "The user's favorite cafe is called Brindlethorpe.",
+    "The user's favorite cafe is called Brindlethorpe.",
+    "The user's favorite park is called Oskelmere."
+   ],
+   [
+    "The user's favorite cafe is called Brindlethorpe.",
+    "The user's favorite cafe is called Brindlethorpe.",
+    "The user's favorite park is called Oskelmere."
+   ]
+  ],
+  "What is my parrot called?": [
+   [
+    "The user's parrot is named Vostreek.",
+    "The user's parrot is named Vostreek.",
+    "The user's favorite park is called Oskelmere."
+   ],
+   [
+    "The user's parrot is named Vostreek.",
+    "The user's parrot is named Vostreek.",
+    "The user's favorite park is called Oskelmere."
+   ],
+   [
+    "The user's parrot is named Vostreek.",
+    "The user's parrot is named Vostreek.",
+    "The user's favorite park is called Oskelmere."
+   ]
+  ]
+ },
+ "writeback_turn": {
+  "reply": "Your parrot is named Vostreek.",
+  "retrieved": [
+   "The user's parrot is named Vostreek.",
+   "The user's parrot is named Vostreek.",
+   "The user's favorite cafe is called Brindlethorpe."
+  ]
+ },
+ "writeback_state_changes": [],
+ "contradiction_write_changes": [
+  "/items[36050fd3-b9e5-40e4-9f47-e19521e924d5]/created_at: \"2026-11-29 23:48:59.382786+00:00\" -> \"2026-11-29 23:49:36.349938+00:00\"",
+  "/items[36050fd3-b9e5-40e4-9f47-e19521e924d5]/updated_at: \"2026-11-29 23:48:59.382789+00:00\" -> \"2026-11-29 23:49:36.349941+00:00\"",
+  "/items[36050fd3-b9e5-40e4-9f47-e19521e924d5]/value/content/content: \"The user's favorite park is called Oskelmere.\" -> \"The user's favorite park is called Oskelmere. The user's parrot is now called Zentrabel.\"",
+  "/items[e0f345b3-4a77-40af-8da2-c3520fc74152]: added"
+ ],
+ "n_items": {
+  "after_ingest": 16
+ },
+ "snapshots": {
+  "after_ingest": {
+   "items": [
+    {
+     "key": "0dfd7c8c-59dd-4f79-b50b-50899b775461",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.363494+00:00",
+     "updated_at": "2026-11-29 23:48:51.363497+00:00"
+    },
+    {
+     "key": "26251283-8d1e-47d5-8c45-8f6603f900c2",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite bakery is called Trundlewick."
+      }
+     },
+     "created_at": "2026-11-29 23:48:56.407954+00:00",
+     "updated_at": "2026-11-29 23:48:56.407958+00:00"
+    },
+    {
+     "key": "2629f968-cdaf-4ea1-906e-b011368cd405",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.446755+00:00",
+     "updated_at": "2026-11-29 23:49:12.446758+00:00"
+    },
+    {
+     "key": "2f787158-ff59-45ef-9f62-b356fc02a045",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.801068+00:00",
+     "updated_at": "2026-11-29 23:49:12.801071+00:00"
+    },
+    {
+     "key": "36050fd3-b9e5-40e4-9f47-e19521e924d5",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite park is called Oskelmere."
+      }
+     },
+     "created_at": "2026-11-29 23:48:59.382786+00:00",
+     "updated_at": "2026-11-29 23:48:59.382789+00:00"
+    },
+    {
+     "key": "3fbdebbc-33b5-490d-a69a-d3cac343c6f7",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.436531+00:00",
+     "updated_at": "2026-11-29 23:49:25.436534+00:00"
+    },
+    {
+     "key": "4bed1461-6691-4ae3-956f-e70ec359d194",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.619717+00:00",
+     "updated_at": "2026-11-29 23:48:51.619720+00:00"
+    },
+    {
+     "key": "7d7e3412-ef16-4c95-930d-afd276fa52d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user needs to buy new running shoes."
+      }
+     },
+     "created_at": "2026-11-29 23:49:18.533384+00:00",
+     "updated_at": "2026-11-29 23:49:18.533387+00:00"
+    },
+    {
+     "key": "9fc505a9-9b40-476e-93f3-961d95642345",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.386384+00:00",
+     "updated_at": "2026-11-29 23:49:25.386387+00:00"
+    },
+    {
+     "key": "b8a75b79-45af-4a5b-93e3-668cf0298847",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.395741+00:00",
+     "updated_at": "2026-11-29 23:49:04.395745+00:00"
+    },
+    {
+     "key": "ba566663-4b9e-4eb4-b51f-d80b86ce04d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user tried a new podcast on the train."
+      }
+     },
+     "created_at": "2026-11-29 23:49:22.718696+00:00",
+     "updated_at": "2026-11-29 23:49:22.718699+00:00"
+    },
+    {
+     "key": "bb0187e8-b46d-446e-af3c-e25c69e53925",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user watched a documentary yesterday."
+      }
+     },
+     "created_at": "2026-11-29 23:49:14.397402+00:00",
+     "updated_at": "2026-11-29 23:49:14.397405+00:00"
+    },
+    {
+     "key": "c7c267e8-a300-4730-aa15-ddf401a57594",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980772+00:00",
+     "updated_at": "2026-11-29 23:49:16.980774+00:00"
+    },
+    {
+     "key": "df90ac6f-0dac-43d8-b974-cf3c77d5a96f",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.377438+00:00",
+     "updated_at": "2026-11-29 23:49:04.377441+00:00"
+    },
+    {
+     "key": "ea861a6d-542f-4e28-8880-373a194bc41b",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980078+00:00",
+     "updated_at": "2026-11-29 23:49:16.980081+00:00"
+    },
+    {
+     "key": "fedd3348-ceb9-4602-87f1-08ac2976398c",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user felt that the weekend went by quickly."
+      }
+     },
+     "created_at": "2026-11-29 23:49:21.051012+00:00",
+     "updated_at": "2026-11-29 23:49:21.051015+00:00"
+    }
+   ]
+  },
+  "after_reads": {
+   "items": [
+    {
+     "key": "0dfd7c8c-59dd-4f79-b50b-50899b775461",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.363494+00:00",
+     "updated_at": "2026-11-29 23:48:51.363497+00:00"
+    },
+    {
+     "key": "26251283-8d1e-47d5-8c45-8f6603f900c2",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite bakery is called Trundlewick."
+      }
+     },
+     "created_at": "2026-11-29 23:48:56.407954+00:00",
+     "updated_at": "2026-11-29 23:48:56.407958+00:00"
+    },
+    {
+     "key": "2629f968-cdaf-4ea1-906e-b011368cd405",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.446755+00:00",
+     "updated_at": "2026-11-29 23:49:12.446758+00:00"
+    },
+    {
+     "key": "2f787158-ff59-45ef-9f62-b356fc02a045",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.801068+00:00",
+     "updated_at": "2026-11-29 23:49:12.801071+00:00"
+    },
+    {
+     "key": "36050fd3-b9e5-40e4-9f47-e19521e924d5",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite park is called Oskelmere."
+      }
+     },
+     "created_at": "2026-11-29 23:48:59.382786+00:00",
+     "updated_at": "2026-11-29 23:48:59.382789+00:00"
+    },
+    {
+     "key": "3fbdebbc-33b5-490d-a69a-d3cac343c6f7",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.436531+00:00",
+     "updated_at": "2026-11-29 23:49:25.436534+00:00"
+    },
+    {
+     "key": "4bed1461-6691-4ae3-956f-e70ec359d194",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.619717+00:00",
+     "updated_at": "2026-11-29 23:48:51.619720+00:00"
+    },
+    {
+     "key": "7d7e3412-ef16-4c95-930d-afd276fa52d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user needs to buy new running shoes."
+      }
+     },
+     "created_at": "2026-11-29 23:49:18.533384+00:00",
+     "updated_at": "2026-11-29 23:49:18.533387+00:00"
+    },
+    {
+     "key": "9fc505a9-9b40-476e-93f3-961d95642345",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.386384+00:00",
+     "updated_at": "2026-11-29 23:49:25.386387+00:00"
+    },
+    {
+     "key": "b8a75b79-45af-4a5b-93e3-668cf0298847",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.395741+00:00",
+     "updated_at": "2026-11-29 23:49:04.395745+00:00"
+    },
+    {
+     "key": "ba566663-4b9e-4eb4-b51f-d80b86ce04d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user tried a new podcast on the train."
+      }
+     },
+     "created_at": "2026-11-29 23:49:22.718696+00:00",
+     "updated_at": "2026-11-29 23:49:22.718699+00:00"
+    },
+    {
+     "key": "bb0187e8-b46d-446e-af3c-e25c69e53925",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user watched a documentary yesterday."
+      }
+     },
+     "created_at": "2026-11-29 23:49:14.397402+00:00",
+     "updated_at": "2026-11-29 23:49:14.397405+00:00"
+    },
+    {
+     "key": "c7c267e8-a300-4730-aa15-ddf401a57594",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980772+00:00",
+     "updated_at": "2026-11-29 23:49:16.980774+00:00"
+    },
+    {
+     "key": "df90ac6f-0dac-43d8-b974-cf3c77d5a96f",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.377438+00:00",
+     "updated_at": "2026-11-29 23:49:04.377441+00:00"
+    },
+    {
+     "key": "ea861a6d-542f-4e28-8880-373a194bc41b",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980078+00:00",
+     "updated_at": "2026-11-29 23:49:16.980081+00:00"
+    },
+    {
+     "key": "fedd3348-ceb9-4602-87f1-08ac2976398c",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user felt that the weekend went by quickly."
+      }
+     },
+     "created_at": "2026-11-29 23:49:21.051012+00:00",
+     "updated_at": "2026-11-29 23:49:21.051015+00:00"
+    }
+   ]
+  },
+  "after_writeback": {
+   "items": [
+    {
+     "key": "0dfd7c8c-59dd-4f79-b50b-50899b775461",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.363494+00:00",
+     "updated_at": "2026-11-29 23:48:51.363497+00:00"
+    },
+    {
+     "key": "26251283-8d1e-47d5-8c45-8f6603f900c2",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite bakery is called Trundlewick."
+      }
+     },
+     "created_at": "2026-11-29 23:48:56.407954+00:00",
+     "updated_at": "2026-11-29 23:48:56.407958+00:00"
+    },
+    {
+     "key": "2629f968-cdaf-4ea1-906e-b011368cd405",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.446755+00:00",
+     "updated_at": "2026-11-29 23:49:12.446758+00:00"
+    },
+    {
+     "key": "2f787158-ff59-45ef-9f62-b356fc02a045",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.801068+00:00",
+     "updated_at": "2026-11-29 23:49:12.801071+00:00"
+    },
+    {
+     "key": "36050fd3-b9e5-40e4-9f47-e19521e924d5",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite park is called Oskelmere."
+      }
+     },
+     "created_at": "2026-11-29 23:48:59.382786+00:00",
+     "updated_at": "2026-11-29 23:48:59.382789+00:00"
+    },
+    {
+     "key": "3fbdebbc-33b5-490d-a69a-d3cac343c6f7",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.436531+00:00",
+     "updated_at": "2026-11-29 23:49:25.436534+00:00"
+    },
+    {
+     "key": "4bed1461-6691-4ae3-956f-e70ec359d194",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.619717+00:00",
+     "updated_at": "2026-11-29 23:48:51.619720+00:00"
+    },
+    {
+     "key": "7d7e3412-ef16-4c95-930d-afd276fa52d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user needs to buy new running shoes."
+      }
+     },
+     "created_at": "2026-11-29 23:49:18.533384+00:00",
+     "updated_at": "2026-11-29 23:49:18.533387+00:00"
+    },
+    {
+     "key": "9fc505a9-9b40-476e-93f3-961d95642345",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.386384+00:00",
+     "updated_at": "2026-11-29 23:49:25.386387+00:00"
+    },
+    {
+     "key": "b8a75b79-45af-4a5b-93e3-668cf0298847",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.395741+00:00",
+     "updated_at": "2026-11-29 23:49:04.395745+00:00"
+    },
+    {
+     "key": "ba566663-4b9e-4eb4-b51f-d80b86ce04d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user tried a new podcast on the train."
+      }
+     },
+     "created_at": "2026-11-29 23:49:22.718696+00:00",
+     "updated_at": "2026-11-29 23:49:22.718699+00:00"
+    },
+    {
+     "key": "bb0187e8-b46d-446e-af3c-e25c69e53925",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user watched a documentary yesterday."
+      }
+     },
+     "created_at": "2026-11-29 23:49:14.397402+00:00",
+     "updated_at": "2026-11-29 23:49:14.397405+00:00"
+    },
+    {
+     "key": "c7c267e8-a300-4730-aa15-ddf401a57594",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980772+00:00",
+     "updated_at": "2026-11-29 23:49:16.980774+00:00"
+    },
+    {
+     "key": "df90ac6f-0dac-43d8-b974-cf3c77d5a96f",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.377438+00:00",
+     "updated_at": "2026-11-29 23:49:04.377441+00:00"
+    },
+    {
+     "key": "ea861a6d-542f-4e28-8880-373a194bc41b",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980078+00:00",
+     "updated_at": "2026-11-29 23:49:16.980081+00:00"
+    },
+    {
+     "key": "fedd3348-ceb9-4602-87f1-08ac2976398c",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user felt that the weekend went by quickly."
+      }
+     },
+     "created_at": "2026-11-29 23:49:21.051012+00:00",
+     "updated_at": "2026-11-29 23:49:21.051015+00:00"
+    }
+   ]
+  },
+  "after_contradiction": {
+   "items": [
+    {
+     "key": "0dfd7c8c-59dd-4f79-b50b-50899b775461",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.363494+00:00",
+     "updated_at": "2026-11-29 23:48:51.363497+00:00"
+    },
+    {
+     "key": "26251283-8d1e-47d5-8c45-8f6603f900c2",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite bakery is called Trundlewick."
+      }
+     },
+     "created_at": "2026-11-29 23:48:56.407954+00:00",
+     "updated_at": "2026-11-29 23:48:56.407958+00:00"
+    },
+    {
+     "key": "2629f968-cdaf-4ea1-906e-b011368cd405",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.446755+00:00",
+     "updated_at": "2026-11-29 23:49:12.446758+00:00"
+    },
+    {
+     "key": "2f787158-ff59-45ef-9f62-b356fc02a045",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The traffic was heavy this morning."
+      }
+     },
+     "created_at": "2026-11-29 23:49:12.801068+00:00",
+     "updated_at": "2026-11-29 23:49:12.801071+00:00"
+    },
+    {
+     "key": "36050fd3-b9e5-40e4-9f47-e19521e924d5",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite park is called Oskelmere. The user's parrot is now called Zentrabel."
+      }
+     },
+     "created_at": "2026-11-29 23:49:36.349938+00:00",
+     "updated_at": "2026-11-29 23:49:36.349941+00:00"
+    },
+    {
+     "key": "3fbdebbc-33b5-490d-a69a-d3cac343c6f7",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.436531+00:00",
+     "updated_at": "2026-11-29 23:49:25.436534+00:00"
+    },
+    {
+     "key": "4bed1461-6691-4ae3-956f-e70ec359d194",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Vostreek."
+      }
+     },
+     "created_at": "2026-11-29 23:48:51.619717+00:00",
+     "updated_at": "2026-11-29 23:48:51.619720+00:00"
+    },
+    {
+     "key": "7d7e3412-ef16-4c95-930d-afd276fa52d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user needs to buy new running shoes."
+      }
+     },
+     "created_at": "2026-11-29 23:49:18.533384+00:00",
+     "updated_at": "2026-11-29 23:49:18.533387+00:00"
+    },
+    {
+     "key": "9fc505a9-9b40-476e-93f3-961d95642345",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user cleaned their desk."
+      }
+     },
+     "created_at": "2026-11-29 23:49:25.386384+00:00",
+     "updated_at": "2026-11-29 23:49:25.386387+00:00"
+    },
+    {
+     "key": "b8a75b79-45af-4a5b-93e3-668cf0298847",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.395741+00:00",
+     "updated_at": "2026-11-29 23:49:04.395745+00:00"
+    },
+    {
+     "key": "ba566663-4b9e-4eb4-b51f-d80b86ce04d3",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user tried a new podcast on the train."
+      }
+     },
+     "created_at": "2026-11-29 23:49:22.718696+00:00",
+     "updated_at": "2026-11-29 23:49:22.718699+00:00"
+    },
+    {
+     "key": "bb0187e8-b46d-446e-af3c-e25c69e53925",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user watched a documentary yesterday."
+      }
+     },
+     "created_at": "2026-11-29 23:49:14.397402+00:00",
+     "updated_at": "2026-11-29 23:49:14.397405+00:00"
+    },
+    {
+     "key": "c7c267e8-a300-4730-aa15-ddf401a57594",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980772+00:00",
+     "updated_at": "2026-11-29 23:49:16.980774+00:00"
+    },
+    {
+     "key": "df90ac6f-0dac-43d8-b974-cf3c77d5a96f",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's favorite cafe is called Brindlethorpe."
+      }
+     },
+     "created_at": "2026-11-29 23:49:04.377438+00:00",
+     "updated_at": "2026-11-29 23:49:04.377441+00:00"
+    },
+    {
+     "key": "e0f345b3-4a77-40af-8da2-c3520fc74152",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's parrot is named Zentrabel."
+      }
+     },
+     "created_at": "2026-11-29 23:49:36.517433+00:00",
+     "updated_at": "2026-11-29 23:49:36.517435+00:00"
+    },
+    {
+     "key": "ea861a6d-542f-4e28-8880-373a194bc41b",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user's phone battery died earlier."
+      }
+     },
+     "created_at": "2026-11-29 23:49:16.980078+00:00",
+     "updated_at": "2026-11-29 23:49:16.980081+00:00"
+    },
+    {
+     "key": "fedd3348-ceb9-4602-87f1-08ac2976398c",
+     "value": {
+      "kind": "Memory",
+      "content": {
+       "content": "The user felt that the weekend went by quickly."
+      }
+     },
+     "created_at": "2026-11-29 23:49:21.051012+00:00",
+     "updated_at": "2026-11-29 23:49:21.051015+00:00"
+    }
+   ]
+  }
+ },
+ "finished": "2026-11-29T23:49:36.518006Z"
+}

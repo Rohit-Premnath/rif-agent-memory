@@ -1,0 +1,141 @@
+[
+  {
+    "ts": "2026-11-29T23:39:35.370059Z",
+    "method": "GET",
+    "path": "/v1/ping/",
+    "params": null,
+    "json": null,
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "org_id": "org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE",
+      "project_id": "proj_hZNifftTjtS0eZZEqoyAmEN9eKVVIuPB6Hd79Anv",
+      "user_email": "<redacted-email>"
+    }
+  },
+  {
+    "ts": "2026-11-29T23:39:35.510258Z",
+    "method": "GET",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/",
+    "params": null,
+    "json": null,
+    "status": 200,
+    "body": [
+      {
+        "project_id": "proj_hZNifftTjtS0eZZEqoyAmEN9eKVVIuPB6Hd79Anv",
+        "name": "default-project",
+        "description": "",
+        "created_at": "2026-11-29T13:14:57.283594-08:00",
+        "updated_at": "2026-11-29T13:14:57.283605-08:00",
+        "members": [
+          {
+            "username": "rohit705",
+            "role": "OWNER",
+            "email": "<redacted-email>"
+          }
+        ],
+        "usecase": null,
+        "memory_depth": "1",
+        "inclusion_prompt": null,
+        "exclusion_prompt": null,
+        "custom_categories": null,
+        "custom_instructions": null,
+        "agent_custom_instructions": null,
+        "update_custom_instructions": null,
+        "summary_custom_instructions": null,
+        "summary_batch_size": 15,
+        "summary_max_tokens": null,
+        "expiration_date": null,
+        "enable_graph": false,
+        "multilingual": false,
+        "version": "v1",
+        "is_default": true,
+        "active_prompt_profile": null,
+        "decay": false,
+        "user_role": "OWNER"
+      }
+    ]
+  },
+  {
+    "ts": "2026-11-29T23:39:35.734932Z",
+    "method": "POST",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/",
+    "params": null,
+    "json": {
+      "name": "rif-pilot-decay-off",
+      "description": "RIF pilot (Phase 0 setup)"
+    },
+    "status": 200,
+    "body": {
+      "message": "Project created successfully.",
+      "project_id": "proj_7RwlqOnNvuxdGRPfM6m0PhW02JO5QCuUfwdkW0IV"
+    }
+  },
+  {
+    "ts": "2026-11-29T23:39:35.913930Z",
+    "method": "PATCH",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/proj_7RwlqOnNvuxdGRPfM6m0PhW02JO5QCuUfwdkW0IV/",
+    "params": null,
+    "json": {
+      "decay": false
+    },
+    "status": 200,
+    "body": {
+      "message": "Updated decay"
+    }
+  },
+  {
+    "ts": "2026-11-29T23:39:36.069527Z",
+    "method": "GET",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/proj_7RwlqOnNvuxdGRPfM6m0PhW02JO5QCuUfwdkW0IV/",
+    "params": {
+      "fields": "decay"
+    },
+    "json": null,
+    "status": 200,
+    "body": {
+      "decay": false
+    }
+  },
+  {
+    "ts": "2026-11-29T23:39:36.242219Z",
+    "method": "POST",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/",
+    "params": null,
+    "json": {
+      "name": "rif-pilot-decay-on",
+      "description": "RIF pilot (Phase 0 setup)"
+    },
+    "status": 200,
+    "body": {
+      "message": "Project created successfully.",
+      "project_id": "proj_i2InFMSS5QVgn4Jxjec8WcVV2fPXbCvsHXUrkbtz"
+    }
+  },
+  {
+    "ts": "2026-11-29T23:39:36.410853Z",
+    "method": "PATCH",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/proj_i2InFMSS5QVgn4Jxjec8WcVV2fPXbCvsHXUrkbtz/",
+    "params": null,
+    "json": {
+      "decay": true
+    },
+    "status": 200,
+    "body": {
+      "message": "Updated decay"
+    }
+  },
+  {
+    "ts": "2026-11-29T23:39:36.564276Z",
+    "method": "GET",
+    "path": "/api/v1/orgs/organizations/org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE/projects/proj_i2InFMSS5QVgn4Jxjec8WcVV2fPXbCvsHXUrkbtz/",
+    "params": {
+      "fields": "decay"
+    },
+    "json": null,
+    "status": 200,
+    "body": {
+      "decay": true
+    }
+  }
+]

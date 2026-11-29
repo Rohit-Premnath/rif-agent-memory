@@ -1,0 +1,15 @@
+{
+  "org_id": "org_2LI2waQhr5DpwmLebJmHDyes0d9eZqZCwUJz3cyE",
+  "projects": {
+    "rif-pilot-decay-off": {
+      "project_id": "proj_7RwlqOnNvuxdGRPfM6m0PhW02JO5QCuUfwdkW0IV",
+      "decay_requested": false,
+      "decay_readback": false
+    },
+    "rif-pilot-decay-on": {
+      "project_id": "proj_i2InFMSS5QVgn4Jxjec8WcVV2fPXbCvsHXUrkbtz",
+      "decay_requested": true,
+      "decay_readback": true
+    }
+  }
+}

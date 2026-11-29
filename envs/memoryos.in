@@ -1,0 +1,10 @@
+# MemoryOS from source (BAI-LAB/MemoryOS@587ed7755c7aed179965792830ff1b5ad9a6fa92, memoryos-pypi/ on sys.path).
+# Attempt 1 (memoryos-pro==0.1.0 from PyPI) failed: it requires faiss-gpu, which has no cp311 wheel.
+numpy==1.26.4
+sentence-transformers==5.0.0
+transformers>=4.51.0
+faiss-cpu==1.9.0
+httpx[socks]
+openai==2.37.0
+python-dotenv
+regex
