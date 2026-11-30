@@ -1,0 +1,14 @@
+{
+ "queries": 160,
+ "same_order": 147,
+ "same_set": 158,
+ "near_tie_swaps_only": 158,
+ "max_abs_score_diff": 0.0028014008562196047,
+ "openai": {
+  "openai_calls": 18,
+  "openai_cost_usd": 9.911999999999999e-05,
+  "unpriced_openai_calls": 0,
+  "mem0_calls": 0,
+  "mem0_search_calls": 0
+ }
+}
