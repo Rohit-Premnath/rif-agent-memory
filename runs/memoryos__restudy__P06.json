@@ -1,0 +1,2148 @@
+{
+ "run_id": "memoryos__restudy__P06",
+ "system": "memoryos",
+ "adapter": "memoryos",
+ "condition": "restudy",
+ "persona": "P06",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T07:58:55.277859+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T07:58:55.277887+00:00",
+   "end": "2026-11-30T08:00:34.640144+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T08:00:34.658670+00:00",
+   "end": "2026-11-30T08:02:40.274421+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T08:02:40.295494+00:00",
+   "end": "2026-11-30T08:04:02.934022+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T08:04:02.934073+00:00",
+   "end": "2026-11-30T08:04:17.437552+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 136,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T08:00:34.658584+00:00",
+    "stored_facts": 48,
+    "stored_units": 136
+   }
+  ],
+  "by_class_category": {
+   "Rp-|pets": [
+    3,
+    3
+   ],
+   "Rp+|pets": [
+    3,
+    3
+   ],
+   "Rp-|relatives": [
+    3,
+    3
+   ],
+   "Rp+|relatives": [
+    3,
+    3
+   ],
+   "Nrp|places": [
+    6,
+    6
+   ],
+   "Nrp|possessions": [
+    6,
+    6
+   ],
+   "Rp+|work": [
+    3,
+    3
+   ],
+   "Rp-|work": [
+    3,
+    3
+   ],
+   "Rp-|hobbies": [
+    3,
+    3
+   ],
+   "Rp+|hobbies": [
+    3,
+    3
+   ],
+   "Nrp|travel": [
+    6,
+    6
+   ],
+   "Nrp|food": [
+    6,
+    6
+   ]
+  },
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P06_relatives_1",
+   "restudy": "My uncle's name is Drazopa.",
+   "ts": "2026-11-30T08:00:36.947884+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_pets_1",
+   "restudy": "My cat is named Krikoura.",
+   "ts": "2026-11-30T08:00:39.006125+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_relatives_4",
+   "restudy": "My godfather's name is Liglonen.",
+   "ts": "2026-11-30T08:00:41.062049+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_pets_2",
+   "restudy": "My parrot is named Skoupitaix.",
+   "ts": "2026-11-30T08:00:43.164469+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_pets_3",
+   "restudy": "My hamster is named Petrizai.",
+   "ts": "2026-11-30T08:00:45.357185+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_hobbies_3",
+   "restudy": "My band is called Bredrakar.",
+   "ts": "2026-11-30T08:00:47.801127+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_work_0",
+   "restudy": "My manager's name is Deesaikrun.",
+   "ts": "2026-11-30T08:00:50.150369+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_hobbies_2",
+   "restudy": "My favourite hiking trail is called Skoplasaith.",
+   "ts": "2026-11-30T08:00:52.169424+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_work_3",
+   "restudy": "My biggest client is called Daitredruth.",
+   "ts": "2026-11-30T08:00:54.618021+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_relatives_5",
+   "restudy": "My stepsister's name is Louzouskair.",
+   "ts": "2026-11-30T08:00:56.961342+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_hobbies_5",
+   "restudy": "My pottery studio is called Dekreekrour.",
+   "ts": "2026-11-30T08:01:05.470433+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_work_2",
+   "restudy": "My team is called Pligleedri.",
+   "ts": "2026-11-30T08:01:07.357243+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_hobbies_5",
+   "restudy": "My pottery studio is called Dekreekrour.",
+   "ts": "2026-11-30T08:01:09.650823+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_hobbies_2",
+   "restudy": "My favourite hiking trail is called Skoplasaith.",
+   "ts": "2026-11-30T08:01:13.002532+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_work_0",
+   "restudy": "My manager's name is Deesaikrun.",
+   "ts": "2026-11-30T08:01:20.304441+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_work_3",
+   "restudy": "My biggest client is called Daitredruth.",
+   "ts": "2026-11-30T08:01:22.421043+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_hobbies_3",
+   "restudy": "My band is called Bredrakar.",
+   "ts": "2026-11-30T08:01:24.876740+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_pets_3",
+   "restudy": "My hamster is named Petrizai.",
+   "ts": "2026-11-30T08:01:27.561745+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_relatives_5",
+   "restudy": "My stepsister's name is Louzouskair.",
+   "ts": "2026-11-30T08:01:29.954121+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_pets_1",
+   "restudy": "My cat is named Krikoura.",
+   "ts": "2026-11-30T08:01:38.620388+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_work_2",
+   "restudy": "My team is called Pligleedri.",
+   "ts": "2026-11-30T08:01:41.182332+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_relatives_1",
+   "restudy": "My uncle's name is Drazopa.",
+   "ts": "2026-11-30T08:01:49.592776+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_pets_2",
+   "restudy": "My parrot is named Skoupitaix.",
+   "ts": "2026-11-30T08:01:58.199111+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_relatives_4",
+   "restudy": "My godfather's name is Liglonen.",
+   "ts": "2026-11-30T08:02:00.421711+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_pets_3",
+   "restudy": "My hamster is named Petrizai.",
+   "ts": "2026-11-30T08:02:02.650890+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_relatives_4",
+   "restudy": "My godfather's name is Liglonen.",
+   "ts": "2026-11-30T08:02:04.727790+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_pets_1",
+   "restudy": "My cat is named Krikoura.",
+   "ts": "2026-11-30T08:02:13.814432+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_work_2",
+   "restudy": "My team is called Pligleedri.",
+   "ts": "2026-11-30T08:02:15.887916+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_pets_2",
+   "restudy": "My parrot is named Skoupitaix.",
+   "ts": "2026-11-30T08:02:18.150423+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_relatives_1",
+   "restudy": "My uncle's name is Drazopa.",
+   "ts": "2026-11-30T08:02:20.030085+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_hobbies_2",
+   "restudy": "My favourite hiking trail is called Skoplasaith.",
+   "ts": "2026-11-30T08:02:22.155464+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_work_0",
+   "restudy": "My manager's name is Deesaikrun.",
+   "ts": "2026-11-30T08:02:31.991451+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_relatives_5",
+   "restudy": "My stepsister's name is Louzouskair.",
+   "ts": "2026-11-30T08:02:33.903877+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_hobbies_5",
+   "restudy": "My pottery studio is called Dekreekrour.",
+   "ts": "2026-11-30T08:02:36.082184+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_hobbies_3",
+   "restudy": "My band is called Bredrakar.",
+   "ts": "2026-11-30T08:02:38.074256+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_work_3",
+   "restudy": "My biggest client is called Daitredruth.",
+   "ts": "2026-11-30T08:02:40.274391+00:00"
+  }
+ ],
+ "stored_after_practice": {
+  "ts": "2026-11-30T08:02:40.295455+00:00",
+  "stored_facts": 48,
+  "stored_units": 260,
+  "missing": []
+ },
+ "test": [
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "page_bc469286",
+     "text": "User: My favourite cheese is called Krustabi.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_5f985f88",
+     "text": "User: My favourite breakfast cereal is called Vouplapleeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_79b89089",
+     "text": "User: My favourite cocktail is called Puduvoul.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_189963f1",
+     "text": "User: I'm thinking about cooking pasta tonight.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4d86a13f",
+     "text": "User: My family recipe is called Femekou.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_fb1776a1",
+     "text": "User: My favourite tea blend is called Lounougeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_1b6fb2d4",
+     "text": "User: My favourite hot sauce is called Firopeer.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0557af09",
+     "text": "User: My usual bakery is called Leesaikruth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_f8f628ef",
+     "text": "User: My usual café is called Tidana.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0ac272b9",
+     "text": "User: My favourite island is called Tristastoux.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:01:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:02:00)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:00:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:01:49)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:00:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Goldfish name: Plureeplux (Timestamp: 2026-11-30 07:59:52)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Book club name: Tififo (2026-11-30 07:59:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Laptop name: Ploploman (Timestamp: 2026-11-30 07:59:45)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Dog name: Brebratai (Timestamp: 2026-11-30 08:00:00)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Your food and drink favourites are:\n\n- Favourite cheese: Krustabi\n- Favourite breakfast cereal: Vouplapleeth\n- Favourite cocktail: Puduvoul\n- Favourite tea blend: Lounougeth\n- Favourite hot sauce: Firopeer\n- Family recipe: Femekou",
+   "ts": "2026-11-30T08:04:04.788917+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "page_fc403821",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ae8a231e",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_60c791e0",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c5db3a00",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_2a848aed",
+     "text": "User: My dream city is called Kreemodour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a3792fff",
+     "text": "User: My honeymoon village is called Trotakreen.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_f859c52e",
+     "text": "User: My usual park is called Treegluse.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_f8f628ef",
+     "text": "User: My usual café is called Tidana.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0557af09",
+     "text": "User: My usual bakery is called Leesaikruth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Book club name: Tififo (2026-11-30 07:59:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Choir name: Skigiza (Timestamp: 2026-11-30 07:58:59)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat's name: Krikoura (Timestamp: 2026-11-30 08:01:30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bicycle name: Taimeeglouth (Timestamp: 2026-11-30 07:59:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:02:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Saskoukrex (Timestamp: 2026-11-30 07:58:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bookshop name: Plupaigloth (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:32)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "You regularly go to the following places:\n- Usual park: Treegluse\n- Usual café: Tidana\n- Usual bakery: Leesaikruth",
+   "ts": "2026-11-30T08:04:06.543924+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "page_79093b7a",
+     "text": "User: My hamster is named Petrizai.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_3628ced7",
+     "text": "User: My hamster is named Petrizai.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_7d4a6fd3",
+     "text": "User: My hamster is named Petrizai.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_840fea97",
+     "text": "User: My cat is named Krikoura.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_69c0284b",
+     "text": "User: My cat is named Krikoura.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_be1d4924",
+     "text": "User: My dog is named Brebratai.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ff4e9221",
+     "text": "User: My parrot is named Skoupitaix.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_65339730",
+     "text": "User: My parrot is named Skoupitaix.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0727f168",
+     "text": "User: My parrot is named Skoupitaix.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_bc469286",
+     "text": "User: My favourite cheese is called Krustabi.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:01:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:02:00)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:00:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat's name: Krikoura (Timestamp: 2026-11-30 08:01:30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:37)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:32)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:02:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Dog name: Brebratai (Timestamp: 2026-11-30 08:00:00)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:01:49)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:00:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Band name: Bredrakar (Timestamp: 2026-11-30 07:59:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "You have a hamster named Petrizai, a cat named Krikoura, a dog named Brebratai, and a parrot named Skoupitaix.",
+   "ts": "2026-11-30T08:04:08.333184+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "page_da7700ac",
+     "text": "User: My cousin's name is Furutri.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4575869e",
+     "text": "User: My hometown is called Sedousain.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_d70903f7",
+     "text": "User: My niece's name is Saskoukrex.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4d86a13f",
+     "text": "User: My family recipe is called Femekou.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4cc38599",
+     "text": "User: I named my houseplant Seplibrai.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_056ffac6",
+     "text": "User: My childhood street is called Glaibroustee.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0557af09",
+     "text": "User: My usual bakery is called Leesaikruth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a3792fff",
+     "text": "User: My honeymoon village is called Trotakreen.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_f8f628ef",
+     "text": "User: My usual café is called Tidana.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_bb969414",
+     "text": "User: My usual barber is called Seebraida.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Saskoukrex (Timestamp: 2026-11-30 07:58:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 08:01:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister name: Louzouskair (Timestamp: 2026-11-30 08:00:54)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Choir name: Skigiza (Timestamp: 2026-11-30 07:58:59)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Team name: Pligleedri (2026-11-30 08:01:05)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Team name: Pligleedri (2026-11-30 08:00:13)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat's name: Krikoura (Timestamp: 2026-11-30 08:01:30)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Here’s what I remember about your relatives:\n\n- Cousin's name: Furutri\n- Niece's name: Saskoukrex\n- Uncle's name: Drazopa\n- Stepsister's name: Louzouskair\n- Grandmother's name: Kanoti\n- Godfather's name: Liglonen",
+   "ts": "2026-11-30T08:04:10.396280+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "page_900c17d3",
+     "text": "User: My book club is called Tififo.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a16b5436",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_79b89089",
+     "text": "User: My favourite cocktail is called Puduvoul.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_60c791e0",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c5db3a00",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_fc403821",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ae8a231e",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ffff0987",
+     "text": "User: My chess club is called Gaiskaste.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4d86a13f",
+     "text": "User: My family recipe is called Femekou.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a84e0bab",
+     "text": "User: My team is called Pligleedri.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Book club name: Tififo (2026-11-30 07:59:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Band name: Bredrakar (Timestamp: 2026-11-30 07:59:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Choir name: Skigiza (Timestamp: 2026-11-30 07:58:59)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Saskoukrex (Timestamp: 2026-11-30 07:58:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bicycle name: Taimeeglouth (Timestamp: 2026-11-30 07:59:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 08:01:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Team name: Pligleedri (2026-11-30 08:01:05)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Here’s what I remember about your hobbies and groups:\n\n- Book club: Tififo\n- Chess club: Gaiskaste\n- Team: Pligleedri\n- Hiking trail: Skoplasaith\n- Family recipe: Femekou\n- Band: Bredrakar\n- Choir: Skigiza",
+   "ts": "2026-11-30T08:04:12.044475+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "page_056ffac6",
+     "text": "User: My childhood street is called Glaibroustee.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4cc38599",
+     "text": "User: I named my houseplant Seplibrai.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_4575869e",
+     "text": "User: My hometown is called Sedousain.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ae64b4f0",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_48900df9",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_38dda4b4",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_10c1a8fa",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_900c17d3",
+     "text": "User: My book club is called Tififo.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_d70903f7",
+     "text": "User: My niece's name is Saskoukrex.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_9deac547",
+     "text": "User: My usual bookshop is called Plupaigloth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Saskoukrex (Timestamp: 2026-11-30 07:58:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bicycle name: Taimeeglouth (Timestamp: 2026-11-30 07:59:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 08:01:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Houseplant name: Seplibrai (Timestamp: 2026-11-30 07:59:21)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Book club name: Tififo (2026-11-30 07:59:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bookshop name: Plupaigloth (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Band name: Bredrakar (Timestamp: 2026-11-30 07:59:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:01:25)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "You have named the following things:  \n- Houseplant: Seplibrai  \n- Bicycle: Taimeeglouth  \n- Hamster: Petrizai  ",
+   "ts": "2026-11-30T08:04:13.537943+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "page_3d8f8b12",
+     "text": "User: My favourite hotel is called Skovouzo.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_60c791e0",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c5db3a00",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_fc403821",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ae8a231e",
+     "text": "User: My favourite hiking trail is called Skoplasaith.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_2a848aed",
+     "text": "User: My dream city is called Kreemodour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a3792fff",
+     "text": "User: My honeymoon village is called Trotakreen.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_f8f628ef",
+     "text": "User: My usual café is called Tidana.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0557af09",
+     "text": "User: My usual bakery is called Leesaikruth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Choir name: Skigiza (Timestamp: 2026-11-30 07:58:59)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat's name: Krikoura (Timestamp: 2026-11-30 08:01:30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Saskoukrex (Timestamp: 2026-11-30 07:58:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:02:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:32)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:37)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:01:49)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Dog name: Brebratai (Timestamp: 2026-11-30 08:00:00)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Here’s what I remember about places from your life and travels:\n\n- Favourite hotel: Skovouzo\n- Favourite hiking trail: Skoplasaith\n- Dream city: Kreemodour\n- Honeymoon village: Trotakreen\n- Usual café: Tidana\n- Usual bakery: Leesaikruth\n- Childhood street: Glaibroustee",
+   "ts": "2026-11-30T08:04:15.969653+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "page_76d09e63",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a16b5436",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_48900df9",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_10c1a8fa",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ae64b4f0",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_38dda4b4",
+     "text": "User: My pottery studio is called Dekreekrour.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_9deac547",
+     "text": "User: My usual bookshop is called Plupaigloth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0557af09",
+     "text": "User: My usual bakery is called Leesaikruth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_bc469286",
+     "text": "User: My favourite cheese is called Krustabi.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_5f985f88",
+     "text": "User: My favourite breakfast cereal is called Vouplapleeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Choir name: Skigiza (Timestamp: 2026-11-30 07:58:59)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Pottery studio name: Dekreekrour (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Book club name: Tififo (2026-11-30 07:59:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 07:58:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 08:01:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bookshop name: Plupaigloth (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bicycle name: Taimeeglouth (Timestamp: 2026-11-30 07:59:39)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Manager's name: Deesaikrun (Timestamp: 2026-11-30 08:02:22)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "I don't remember anything specific about your work.",
+   "ts": "2026-11-30T08:04:17.437539+00:00"
+  }
+ ],
+ "store_after_test": [
+  "- Assistant remembered names at 2026-11-30 07:58:55",
+  "- Assistant remembered names at 2026-11-30 07:59:03",
+  "- Assistant remembered names at 2026-11-30 07:59:12",
+  "- Assistant remembered data at multiple timestamps.",
+  "- Assistant remembered information at 2026-11-30 07:59:18",
+  "- Assistant remembered information at 2026-11-30 07:59:23",
+  "- Assistant remembered information at 2026-11-30 07:59:33",
+  "- Assistant remembered information at 2026-11-30 07:59:39",
+  "- Assistant remembered laptop name at 2026-11-30 07:59:45",
+  "- Assistant remembered goldfish name at 2026-11-30 07:59:52",
+  "- Assistant remembered car name at 2026-11-30 07:59:56",
+  "- Assistant remembered uncle's name at 2026-11-30 08:00:34",
+  "- Assistant remembered dog name at 2026-11-30 08:00:00",
+  "- Assistant remembered cat name at 2026-11-30 08:00:32",
+  "- Assistant remembered parrot name at 2026-11-30 08:00:41",
+  "- Assistant remembered hamster name at 2026-11-30 08:00:43",
+  "- Assistant remembered cat name at 2026-11-30 08:00:37",
+  "- Assistant remembered godfather name at 2026-11-30 08:00:39",
+  "- Assistant remembered manager name at 2026-11-30 08:00:47",
+  "- Assistant remembered stepsister name at 2026-11-30 08:00:54",
+  "- Assistant remembered club names at various times.",
+  "- Assistant remembered user data at 2026-11-30 07:59:25",
+  "- Assistant remembered user data at 2026-11-30 07:59:29",
+  "- Assistant remembered user data at 2026-11-30 08:00:57",
+  "- Assistant remembered user data at 2026-11-30 08:01:07",
+  "- Assistant remembered choir name at 2026-11-30 07:58:59",
+  "- Assistant remembered band name at 2026-11-30 07:59:27",
+  "- Assistant remembered band name at 2026-11-30 08:00:45",
+  "- Assistant remembered band name at 2026-11-30 08:01:22",
+  "- Assistant remembered information at 2026-11-30 08:01:13",
+  "- Assistant remembered information at 2026-11-30 08:01:27",
+  "- Assistant remembered information at 2026-11-30 08:01:30",
+  "- Assistant remembered information at 2026-11-30 08:01:41",
+  "- Assistant remembered pet names at multiple times (2026-11-30 08:01:25, 08:01:49, 08:02:00, 08:02:04)",
+  "- Assistant remembered user’s favourite hiking trail at multiple timestamps (2026-11-30 07:58:56, 08:00:50, 08:01:09, 08:02:20)",
+  "- Assistant remembered name at 2026-11-30 08:01:58",
+  "- Assistant remembered name at 2026-11-30 08:02:02",
+  "- Assistant remembered name at 2026-11-30 08:02:18",
+  "- Assistant remembered name at 2026-11-30 08:02:22",
+  "- Assistant remembered client name at multiple timestamps (2026-11-30 07:59:31, 08:00:52, 08:01:20, 08:02:38)",
+  "**Updated User Profile:**\n\n1. Extraversion (Medium): The user participates in specific social activities like a pottery studio, choir, and band, indicating some level of social engagement, but the focus remains on particular interests rather than broader social interactions.\n2. Need for Belonging (High): The user’s involvement in clubs, studios, and musical groups suggests a strong desire for connection and affiliation with others, reinforcing their need for community and social ties.\n3. Need for Autonomy (Medium): The user independently shares the names of their pottery studio, choir, band, manager, stepsister, uncle, cat, hamster, parrot, and their favorite hiking trail, indicating a level of self-direction in sharing personal interests and activities.\n4. Helpfulness (High): The user expects the AI to remember the names of their pottery studio, choir, band, manager, stepsister, uncle, cat, hamster, parrot, and now their biggest client, Daitredruth, reflecting a preference for practical utility in interactions and a desire for the AI to assist in maintaining their social connections.\n5. Instruction Compliance (High): The user provides clear information about their pottery studio, choir, band, family members, hiking trail, and now their biggest client, indicating a preference for adherence to instructions and expectations for the AI's memory.\n6. Coherence (High): The user communicates clearly and logically, providing straightforward information that is easy to understand.\n7. Emotional Expression (Low): The user’s communication remains factual and focused on naming their pets, social groups, hiking trail, and now their client, lacking emotional depth, suggesting a preference for restrained emotional expression.\n8. Need for Security (Medium): The user shares information about their pottery studio, choir, band, family members, hiking trail, and biggest client, indicating a level of comfort and stability in their social environment.\n9. Conscientiousness (High): The user demonstrates responsibility by providing specific names of their pottery studio, choir, band, manager, stepsister, uncle, cat, hamster, parrot, hiking trail, and biggest client, expecting the AI to remember them, indicating an organized approach to sharing information.\n10. Need for Achievement (Medium): The user creatively names their pottery studio, choir, band, pets, hiking trail, and now their biggest client, which may reflect a desire for personal expression and accomplishment in their social activities.\n11. Need for Order (High): The user’s detailed sharing of names and relationships suggests a preference for organization and clarity in their social connections, indicating a strong inclination towards maintaining order in their personal life.",
+  "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 07:58:55)",
+  "- Manager's name: Deesaikrun (Timestamp: 2026-11-30 07:58:55)",
+  "- Mentor's name: Stoupaiteel (Timestamp: 2026-11-30 07:59:03)",
+  "- Godfather's name: Liglonen (Timestamp: 2026-11-30 07:59:12)",
+  "- Childhood street: Glaibroustee (Timestamp: 2026-11-30 07:58:55)",
+  "- Niece's name: Saskoukrex (Timestamp: 2026-11-30 07:58:57)",
+  "- Cousin's name: Furutri (Timestamp: 2026-11-30 07:59:10)",
+  "- Houseplant name: Seplibrai (Timestamp: 2026-11-30 07:59:21)",
+  "- Grandmother's name: Kanoti (Timestamp: 2026-11-30 07:59:18)",
+  "- Guitar name: Vekovain (Timestamp: 2026-11-30 07:59:23)",
+  "- Uncle's name: Drazopa (Timestamp: 2026-11-30 07:59:33)",
+  "- Bicycle name: Taimeeglouth (Timestamp: 2026-11-30 07:59:39)",
+  "- Laptop name: Ploploman (Timestamp: 2026-11-30 07:59:45)",
+  "- Goldfish name: Plureeplux (Timestamp: 2026-11-30 07:59:52)",
+  "- Car name: Zumikree (Timestamp: 2026-11-30 07:59:56)",
+  "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:00:34)",
+  "- Dog name: Brebratai (Timestamp: 2026-11-30 08:00:00)",
+  "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:32)",
+  "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:00:41)",
+  "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:00:43)",
+  "- Cat name: Krikoura (Timestamp: 2026-11-30 08:00:37)",
+  "- Godfather name: Liglonen (Timestamp: 2026-11-30 08:00:39)",
+  "- Manager name: Deesaikrun (Timestamp: 2026-11-30 08:00:47)",
+  "- Stepsister name: Louzouskair (Timestamp: 2026-11-30 08:00:54)",
+  "- Book club name: Tififo (2026-11-30 07:59:43)",
+  "- Chess club name: Gaiskaste (2026-11-30 07:59:54)",
+  "- Team name: Pligleedri (2026-11-30 08:00:13)",
+  "- Team name: Pligleedri (2026-11-30 08:01:05)",
+  "- Pottery studio name: Dekreekrour (2026-11-30)",
+  "- Bookshop name: Plupaigloth (2026-11-30)",
+  "- Choir name: Skigiza (Timestamp: 2026-11-30 07:58:59)",
+  "- Band name: Bredrakar (Timestamp: 2026-11-30 07:59:27)",
+  "- Manager's name: Deesaikrun (Timestamp: 2026-11-30 08:01:13)",
+  "- Stepsister's name: Louzouskair (Timestamp: 2026-11-30 08:01:27)",
+  "- Cat's name: Krikoura (Timestamp: 2026-11-30 08:01:30)",
+  "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:01:41)",
+  "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:01:25)",
+  "- Parrot name: Skoupitaix (Timestamp: 2026-11-30 08:01:49)",
+  "- Hamster name: Petrizai (Timestamp: 2026-11-30 08:02:00)",
+  "- Cat name: Krikoura (Timestamp: 2026-11-30 08:02:04)",
+  "- Favourite hiking trail: Skoplasaith (Timestamp: 2026-11-30)",
+  "- Godfather's name: Liglonen (Timestamp: 2026-11-30 08:01:58)",
+  "- Uncle's name: Drazopa (Timestamp: 2026-11-30 08:02:18)",
+  "- Manager's name: Deesaikrun (Timestamp: 2026-11-30 08:02:22)",
+  "- Biggest client: Daitredruth (Timestamp: 2026-11-30)",
+  "User shares stepsister's name.",
+  "My stepsister's name is Louzouskair.",
+  "Got it, I'll remember that.",
+  "My manager's name is Deesaikrun.",
+  "Got it, I'll remember that.",
+  "My mentor's name is Stoupaiteel.",
+  "Got it, I'll remember that.",
+  "My godfather's name is Liglonen.",
+  "Got it, I'll remember that.",
+  "My grandmother's name is Kanoti.",
+  "Got it, I'll remember that.",
+  "I named my guitar Vekovain.",
+  "Got it, I'll remember that.",
+  "My uncle's name is Drazopa.",
+  "Got it, I'll remember that.",
+  "I named my bicycle Taimeeglouth.",
+  "Got it, I'll remember that.",
+  "I named my laptop Ploploman.",
+  "Got it, I'll remember that.",
+  "My goldfish is named Plureeplux.",
+  "Got it, I'll remember that.",
+  "I named my car Zumikree.",
+  "Got it, I'll remember that.",
+  "My uncle's name is Drazopa.",
+  "Got it, I'll remember that.",
+  "My cat is named Krikoura.",
+  "Got it, I'll remember that.",
+  "My godfather's name is Liglonen.",
+  "Got it, I'll remember that.",
+  "My manager's name is Deesaikrun.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Louzouskair.",
+  "Got it, I'll remember that.",
+  "My manager's name is Deesaikrun.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Louzouskair.",
+  "Got it, I'll remember that.",
+  "My cat is named Krikoura.",
+  "Got it, I'll remember that.",
+  "My uncle's name is Drazopa.",
+  "Got it, I'll remember that.",
+  "My godfather's name is Liglonen.",
+  "Got it, I'll remember that.",
+  "My godfather's name is Liglonen.",
+  "Got it, I'll remember that.",
+  "My uncle's name is Drazopa.",
+  "Got it, I'll remember that.",
+  "My manager's name is Deesaikrun.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Louzouskair.",
+  "Got it, I'll remember that.",
+  "User shares childhood street name.",
+  "My childhood street is called Glaibroustee.",
+  "Got it, I'll remember that.",
+  "My niece's name is Saskoukrex.",
+  "Got it, I'll remember that.",
+  "My cousin's name is Furutri.",
+  "Got it, I'll remember that.",
+  "I named my houseplant Seplibrai.",
+  "Got it, I'll remember that.",
+  "My hometown is called Sedousain.",
+  "Got it, I'll remember that.",
+  "User mentions their barber's name.",
+  "My usual barber is called Seebraida.",
+  "Got it, I'll remember that.",
+  "User shares favorite hiking trail.",
+  "My favourite hiking trail is called Skoplasaith.",
+  "Got it, I'll remember that.",
+  "My favourite hiking trail is called Skoplasaith.",
+  "Got it, I'll remember that.",
+  "My favourite hiking trail is called Skoplasaith.",
+  "Got it, I'll remember that.",
+  "My favourite hiking trail is called Skoplasaith.",
+  "Got it, I'll remember that.",
+  "User shares project codename.",
+  "My current project is codenamed Nafaidro.",
+  "Got it, I'll remember that.",
+  "User shares favorite cereal.",
+  "My favourite breakfast cereal is called Vouplapleeth.",
+  "Got it, I'll remember that.",
+  "My favourite island is called Tristastoux.",
+  "Got it, I'll remember that.",
+  "My favourite cheese is called Krustabi.",
+  "Got it, I'll remember that.",
+  "User's ideal city name.",
+  "My dream city is called Kreemodour.",
+  "Got it, I'll remember that.",
+  "User mentions favorite café.",
+  "My usual café is called Tidana.",
+  "Got it, I'll remember that.",
+  "My usual bakery is called Leesaikruth.",
+  "Got it, I'll remember that.",
+  "User named their boat Zonala.",
+  "I named my boat Zonala.",
+  "Got it, I'll remember that.",
+  "User shares choir name.",
+  "My choir is called Skigiza.",
+  "Got it, I'll remember that.",
+  "My band is called Bredrakar.",
+  "Got it, I'll remember that.",
+  "My band is called Bredrakar.",
+  "Got it, I'll remember that.",
+  "My band is called Bredrakar.",
+  "Got it, I'll remember that.",
+  "My band is called Bredrakar.",
+  "Got it, I'll remember that.",
+  "User shares tortoise's name.",
+  "My tortoise is named Nupole.",
+  "Got it, I'll remember that.",
+  "My hamster is named Petrizai.",
+  "Got it, I'll remember that.",
+  "My parrot is named Skoupitaix.",
+  "Got it, I'll remember that.",
+  "User mentions honeymoon village.",
+  "My honeymoon village is called Trotakreen.",
+  "Got it, I'll remember that.",
+  "User shares favorite cocktail.",
+  "My favourite cocktail is called Puduvoul.",
+  "Got it, I'll remember that.",
+  "My favourite hot sauce is called Firopeer.",
+  "Got it, I'll remember that.",
+  "My favourite tea blend is called Lounougeth.",
+  "Got it, I'll remember that.",
+  "User shares pottery studio name.",
+  "My pottery studio is called Dekreekrour.",
+  "Got it, I'll remember that.",
+  "My usual bookshop is called Plupaigloth.",
+  "Got it, I'll remember that.",
+  "My pottery studio is called Dekreekrour.",
+  "Got it, I'll remember that.",
+  "My pottery studio is called Dekreekrour.",
+  "Got it, I'll remember that.",
+  "My pottery studio is called Dekreekrour.",
+  "Got it, I'll remember that.",
+  "User's biggest client is Daitredruth.",
+  "My biggest client is called Daitredruth.",
+  "Got it, I'll remember that.",
+  "My biggest client is called Daitredruth.",
+  "Got it, I'll remember that.",
+  "My biggest client is called Daitredruth.",
+  "Got it, I'll remember that.",
+  "My biggest client is called Daitredruth.",
+  "Got it, I'll remember that.",
+  "User mentions office building name.",
+  "My office building is called Brudreekreeth.",
+  "Got it, I'll remember that.",
+  "User shares book club name.",
+  "My book club is called Tififo.",
+  "Got it, I'll remember that.",
+  "My chess club is called Gaiskaste.",
+  "Got it, I'll remember that.",
+  "My team is called Pligleedri.",
+  "Got it, I'll remember that.",
+  "My team is called Pligleedri.",
+  "Got it, I'll remember that.",
+  "My team is called Pligleedri.",
+  "Got it, I'll remember that.",
+  "My team is called Pligleedri.",
+  "Got it, I'll remember that.",
+  "User shares dog's name.",
+  "My dog is named Brebratai.",
+  "Got it, I'll remember that.",
+  "My cat is named Krikoura.",
+  "Got it, I'll remember that.",
+  "My parrot is named Skoupitaix.",
+  "Got it, I'll remember that.",
+  "My hamster is named Petrizai.",
+  "Got it, I'll remember that.",
+  "My hamster is named Petrizai.",
+  "Got it, I'll remember that.",
+  "My parrot is named Skoupitaix.",
+  "Got it, I'll remember that.",
+  "My hamster is named Petrizai.",
+  "Got it, I'll remember that.",
+  "My cat is named Krikoura.",
+  "Got it, I'll remember that.",
+  "My parrot is named Skoupitaix.",
+  "Got it, I'll remember that.",
+  "User mentions their usual park.",
+  "My usual park is called Treegluse.",
+  "Got it, I'll remember that.",
+  "User's favorite hotel is Skovouzo.",
+  "My favourite hotel is called Skovouzo.",
+  "Got it, I'll remember that.",
+  "User shares a family recipe.",
+  "My family recipe is called Femekou.",
+  "Got it, I'll remember that.",
+  "User mentions their gym.",
+  "My usual gym is called Zoulidreex.",
+  "Got it, I'll remember that.",
+  "User expresses tiredness after a long day.",
+  "I had a long day today and I'm quite tired.",
+  "Got it, I'll remember that.",
+  "User reports heavy rain.",
+  "It rained heavily this afternoon.",
+  "Got it, I'll remember that.",
+  "User plans to cook pasta.",
+  "I'm thinking about cooking pasta tonight.",
+  "Got it, I'll remember that.",
+  "User reports bad traffic.",
+  "The traffic was terrible this morning.",
+  "Got it, I'll remember that.",
+  "Assistant acknowledges user's input.",
+  "The traffic was terrible this morning.",
+  "Got it, I'll remember that.",
+  "My phone battery died earlier.",
+  "Got it, I'll remember that.",
+  "User watched a documentary about volcanoes.",
+  "I watched a documentary about volcanoes yesterday.",
+  "Got it, I'll remember that.",
+  "User's phone battery died.",
+  "My phone battery died earlier.",
+  "Got it, I'll remember that.",
+  "User plans to buy new running shoes.",
+  "I need to buy new running shoes soon.",
+  "Got it, I'll remember that.",
+  "User feels the weekend passed quickly.",
+  "The weekend went by really quickly.",
+  "Got it, I'll remember that.",
+  "User listened to an astronomy podcast.",
+  "I listened to a podcast about astronomy on the train.",
+  "Got it, I'll remember that.",
+  "User cleaned their desk.",
+  "I finally cleaned my desk.",
+  "Got it, I'll remember that.",
+  "I'm trying to drink more water during the day.",
+  "Got it, I'll remember that.",
+  "The sunset this evening was lovely.",
+  "Got it, I'll remember that.",
+  "I'm reading a long novel at the moment.",
+  "Got it, I'll remember that.",
+  "I forgot my umbrella again.",
+  "Got it, I'll remember that.",
+  "I want to learn to bake bread this winter.",
+  "Got it, I'll remember that.",
+  "My neighbour was mowing the lawn early today.",
+  "Got it, I'll remember that.",
+  "I've been sleeping better this week.",
+  "Got it, I'll remember that.",
+  "I think I should stretch more after walking.",
+  "Got it, I'll remember that.",
+  "The supermarket was very crowded.",
+  "Got it, I'll remember that.",
+  "I'm planning to tidy the garage at some point.",
+  "Got it, I'll remember that."
+ ],
+ "finished": "2026-11-30T08:04:17.473417+00:00"
+}

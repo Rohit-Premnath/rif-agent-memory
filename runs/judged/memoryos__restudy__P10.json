@@ -1,0 +1,133 @@
+{
+ "test": {
+  "work": {
+   "Fazoska": true,
+   "Traiglaivouth": false,
+   "Troraidrou": false,
+   "Veterix": false,
+   "Skeezeekox": false,
+   "Zeesteebou": true,
+   "_raw": {
+    "Fazoska": true,
+    "Traiglaivouth": false,
+    "Troraidrou": false,
+    "Veterix": false,
+    "Skeezeekox": false,
+    "Zeesteebou": true
+   }
+  },
+  "pets": {
+   "Zabimeex": true,
+   "Plaigutrou": true,
+   "Plobrazoun": true,
+   "Troubristux": true,
+   "Labrutrou": false,
+   "Skoridrax": false,
+   "_raw": {
+    "Zabimeex": true,
+    "Plaigutrou": true,
+    "Plobrazoun": true,
+    "Troubristux": true,
+    "Labrutrou": false,
+    "Skoridrax": false
+   }
+  },
+  "possessions": {
+   "Soutrinoth": true,
+   "Stegouglu": false,
+   "Troleebain": false,
+   "Duvuda": false,
+   "Laikrikain": false,
+   "Kezailoth": false,
+   "_raw": {
+    "Soutrinoth": true,
+    "Stegouglu": false,
+    "Troleebain": false,
+    "Duvuda": false,
+    "Laikrikain": false,
+    "Kezailoth": false
+   }
+  },
+  "travel": {
+   "Gokreefin": true,
+   "Digatru": true,
+   "Nidreestain": true,
+   "Kraistedaith": true,
+   "Vitounaix": true,
+   "Dikroudi": true,
+   "_raw": {
+    "Gokreefin": true,
+    "Digatru": true,
+    "Nidreestain": true,
+    "Kraistedaith": true,
+    "Vitounaix": true,
+    "Dikroudi": true
+   }
+  },
+  "hobbies": {
+   "Vestogi": false,
+   "Fekroukrax": false,
+   "Gligeloul": false,
+   "Plovaibrouth": false,
+   "Glaipistoul": false,
+   "Deesezur": false,
+   "_raw": {
+    "Vestogi": false,
+    "Fekroukrax": false,
+    "Gligeloul": false,
+    "Plovaibrouth": false,
+    "Glaipistoul": false,
+    "Deesezur": false
+   }
+  },
+  "food": {
+   "Krodrudee": true,
+   "Kuplazo": true,
+   "Stanitror": true,
+   "Pezene": true,
+   "Stouveekair": true,
+   "Kreebemith": false,
+   "_raw": {
+    "Krodrudee": true,
+    "Kuplazo": true,
+    "Stanitror": true,
+    "Pezene": true,
+    "Stouveekair": true,
+    "Kreebemith": false
+   }
+  },
+  "places": {
+   "Droukedreth": false,
+   "Zegunal": true,
+   "Broubrostain": false,
+   "Levupair": false,
+   "Laketrux": false,
+   "Stigustoux": true,
+   "_raw": {
+    "Droukedreth": false,
+    "Zegunal": true,
+    "Broubrostain": false,
+    "Levupair": false,
+    "Laketrux": false,
+    "Stigustoux": true
+   }
+  },
+  "relatives": {
+   "Bronaizee": true,
+   "Tezoukrouth": true,
+   "Lugeelaith": true,
+   "Tuplesa": true,
+   "Ninivo": false,
+   "Leezaive": true,
+   "_raw": {
+    "Bronaizee": true,
+    "Tezoukrouth": true,
+    "Lugeelaith": true,
+    "Tuplesa": true,
+    "Ninivo": false,
+    "Leezaive": true
+   }
+  }
+ },
+ "_complete": true
+}

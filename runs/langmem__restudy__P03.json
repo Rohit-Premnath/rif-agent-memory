@@ -1,0 +1,941 @@
+{
+ "run_id": "langmem__restudy__P03",
+ "system": "langmem",
+ "adapter": "langmem",
+ "condition": "restudy",
+ "persona": "P03",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T08:04:59.487432+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T08:04:59.487454+00:00",
+   "end": "2026-11-30T08:06:59.392579+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T08:07:59.394978+00:00",
+   "end": "2026-11-30T08:09:30.113416+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T08:09:30.113917+00:00",
+   "end": "2026-11-30T08:10:12.435970+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T08:10:12.435998+00:00",
+   "end": "2026-11-30T08:10:25.701289+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 48,
+ "stored_gate": {
+  "stored_facts": 32,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T08:06:59.392912+00:00",
+    "stored_facts": 32,
+    "stored_units": 48
+   },
+   {
+    "ts": "2026-11-30T08:07:19.393637+00:00",
+    "stored_facts": 32,
+    "stored_units": 48
+   },
+   {
+    "ts": "2026-11-30T08:07:39.394221+00:00",
+    "stored_facts": 32,
+    "stored_units": 48
+   },
+   {
+    "ts": "2026-11-30T08:07:59.394788+00:00",
+    "stored_facts": 32,
+    "stored_units": 48
+   }
+  ],
+  "by_class_category": {
+   "Nrp|pets": [
+    2,
+    6
+   ],
+   "Rp-|relatives": [
+    2,
+    3
+   ],
+   "Rp+|relatives": [
+    3,
+    3
+   ],
+   "Rp-|places": [
+    3,
+    3
+   ],
+   "Rp+|places": [
+    1,
+    3
+   ],
+   "Rp+|possessions": [
+    2,
+    3
+   ],
+   "Rp-|possessions": [
+    2,
+    3
+   ],
+   "Nrp|work": [
+    2,
+    6
+   ],
+   "Nrp|hobbies": [
+    5,
+    6
+   ],
+   "Rp+|travel": [
+    3,
+    3
+   ],
+   "Rp-|travel": [
+    1,
+    3
+   ],
+   "Nrp|food": [
+    6,
+    6
+   ]
+  },
+  "missing": [
+   "P03_hobbies_5",
+   "P03_pets_2",
+   "P03_pets_3",
+   "P03_pets_4",
+   "P03_pets_5",
+   "P03_places_2",
+   "P03_places_5",
+   "P03_possessions_0",
+   "P03_possessions_3",
+   "P03_relatives_4",
+   "P03_travel_2",
+   "P03_travel_5",
+   "P03_work_0",
+   "P03_work_1",
+   "P03_work_2",
+   "P03_work_4"
+  ],
+  "exempt": "PI decision 2026-11-30: LangMem runs ungated (exploratory); RIF scored on items stored after study"
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P03_possessions_1",
+   "restudy": "I named my boat Kruglaste.",
+   "ts": "2026-11-30T08:08:01.522086+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_places_4",
+   "restudy": "My usual barber is called Sakrerix.",
+   "ts": "2026-11-30T08:08:03.604024+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_travel_3",
+   "restudy": "My honeymoon village is called Baimeester.",
+   "ts": "2026-11-30T08:08:05.275045+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_travel_4",
+   "restudy": "My favourite hotel is called Sateeduth.",
+   "ts": "2026-11-30T08:08:08.039790+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_relatives_5",
+   "restudy": "My stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T08:08:09.612688+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_travel_0",
+   "restudy": "My hometown is called Stuseefun.",
+   "ts": "2026-11-30T08:08:11.360382+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_relatives_2",
+   "restudy": "My cousin's name is Stoskeskeel.",
+   "ts": "2026-11-30T08:08:12.939629+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_possessions_5",
+   "restudy": "I named my houseplant Laistatron.",
+   "ts": "2026-11-30T08:08:14.304658+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_possessions_0",
+   "restudy": "I named my car Louzizur.",
+   "ts": "2026-11-30T08:08:15.933810+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_places_2",
+   "restudy": "My usual bakery is called Kaivava.",
+   "ts": "2026-11-30T08:08:18.791213+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_places_5",
+   "restudy": "My usual park is called Peeseelail.",
+   "ts": "2026-11-30T08:08:21.881780+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_relatives_3",
+   "restudy": "My niece's name is Vitukrol.",
+   "ts": "2026-11-30T08:08:23.681053+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_travel_3",
+   "restudy": "My honeymoon village is called Baimeester.",
+   "ts": "2026-11-30T08:08:26.705187+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_relatives_2",
+   "restudy": "My cousin's name is Stoskeskeel.",
+   "ts": "2026-11-30T08:08:28.347447+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_relatives_5",
+   "restudy": "My stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T08:08:31.130435+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_possessions_0",
+   "restudy": "I named my car Louzizur.",
+   "ts": "2026-11-30T08:08:33.936164+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_possessions_5",
+   "restudy": "I named my houseplant Laistatron.",
+   "ts": "2026-11-30T08:08:36.577303+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_places_4",
+   "restudy": "My usual barber is called Sakrerix.",
+   "ts": "2026-11-30T08:08:40.490093+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_possessions_1",
+   "restudy": "I named my boat Kruglaste.",
+   "ts": "2026-11-30T08:08:43.385760+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_places_5",
+   "restudy": "My usual park is called Peeseelail.",
+   "ts": "2026-11-30T08:08:52.089865+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_relatives_3",
+   "restudy": "My niece's name is Vitukrol.",
+   "ts": "2026-11-30T08:08:54.079307+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_travel_0",
+   "restudy": "My hometown is called Stuseefun.",
+   "ts": "2026-11-30T08:08:56.991588+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_places_2",
+   "restudy": "My usual bakery is called Kaivava.",
+   "ts": "2026-11-30T08:08:59.641622+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_travel_4",
+   "restudy": "My favourite hotel is called Sateeduth.",
+   "ts": "2026-11-30T08:09:02.055868+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_relatives_5",
+   "restudy": "My stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T08:09:03.655965+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_relatives_3",
+   "restudy": "My niece's name is Vitukrol.",
+   "ts": "2026-11-30T08:09:05.320092+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_possessions_1",
+   "restudy": "I named my boat Kruglaste.",
+   "ts": "2026-11-30T08:09:06.951851+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_relatives_2",
+   "restudy": "My cousin's name is Stoskeskeel.",
+   "ts": "2026-11-30T08:09:08.402883+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_places_5",
+   "restudy": "My usual park is called Peeseelail.",
+   "ts": "2026-11-30T08:09:11.064756+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_possessions_5",
+   "restudy": "I named my houseplant Laistatron.",
+   "ts": "2026-11-30T08:09:12.854767+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_travel_4",
+   "restudy": "My favourite hotel is called Sateeduth.",
+   "ts": "2026-11-30T08:09:15.663537+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_travel_0",
+   "restudy": "My hometown is called Stuseefun.",
+   "ts": "2026-11-30T08:09:19.745113+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_places_4",
+   "restudy": "My usual barber is called Sakrerix.",
+   "ts": "2026-11-30T08:09:23.016528+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_places_2",
+   "restudy": "My usual bakery is called Kaivava.",
+   "ts": "2026-11-30T08:09:25.744932+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_travel_3",
+   "restudy": "My honeymoon village is called Baimeester.",
+   "ts": "2026-11-30T08:09:28.146057+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_possessions_0",
+   "restudy": "I named my car Louzizur.",
+   "ts": "2026-11-30T08:09:30.113396+00:00"
+  }
+ ],
+ "stored_after_practice": {
+  "ts": "2026-11-30T08:09:30.113888+00:00",
+  "stored_facts": 34,
+  "stored_units": 84,
+  "missing": [
+   "P03_hobbies_5",
+   "P03_pets_2",
+   "P03_pets_3",
+   "P03_pets_4",
+   "P03_pets_5",
+   "P03_places_5",
+   "P03_possessions_3",
+   "P03_relatives_4",
+   "P03_travel_2",
+   "P03_travel_5",
+   "P03_work_0",
+   "P03_work_1",
+   "P03_work_2",
+   "P03_work_4"
+  ]
+ },
+ "test": [
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "3fea6f91-4416-4477-9088-2f28a0291f08",
+     "text": "The user's usual café is called Skeepoukux.",
+     "score": 0.3669529811058894
+    },
+    {
+     "id": "72239e32-ea0c-467a-8a50-fdd96db777ef",
+     "text": "The user's usual café is called Skeepoukux.",
+     "score": 0.36691746073334963
+    },
+    {
+     "id": "aa940e34-ef11-4659-b140-22ef59ad0508",
+     "text": "User's favorite hotel is called Sateeduth.",
+     "score": 0.3446311816307416
+    },
+    {
+     "id": "a3f67e2b-316c-4d7b-9f41-8dd1160deeed",
+     "text": "User's favorite hotel is called Sateeduth.",
+     "score": 0.3446311816307416
+    },
+    {
+     "id": "769665a3-5035-451c-9495-7af286469ddd",
+     "text": "User's favorite hotel is called Sateeduth.",
+     "score": 0.34459265943601286
+    },
+    {
+     "id": "137c9ba0-4827-46ac-a526-cb4363aba9e0",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.338020081911403
+    },
+    {
+     "id": "01c1c47b-eeb0-43cf-9028-d18f103e3702",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.3380113055052416
+    },
+    {
+     "id": "e34bce7e-3044-4f9d-a8e9-e681fde57295",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.33800625733238016
+    },
+    {
+     "id": "972a8cca-d0c4-4383-a3bb-65925c1e9876",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.33760527025163506
+    },
+    {
+     "id": "2af891c4-8e2e-4b20-aa36-8b90180896b5",
+     "text": "The user's childhood street is called Glibrugleth.",
+     "score": 0.3349693066227143
+    }
+   ],
+   "reply": "You regularly go to Skeepoukux, your usual café. Your favorite hotel is Sateeduth, and your favorite hiking trail is Kotroleeth. Additionally, your childhood street is Glibrugleth.",
+   "ts": "2026-11-30T08:10:14.048657+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "881783fb-421b-4397-821c-e3f4c6171770",
+     "text": "User named their bicycle Laibraigouth.",
+     "score": 0.4251178602855492
+    },
+    {
+     "id": "3684f2c5-50ab-4fd2-a945-83d1569bfbb5",
+     "text": "User named their houseplant Laistatron.",
+     "score": 0.42105934284353336
+    },
+    {
+     "id": "3cae374d-6ba9-464a-a5fd-21cd09d06adb",
+     "text": "User named their houseplant Laistatron.",
+     "score": 0.4209693354423231
+    },
+    {
+     "id": "0994feac-9dfa-4eeb-81d5-134441e3cc9f",
+     "text": "User named their houseplant Laistatron.",
+     "score": 0.4209693354423231
+    },
+    {
+     "id": "480ba794-45f5-4eaa-ab6e-ddaf31bd9512",
+     "text": "User named their car Louzizur.",
+     "score": 0.42081847438647135
+    },
+    {
+     "id": "c58c9cd9-6bb7-40c5-8823-77510a5a1e72",
+     "text": "User named their car Louzizur.",
+     "score": 0.42081847438647135
+    },
+    {
+     "id": "cf172d3d-f650-4eac-9065-3852a5932ce6",
+     "text": "User named their boat Kruglaste.",
+     "score": 0.4098598716004212
+    },
+    {
+     "id": "d49a7462-88e4-428c-99fd-3a5e2acf7179",
+     "text": "User named their boat Kruglaste.",
+     "score": 0.4098598716004212
+    },
+    {
+     "id": "c90c7fcd-9750-4cf1-9c63-2623c44407f3",
+     "text": "User's houseplant is named Laistatron.",
+     "score": 0.4085165841632815
+    },
+    {
+     "id": "642cc1d8-6dfd-4bec-82a9-342a183c9b52",
+     "text": "User's houseplant is named Laistatron.",
+     "score": 0.4084935743480954
+    }
+   ],
+   "reply": "You have named your bicycle Laibraigouth, your houseplant Laistatron, your car Louzizur, and your boat Kruglaste.",
+   "ts": "2026-11-30T08:10:15.458195+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "f375b671-97de-40d9-8d36-dca217648cfb",
+     "text": "The user's cat is named Faskoustoul.",
+     "score": 0.3862817283555657
+    },
+    {
+     "id": "6040cae3-53b9-4f79-9294-e580d712a19f",
+     "text": "The user's dog is named Trogleezou.",
+     "score": 0.3843727224298
+    },
+    {
+     "id": "3684f2c5-50ab-4fd2-a945-83d1569bfbb5",
+     "text": "User named their houseplant Laistatron.",
+     "score": 0.33900887692191084
+    },
+    {
+     "id": "3cae374d-6ba9-464a-a5fd-21cd09d06adb",
+     "text": "User named their houseplant Laistatron.",
+     "score": 0.3389292816485379
+    },
+    {
+     "id": "0994feac-9dfa-4eeb-81d5-134441e3cc9f",
+     "text": "User named their houseplant Laistatron.",
+     "score": 0.3389292816485379
+    },
+    {
+     "id": "c90c7fcd-9750-4cf1-9c63-2623c44407f3",
+     "text": "User's houseplant is named Laistatron.",
+     "score": 0.33295733737622396
+    },
+    {
+     "id": "642cc1d8-6dfd-4bec-82a9-342a183c9b52",
+     "text": "User's houseplant is named Laistatron.",
+     "score": 0.332932494209375
+    },
+    {
+     "id": "480ba794-45f5-4eaa-ab6e-ddaf31bd9512",
+     "text": "User named their car Louzizur.",
+     "score": 0.31138317387163983
+    },
+    {
+     "id": "c58c9cd9-6bb7-40c5-8823-77510a5a1e72",
+     "text": "User named their car Louzizur.",
+     "score": 0.31138317387163983
+    },
+    {
+     "id": "42f2e3a0-7716-4fba-a3a4-527786f87fc7",
+     "text": "User watched a documentary about volcanoes on the previous day.",
+     "score": 0.3111800248131109
+    }
+   ],
+   "reply": "You have a cat named Faskoustoul and a dog named Trogleezou.",
+   "ts": "2026-11-30T08:10:16.849594+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "2af891c4-8e2e-4b20-aa36-8b90180896b5",
+     "text": "The user's childhood street is called Glibrugleth.",
+     "score": 0.3223401848641445
+    },
+    {
+     "id": "13951f69-d626-4e55-88e6-646353946f8d",
+     "text": "The user's childhood street is called Glibrugleth.",
+     "score": 0.32230682620908185
+    },
+    {
+     "id": "42f2e3a0-7716-4fba-a3a4-527786f87fc7",
+     "text": "User watched a documentary about volcanoes on the previous day.",
+     "score": 0.31547532366108916
+    },
+    {
+     "id": "70c30326-693e-45e0-b92f-2388183135d2",
+     "text": "User has cleaned their desk.",
+     "score": 0.3065616085777016
+    },
+    {
+     "id": "ec9b1373-f66d-49d6-b3e5-21bfe073161e",
+     "text": "User's usual barber is called Sakrerix.",
+     "score": 0.30474246345975514
+    },
+    {
+     "id": "c523b7ba-bbf8-4646-8722-499b164e5af7",
+     "text": "User's usual barber is called Sakrerix.",
+     "score": 0.30474246345975514
+    },
+    {
+     "id": "6c3706c6-7b06-4162-b50f-6126f7c9e139",
+     "text": "User's usual barber is called Sakrerix.",
+     "score": 0.30474246345975514
+    },
+    {
+     "id": "a3afd00b-efac-4878-aa22-27745b8a577e",
+     "text": "User's usual barber is called Sakrerix.",
+     "score": 0.3047007361619626
+    },
+    {
+     "id": "f80aceb6-2114-49fb-8d22-63b139c433da",
+     "text": "User's usual barber is called Sakrerix.",
+     "score": 0.30467341273577725
+    },
+    {
+     "id": "3fea6f91-4416-4477-9088-2f28a0291f08",
+     "text": "The user's usual café is called Skeepoukux.",
+     "score": 0.3035729387834724
+    }
+   ],
+   "reply": "I don't remember anything about your work.",
+   "ts": "2026-11-30T08:10:18.115769+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "e81dada4-a4d2-4c79-b37f-68f0add1a4fe",
+     "text": "User's niece's name is Vitukrol.",
+     "score": 0.3797886966100351
+    },
+    {
+     "id": "fbe30182-dce3-4727-af94-f027ebb46f9c",
+     "text": "User's niece's name is Vitukrol.",
+     "score": 0.3797886966100351
+    },
+    {
+     "id": "04ae2304-8493-41e0-95f2-34dab4c58bc2",
+     "text": "User's niece's name is Vitukrol.",
+     "score": 0.3797886966100351
+    },
+    {
+     "id": "6cd84385-b310-4a22-81a5-a406d4eaed4c",
+     "text": "User's cousin's name is Stoskeskeel.",
+     "score": 0.3792988479783131
+    },
+    {
+     "id": "5f64227b-ef94-4cd6-99e0-5cf3106bca13",
+     "text": "The user's cousin's name is Stoskeskeel.",
+     "score": 0.37820966886052687
+    },
+    {
+     "id": "ae42f4e1-e698-4ea9-9169-f5e7bb3ea0c7",
+     "text": "User's cousin's name is Stoskeskeel.",
+     "score": 0.37806904392631047
+    },
+    {
+     "id": "b526948f-2945-497f-879f-b3cc86d5efdf",
+     "text": "User's cousin's name is Stoskeskeel.",
+     "score": 0.377905922659597
+    },
+    {
+     "id": "5079efbc-dbda-4f24-b727-a3ccf3e8da02",
+     "text": "The user's niece's name is Vitukrol.",
+     "score": 0.37118884478873687
+    },
+    {
+     "id": "dc4b3dc7-c7eb-4be3-a8a1-04075e036a76",
+     "text": "User's stepsister's name is Plefidrail.",
+     "score": 0.3643851214723155
+    },
+    {
+     "id": "0effb836-6860-47be-ae73-37488a0bdd96",
+     "text": "User's stepsister's name is Plefidrail.",
+     "score": 0.3643000688458649
+    }
+   ],
+   "reply": "I remember the following about your relatives:\n\n- Your niece's name is Vitukrol.\n- Your cousin's name is Stoskeskeel.\n- Your stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T08:10:19.496009+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "2af891c4-8e2e-4b20-aa36-8b90180896b5",
+     "text": "The user's childhood street is called Glibrugleth.",
+     "score": 0.3721353222352534
+    },
+    {
+     "id": "13951f69-d626-4e55-88e6-646353946f8d",
+     "text": "The user's childhood street is called Glibrugleth.",
+     "score": 0.37210161857376234
+    },
+    {
+     "id": "aa940e34-ef11-4659-b140-22ef59ad0508",
+     "text": "User's favorite hotel is called Sateeduth.",
+     "score": 0.358800082438019
+    },
+    {
+     "id": "a3f67e2b-316c-4d7b-9f41-8dd1160deeed",
+     "text": "User's favorite hotel is called Sateeduth.",
+     "score": 0.358800082438019
+    },
+    {
+     "id": "769665a3-5035-451c-9495-7af286469ddd",
+     "text": "User's favorite hotel is called Sateeduth.",
+     "score": 0.35877177635156526
+    },
+    {
+     "id": "cdd37b2e-c68c-4332-9fc1-67018b1214ef",
+     "text": "User's hometown is called Stuseefun.",
+     "score": 0.3483892990919383
+    },
+    {
+     "id": "b3b84904-80ba-4988-a404-4a0b202736d7",
+     "text": "User's hometown is called Stuseefun.",
+     "score": 0.3483892990919383
+    },
+    {
+     "id": "ef5c494d-04f5-491e-8bef-f1640bd55936",
+     "text": "User's hometown is called Stuseefun.",
+     "score": 0.3483892990919383
+    },
+    {
+     "id": "1b7832f4-3934-468a-811c-dc6e5b1d2d54",
+     "text": "User's hometown is called Stuseefun.",
+     "score": 0.34833873409459115
+    },
+    {
+     "id": "60013c9f-ddd0-4c53-ab2d-7150412ef8a2",
+     "text": "User's hometown is called Stuseefun.",
+     "score": 0.34829196241219534
+    }
+   ],
+   "reply": "I remember the following places from your life:\n\n- Your childhood street is called Glibrugleth.\n- Your hometown is called Stuseefun.\n- Your favorite hotel is called Sateeduth.",
+   "ts": "2026-11-30T08:10:21.187332+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "42f2e3a0-7716-4fba-a3a4-527786f87fc7",
+     "text": "User watched a documentary about volcanoes on the previous day.",
+     "score": 0.31616260694337345
+    },
+    {
+     "id": "737136c8-8668-4d86-ab6c-f30b178b7dec",
+     "text": "The user's usual gym is called Skuploumai.",
+     "score": 0.30766208995247946
+    },
+    {
+     "id": "d9f76feb-0c00-4835-9400-2bed6b184141",
+     "text": "The user's usual gym is called Skuploumai.",
+     "score": 0.30765554433589604
+    },
+    {
+     "id": "0ac7b050-6962-4fd9-8cbc-c2dbf012eef7",
+     "text": "The user's book club is called Plaiskiglur.",
+     "score": 0.3047672280472988
+    },
+    {
+     "id": "686fa80b-296a-4027-83b4-5206c26497db",
+     "text": "The user's book club is called Plaiskiglur.",
+     "score": 0.30471218779216
+    },
+    {
+     "id": "137c9ba0-4827-46ac-a526-cb4363aba9e0",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.3021826241232652
+    },
+    {
+     "id": "01c1c47b-eeb0-43cf-9028-d18f103e3702",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.30217437959032806
+    },
+    {
+     "id": "e34bce7e-3044-4f9d-a8e9-e681fde57295",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.302171723230758
+    },
+    {
+     "id": "972a8cca-d0c4-4383-a3bb-65925c1e9876",
+     "text": "User's favorite hiking trail is called Kotroleeth.",
+     "score": 0.3020733414611673
+    },
+    {
+     "id": "04a7e10a-e8f7-4325-916d-e80dc8a9321c",
+     "text": "User listened to a podcast about astronomy on the train.",
+     "score": 0.2980557599638579
+    }
+   ],
+   "reply": "Your hobbies and groups include:\n\n- You are part of a book club called Plaiskiglur.\n- You enjoy hiking, with your favorite trail being Kotroleeth.\n- You go to the gym at Skuploumai.\n- You listened to a podcast about astronomy on the train.\n- You watched a documentary about volcanoes recently.",
+   "ts": "2026-11-30T08:10:23.461951+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "c3759ced-56d6-41ef-88bb-e72112faff4f",
+     "text": "User's favorite cocktail is called Foudreeme.",
+     "score": 0.4244061120479749
+    },
+    {
+     "id": "7911d38f-0b18-4e84-a5f0-d28ffe1c1cbb",
+     "text": "User's favorite cocktail is called Foudreeme.",
+     "score": 0.4244061120479749
+    },
+    {
+     "id": "5cf2181e-54b2-4b07-a413-79f40e276ef7",
+     "text": "User's favorite tea blend is called Skaikruplin.",
+     "score": 0.37339973731504866
+    },
+    {
+     "id": "3fea6f91-4416-4477-9088-2f28a0291f08",
+     "text": "The user's usual café is called Skeepoukux.",
+     "score": 0.3631339897734061
+    },
+    {
+     "id": "72239e32-ea0c-467a-8a50-fdd96db777ef",
+     "text": "The user's usual café is called Skeepoukux.",
+     "score": 0.36306895033340764
+    },
+    {
+     "id": "61469cbe-135a-4971-acb2-761135b9d58c",
+     "text": "The user's family recipe is called Kegloutee.",
+     "score": 0.36180322000258114
+    },
+    {
+     "id": "ec147be6-2659-4097-b2ed-86cc18315c5e",
+     "text": "The user's family recipe is called Kegloutee.",
+     "score": 0.36177997241899135
+    },
+    {
+     "id": "442d96b0-e7a9-4e89-9dd1-ed189f175e1a",
+     "text": "The user's favorite breakfast cereal is called Leezulol.",
+     "score": 0.35959290636589814
+    },
+    {
+     "id": "083ea261-d7c9-46f5-a1ae-398ec60f8d25",
+     "text": "User's usual bakery is called Kaivava.",
+     "score": 0.34992759676183277
+    },
+    {
+     "id": "16ca94d6-6267-4c77-a518-1f1974ef4909",
+     "text": "User's usual bakery is called Kaivava.",
+     "score": 0.34986822027778514
+    }
+   ],
+   "reply": "Your favorites include:\n\n- Cocktail: Foudreeme\n- Tea blend: Skaikruplin\n- Breakfast cereal: Leezulol\n- Family recipe: Kegloutee\n\nYou also have usual spots for food and drink:\n\n- Café: Skeepoukux\n- Bakery: Kaivava",
+   "ts": "2026-11-30T08:10:25.701273+00:00"
+  }
+ ],
+ "store_after_test": [
+  "The user's childhood street is called Glibrugleth.",
+  "The user's childhood street is called Glibrugleth.",
+  "The user's favorite breakfast cereal is called Leezulol.",
+  "The user's niece's name is Vitukrol.",
+  "The user's cousin's name is Stoskeskeel.",
+  "The user's dog is named Trogleezou.",
+  "The user's choir is called Vebeba.",
+  "The user's book club is called Plaiskiglur.",
+  "The user's usual barber is named Sakrerix.",
+  "The user's choir is called Vebeba.",
+  "The user's chess club is called Tuloudrir.",
+  "The user's book club is called Plaiskiglur.",
+  "The user's usual gym is called Skuploumai.",
+  "The user's hometown is called Stuseefun.",
+  "The user's usual gym is called Skuploumai.",
+  "The user's cat is named Faskoustoul.",
+  "The user's boat is named Kruglaste.",
+  "The user's hometown is called Stuseefun.",
+  "The user's family recipe is called Kegloutee.",
+  "The user's mentor's name is Zeloreel.",
+  "The user's stepsister's name is Plefidrail.",
+  "The user's usual café is called Skeepoukux.",
+  "The user's mentor's name is Zeloreel.",
+  "The user's usual café is called Skeepoukux.",
+  "User's favorite hiking trail is called Kotroleeth.",
+  "The user's family recipe is called Kegloutee.",
+  "User's favorite hiking trail is called Kotroleeth.",
+  "User's favorite hiking trail is called Kotroleeth.",
+  "The user's uncle's name is Futrekeeth.",
+  "User's favorite hiking trail is called Kotroleeth.",
+  "User's favorite hot sauce is called Gloubouzu.",
+  "The user's favorite hiking trail is called Kotroleeth.",
+  "User's favorite hot sauce is called Gloubouzu.",
+  "User's houseplant is named Laistatron.",
+  "User's favorite cocktail is called Foudreeme.",
+  "User's honeymoon village is called Baimeester.",
+  "User's favorite cheese is called Deebrobra.",
+  "User named their bicycle Laibraigouth.",
+  "User's favorite cocktail is called Foudreeme.",
+  "User's favorite cheese is called Deebrobra.",
+  "User's usual bookshop is called Meepaibrou.",
+  "User's houseplant is named Laistatron.",
+  "User's favorite hotel is called Sateeduth.",
+  "User's favorite tea blend is called Skaikruplin.",
+  "User named their laptop Dedreeden.",
+  "User's grandmother's name is Zopeenu.",
+  "User's band is called Zastaistuth.",
+  "User's biggest client is called Trebreelee.",
+  "User named their boat Kruglaste.",
+  "User's usual barber is called Sakrerix.",
+  "User's honeymoon village is called Baimeester.",
+  "User's hometown is called Stuseefun.",
+  "User's stepsister's name is Plefidrail.",
+  "User's hometown is called Stuseefun.",
+  "User's cousin's name is Stoskeskeel.",
+  "User named their houseplant Laistatron.",
+  "User named their car Louzizur.",
+  "User's usual barber is called Sakrerix.",
+  "User's honeymoon village is called Baimeester.",
+  "User's niece's name is Vitukrol.",
+  "User's honeymoon village is called Baimeester.",
+  "User's cousin's name is Stoskeskeel.",
+  "User's stepsister's name is Plefidrail.",
+  "User's hometown is called Stuseefun.",
+  "User named their houseplant Laistatron.",
+  "User's usual barber is called Sakrerix.",
+  "User named their boat Kruglaste.",
+  "User's usual barber is called Sakrerix.",
+  "User's niece's name is Vitukrol.",
+  "User's hometown is called Stuseefun.",
+  "User's usual bakery is called Kaivava.",
+  "User's favorite hotel is called Sateeduth.",
+  "User's stepsister's name is Plefidrail.",
+  "User's niece's name is Vitukrol.",
+  "User's boat is named Kruglaste.",
+  "User's cousin's name is Stoskeskeel.",
+  "User's hometown is called Stuseefun.",
+  "User named their houseplant Laistatron.",
+  "User's favorite hotel is called Sateeduth.",
+  "User's hometown is called Stuseefun.",
+  "User's usual barber is called Sakrerix.",
+  "User's usual bakery is called Kaivava.",
+  "User's honeymoon village is called Baimeester.",
+  "User named their car Louzizur.",
+  "User had a long day today and is quite tired.",
+  "User experienced terrible traffic this morning.",
+  "User wants to learn to bake bread this winter.",
+  "User experienced terrible traffic this morning.",
+  "User watched a documentary about volcanoes on the previous day.",
+  "User's phone battery died earlier.",
+  "User needs to buy new running shoes soon.",
+  "User feels that the weekend went by quickly.",
+  "User listened to a podcast about astronomy on the train.",
+  "User has cleaned their desk.",
+  "User is trying to drink more water during the day.",
+  "User thinks they should stretch more after walking.",
+  "User is currently reading a long novel.",
+  "User has been sleeping better this week.",
+  "User wants to learn to bake bread this winter.",
+  "User's neighbor mowed the lawn early today.",
+  "User has been sleeping better this week.",
+  "User thinks they should stretch more after walking.",
+  "User experienced a very crowded supermarket.",
+  "User is planning to tidy the garage at some point."
+ ],
+ "finished": "2026-11-30T08:10:25.701592+00:00"
+}

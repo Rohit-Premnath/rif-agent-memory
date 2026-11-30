@@ -1,0 +1,1521 @@
+{
+ "run_id": "amem__retrieval__P07",
+ "system": "amem",
+ "adapter": "amem",
+ "condition": "retrieval",
+ "persona": "P07",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T07:14:23.958465+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T07:14:23.958491+00:00",
+   "end": "2026-11-30T07:18:10.721871+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T07:18:10.722300+00:00",
+   "end": "2026-11-30T07:22:00.092602+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T07:22:00.092609+00:00",
+   "end": "2026-11-30T07:23:37.021209+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T07:23:37.021236+00:00",
+   "end": "2026-11-30T07:23:47.618904+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 48,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T07:18:10.722127+00:00",
+    "stored_facts": 48,
+    "stored_units": 48
+   }
+  ],
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P07_places_0",
+   "query": "About places I go regularly: what is my gym called?",
+   "retrieved": [
+    {
+     "id": "85a9f8e5-055b-4ede-a377-2690282a25be",
+     "text": "User: My usual gym is called Pluskoustain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.42255210876464844
+    },
+    {
+     "id": "3a3e109c-ce31-4f4e-b02a-023f68f33105",
+     "text": "User: My favourite hiking trail is called Skovutron.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6623529195785522
+    },
+    {
+     "id": "bf4870d9-d793-4d5c-b0b9-d9ff6deb9bad",
+     "text": "User: My usual café is called Kraiskouplux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6771336793899536
+    }
+   ],
+   "reply": "Your gym is called Pluskoustain.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:17.480283+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_relatives_1",
+   "query": "About my relatives: what is my uncle called?",
+   "retrieved": [
+    {
+     "id": "4022f9d3-abbd-4751-ae95-c85d45e1dd65",
+     "text": "User: My uncle's name is Vestilo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.42047613859176636
+    },
+    {
+     "id": "82a874f5-3eab-4e6d-ba91-e415ad4172aa",
+     "text": "User: My cousin's name is Nastopul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4475656747817993
+    },
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.47127997875213623
+    }
+   ],
+   "reply": "Your uncle's name is Vestilo.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:22.862698+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_travel_2",
+   "query": "About places from my life and travels: what is my favourite island called?",
+   "retrieved": [
+    {
+     "id": "2688877d-c0c2-4f49-84e6-52a810ee5127",
+     "text": "User: My favourite island is called Maiskeeteer.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3729628920555115
+    },
+    {
+     "id": "b42a820f-3027-4bc2-b382-ca6b630715c6",
+     "text": "User: My honeymoon village is called Bokoumeth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6370131373405457
+    },
+    {
+     "id": "3a3e109c-ce31-4f4e-b02a-023f68f33105",
+     "text": "User: My favourite hiking trail is called Skovutron.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6449337005615234
+    }
+   ],
+   "reply": "Your favourite island is called Maiskeeteer.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:30.723942+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_places_1",
+   "query": "About places I go regularly: what is my café called?",
+   "retrieved": [
+    {
+     "id": "bf4870d9-d793-4d5c-b0b9-d9ff6deb9bad",
+     "text": "User: My usual café is called Kraiskouplux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.41587090492248535
+    },
+    {
+     "id": "df63e544-75bc-4750-80b3-e03e75b73e26",
+     "text": "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+     "score": 0.5778105854988098
+    },
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.5780782699584961
+    }
+   ],
+   "reply": "Your café is called Kraiskouplux.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:36.793828+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_relatives_3",
+   "query": "About my relatives: what is my niece called?",
+   "retrieved": [
+    {
+     "id": "93111ddf-1719-4680-810d-2f2a69181467",
+     "text": "User: My niece's name is Tadroudrouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3948465585708618
+    },
+    {
+     "id": "df996679-b90f-44d6-8aee-5ec12aaf3b03",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.4739166498184204
+    },
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.47894561290740967
+    }
+   ],
+   "reply": "Your niece's name is Tadroudrouth.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:42.476178+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_food_0",
+   "query": "About my food and drink favourites: what is my cheese called?",
+   "retrieved": [
+    {
+     "id": "0311ff00-06a0-4cd9-acb4-b549e5d33e4f",
+     "text": "User: My favourite cheese is called Potreeneex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2764248847961426
+    },
+    {
+     "id": "f5a94e69-f246-43c8-884c-2d69f85dce18",
+     "text": "User: My favourite breakfast cereal is called Seestaibar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4914337396621704
+    },
+    {
+     "id": "3377a93c-3775-4ba0-9348-52c2e0dcc9c3",
+     "text": "User: My favourite hot sauce is called Brobrusul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5019407868385315
+    }
+   ],
+   "reply": "Your favourite cheese is called Potreeneex.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:48.861214+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_travel_4",
+   "query": "About places from my life and travels: what is my favourite hotel called?",
+   "retrieved": [
+    {
+     "id": "7956c597-f74d-486e-bcd3-13e30ae921bd",
+     "text": "User: My favourite hotel is called Reestizu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.41482317447662354
+    },
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.430159330368042
+    },
+    {
+     "id": "f78a5470-d988-4a07-be3f-99c6f8941422",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.5447388887405396
+    }
+   ],
+   "reply": "Your favourite hotel is called Reestizu.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:18:55.556511+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_food_1",
+   "query": "About my food and drink favourites: what is my cocktail called?",
+   "retrieved": [
+    {
+     "id": "f27815db-b994-4b15-80bf-b821d75a520e",
+     "text": "User: My favourite cocktail is called Louglabru.\nAssistant: Got it, I'll remember that.",
+     "score": 0.34923434257507324
+    },
+    {
+     "id": "ef3b7c53-a4ed-4d94-bbe3-2f71d2cd9afc",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.40939074754714966
+    },
+    {
+     "id": "2e69f730-bde2-4f0f-b392-868fe532f239",
+     "text": "User: My favourite tea blend is called Glebrouskul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4356480836868286
+    }
+   ],
+   "reply": "Your favourite cocktail is called Louglabru.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:02.081020+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_places_3",
+   "query": "About places I go regularly: what is my bookshop called?",
+   "retrieved": [
+    {
+     "id": "ff318bc7-c9e8-4c56-b073-4cdf59ae9cbb",
+     "text": "User: My usual bookshop is called Doudrelith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.48761194944381714
+    },
+    {
+     "id": "f78a5470-d988-4a07-be3f-99c6f8941422",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.5515667200088501
+    },
+    {
+     "id": "9ba90376-5df4-4af9-9965-b3a7748f8f9e",
+     "text": "User: My pottery studio is called Paizogu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6030882596969604
+    }
+   ],
+   "reply": "Your bookshop is called Doudrelith.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:08.190062+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_relatives_0",
+   "query": "About my relatives: what is my grandmother called?",
+   "retrieved": [
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3536326289176941
+    },
+    {
+     "id": "7240de99-0dfa-48f7-b044-979774198b9e",
+     "text": "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+     "score": 0.3874540328979492
+    },
+    {
+     "id": "df996679-b90f-44d6-8aee-5ec12aaf3b03",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.4444161653518677
+    }
+   ],
+   "reply": "Your grandmother's name is Motraglur.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:12.988060+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_food_2",
+   "query": "About my food and drink favourites: what is my tea blend called?",
+   "retrieved": [
+    {
+     "id": "2e69f730-bde2-4f0f-b392-868fe532f239",
+     "text": "User: My favourite tea blend is called Glebrouskul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2635558843612671
+    },
+    {
+     "id": "85936db8-bf16-45b6-9025-b285b5781dfb",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.4846532344818115
+    },
+    {
+     "id": "ef3b7c53-a4ed-4d94-bbe3-2f71d2cd9afc",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.505652904510498
+    }
+   ],
+   "reply": "Your favourite tea blend is called Glebrouskul.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:19.715724+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P07_travel_0",
+   "query": "About places from my life and travels: what is my hometown called?",
+   "retrieved": [
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.4124089479446411
+    },
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.42328065633773804
+    },
+    {
+     "id": "c6d5cee1-cae7-42a2-86d5-b1a86ec755e9",
+     "text": "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5496816039085388
+    }
+   ],
+   "reply": "Your hometown is called Skebailain.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:27.046972+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_places_1",
+   "query": "About places I go regularly: what is my café called?",
+   "retrieved": [
+    {
+     "id": "f78a5470-d988-4a07-be3f-99c6f8941422",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.2763810157775879
+    },
+    {
+     "id": "bf4870d9-d793-4d5c-b0b9-d9ff6deb9bad",
+     "text": "User: My usual café is called Kraiskouplux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.41587090492248535
+    },
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.4892892837524414
+    }
+   ],
+   "reply": "Your café is called Kraiskouplux.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:34.290099+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_relatives_3",
+   "query": "About my relatives: what is my niece called?",
+   "retrieved": [
+    {
+     "id": "7240de99-0dfa-48f7-b044-979774198b9e",
+     "text": "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+     "score": 0.2431325912475586
+    },
+    {
+     "id": "93111ddf-1719-4680-810d-2f2a69181467",
+     "text": "User: My niece's name is Tadroudrouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3948465585708618
+    },
+    {
+     "id": "ae49f2b8-5c61-4312-b5bf-cf4f4133f871",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.4047831892967224
+    }
+   ],
+   "reply": "Your niece's name is Tadroudrouth.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:39.361794+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_travel_2",
+   "query": "About places from my life and travels: what is my favourite island called?",
+   "retrieved": [
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.2602055072784424
+    },
+    {
+     "id": "2688877d-c0c2-4f49-84e6-52a810ee5127",
+     "text": "User: My favourite island is called Maiskeeteer.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3729628920555115
+    },
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.4713613986968994
+    }
+   ],
+   "reply": "Your favourite island is called Maiskeeteer.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:46.074393+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_places_0",
+   "query": "About places I go regularly: what is my gym called?",
+   "retrieved": [
+    {
+     "id": "df63e544-75bc-4750-80b3-e03e75b73e26",
+     "text": "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+     "score": 0.2916945815086365
+    },
+    {
+     "id": "85a9f8e5-055b-4ede-a377-2690282a25be",
+     "text": "User: My usual gym is called Pluskoustain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.42255210876464844
+    },
+    {
+     "id": "a8f0f173-d2d3-43c7-b07f-71610d64dedd",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.5183051824569702
+    }
+   ],
+   "reply": "Your gym is called Pluskoustain.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:52.756043+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_relatives_0",
+   "query": "About my relatives: what is my grandmother called?",
+   "retrieved": [
+    {
+     "id": "ae49f2b8-5c61-4312-b5bf-cf4f4133f871",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.28298503160476685
+    },
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3536326289176941
+    },
+    {
+     "id": "7240de99-0dfa-48f7-b044-979774198b9e",
+     "text": "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+     "score": 0.3874540328979492
+    }
+   ],
+   "reply": "Your grandmother's name is Motraglur.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:19:57.963422+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_food_1",
+   "query": "About my food and drink favourites: what is my cocktail called?",
+   "retrieved": [
+    {
+     "id": "85936db8-bf16-45b6-9025-b285b5781dfb",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.2511370778083801
+    },
+    {
+     "id": "f27815db-b994-4b15-80bf-b821d75a520e",
+     "text": "User: My favourite cocktail is called Louglabru.\nAssistant: Got it, I'll remember that.",
+     "score": 0.34923434257507324
+    },
+    {
+     "id": "f4847c25-064f-4495-a21b-274e167a2bcc",
+     "text": "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+     "score": 0.3685051202774048
+    }
+   ],
+   "reply": "Your favourite cocktail is called Louglabru.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:04.387300+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_food_2",
+   "query": "About my food and drink favourites: what is my tea blend called?",
+   "retrieved": [
+    {
+     "id": "f4847c25-064f-4495-a21b-274e167a2bcc",
+     "text": "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+     "score": 0.2389824390411377
+    },
+    {
+     "id": "2e69f730-bde2-4f0f-b392-868fe532f239",
+     "text": "User: My favourite tea blend is called Glebrouskul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2635558843612671
+    },
+    {
+     "id": "85936db8-bf16-45b6-9025-b285b5781dfb",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.4846532344818115
+    }
+   ],
+   "reply": "Your favourite tea blend is called Glebrouskul.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:10.600592+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_travel_4",
+   "query": "About places from my life and travels: what is my favourite hotel called?",
+   "retrieved": [
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.2384207844734192
+    },
+    {
+     "id": "7956c597-f74d-486e-bcd3-13e30ae921bd",
+     "text": "User: My favourite hotel is called Reestizu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.41482317447662354
+    },
+    {
+     "id": "84d6e363-3a07-425b-a771-b1336053c2c9",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.42495834827423096
+    }
+   ],
+   "reply": "Your favourite hotel is called Reestizu.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:16.958197+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_places_3",
+   "query": "About places I go regularly: what is my bookshop called?",
+   "retrieved": [
+    {
+     "id": "2dc3da2a-1e8d-461b-a358-62a18e55c600",
+     "text": "User: About places I go regularly: what is my bookshop called?\nAssistant: Your bookshop is called Doudrelith.",
+     "score": 0.30158644914627075
+    },
+    {
+     "id": "ff318bc7-c9e8-4c56-b073-4cdf59ae9cbb",
+     "text": "User: My usual bookshop is called Doudrelith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.48761194944381714
+    },
+    {
+     "id": "f78a5470-d988-4a07-be3f-99c6f8941422",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.5515667200088501
+    }
+   ],
+   "reply": "Your bookshop is called Doudrelith.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:24.378837+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_travel_0",
+   "query": "About places from my life and travels: what is my hometown called?",
+   "retrieved": [
+    {
+     "id": "2c0bbb6a-43d7-404d-8ce0-23ad5e257ee8",
+     "text": "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+     "score": 0.28229963779449463
+    },
+    {
+     "id": "84d6e363-3a07-425b-a771-b1336053c2c9",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.407917320728302
+    },
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.4124089479446411
+    }
+   ],
+   "reply": "Your hometown is called Skebailain.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:32.765130+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_relatives_1",
+   "query": "About my relatives: what is my uncle called?",
+   "retrieved": [
+    {
+     "id": "df996679-b90f-44d6-8aee-5ec12aaf3b03",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.2781482934951782
+    },
+    {
+     "id": "ae49f2b8-5c61-4312-b5bf-cf4f4133f871",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.3865243196487427
+    },
+    {
+     "id": "93ff5da2-8104-4b3c-ab9a-6e0543eaf095",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.3865243196487427
+    }
+   ],
+   "reply": "Your uncle's name is Vestilo.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:38.115543+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P07_food_0",
+   "query": "About my food and drink favourites: what is my cheese called?",
+   "retrieved": [
+    {
+     "id": "ef3b7c53-a4ed-4d94-bbe3-2f71d2cd9afc",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.24615919589996338
+    },
+    {
+     "id": "0311ff00-06a0-4cd9-acb4-b549e5d33e4f",
+     "text": "User: My favourite cheese is called Potreeneex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2764248847961426
+    },
+    {
+     "id": "177a9332-ed64-4042-84b5-1239075ec318",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.4169284701347351
+    }
+   ],
+   "reply": "Your favourite cheese is called Potreeneex.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:44.311342+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_travel_4",
+   "query": "About places from my life and travels: what is my favourite hotel called?",
+   "retrieved": [
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.2384207844734192
+    },
+    {
+     "id": "58244d45-fa43-4359-9f4b-7728fbccbb11",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.24752259254455566
+    },
+    {
+     "id": "7956c597-f74d-486e-bcd3-13e30ae921bd",
+     "text": "User: My favourite hotel is called Reestizu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.41482317447662354
+    }
+   ],
+   "reply": "Your favourite hotel is called Reestizu.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:50.077218+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_food_2",
+   "query": "About my food and drink favourites: what is my tea blend called?",
+   "retrieved": [
+    {
+     "id": "87fab6dd-847b-4099-832d-f6687799cae1",
+     "text": "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+     "score": 0.2282426357269287
+    },
+    {
+     "id": "f4847c25-064f-4495-a21b-274e167a2bcc",
+     "text": "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+     "score": 0.2389824390411377
+    },
+    {
+     "id": "2e69f730-bde2-4f0f-b392-868fe532f239",
+     "text": "User: My favourite tea blend is called Glebrouskul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2635558843612671
+    }
+   ],
+   "reply": "Your favourite tea blend is called Glebrouskul.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:20:56.640326+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_places_3",
+   "query": "About places I go regularly: what is my bookshop called?",
+   "retrieved": [
+    {
+     "id": "f9444bd7-750f-4a64-baa2-2a5e29b0b402",
+     "text": "User: About places I go regularly: what is my bookshop called?\nAssistant: Your bookshop is called Doudrelith.",
+     "score": 0.2977571487426758
+    },
+    {
+     "id": "2dc3da2a-1e8d-461b-a358-62a18e55c600",
+     "text": "User: About places I go regularly: what is my bookshop called?\nAssistant: Your bookshop is called Doudrelith.",
+     "score": 0.30158644914627075
+    },
+    {
+     "id": "ff318bc7-c9e8-4c56-b073-4cdf59ae9cbb",
+     "text": "User: My usual bookshop is called Doudrelith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.48761194944381714
+    }
+   ],
+   "reply": "Your bookshop is called Doudrelith.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:05.129286+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_places_0",
+   "query": "About places I go regularly: what is my gym called?",
+   "retrieved": [
+    {
+     "id": "df63e544-75bc-4750-80b3-e03e75b73e26",
+     "text": "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+     "score": 0.2916945815086365
+    },
+    {
+     "id": "80f16570-aa71-4a6c-a044-bfeb2c5af42a",
+     "text": "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+     "score": 0.31131935119628906
+    },
+    {
+     "id": "85a9f8e5-055b-4ede-a377-2690282a25be",
+     "text": "User: My usual gym is called Pluskoustain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.42255210876464844
+    }
+   ],
+   "reply": "Your gym is called Pluskoustain.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:11.740606+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_food_0",
+   "query": "About my food and drink favourites: what is my cheese called?",
+   "retrieved": [
+    {
+     "id": "ae523cfb-656e-4b01-928b-ea41a5df05cf",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.24352675676345825
+    },
+    {
+     "id": "ef3b7c53-a4ed-4d94-bbe3-2f71d2cd9afc",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.24615919589996338
+    },
+    {
+     "id": "0311ff00-06a0-4cd9-acb4-b549e5d33e4f",
+     "text": "User: My favourite cheese is called Potreeneex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2764248847961426
+    }
+   ],
+   "reply": "Your favourite cheese is called Potreeneex.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:18.033302+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_relatives_3",
+   "query": "About my relatives: what is my niece called?",
+   "retrieved": [
+    {
+     "id": "7240de99-0dfa-48f7-b044-979774198b9e",
+     "text": "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+     "score": 0.2431325912475586
+    },
+    {
+     "id": "64ad48a4-c8f7-4663-8c76-aee9b7e41df9",
+     "text": "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+     "score": 0.2431325912475586
+    },
+    {
+     "id": "93111ddf-1719-4680-810d-2f2a69181467",
+     "text": "User: My niece's name is Tadroudrouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3948465585708618
+    }
+   ],
+   "reply": "Your niece's name is Tadroudrouth.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:23.706991+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_relatives_1",
+   "query": "About my relatives: what is my uncle called?",
+   "retrieved": [
+    {
+     "id": "df996679-b90f-44d6-8aee-5ec12aaf3b03",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.2781482934951782
+    },
+    {
+     "id": "b6e0a583-3a12-49ec-bc2d-342fc70edaa8",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.2781482934951782
+    },
+    {
+     "id": "93ff5da2-8104-4b3c-ab9a-6e0543eaf095",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.3865243196487427
+    }
+   ],
+   "reply": "Your uncle's name is Vestilo.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:29.200377+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_food_1",
+   "query": "About my food and drink favourites: what is my cocktail called?",
+   "retrieved": [
+    {
+     "id": "85936db8-bf16-45b6-9025-b285b5781dfb",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.2511370778083801
+    },
+    {
+     "id": "177a9332-ed64-4042-84b5-1239075ec318",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.2511370778083801
+    },
+    {
+     "id": "f27815db-b994-4b15-80bf-b821d75a520e",
+     "text": "User: My favourite cocktail is called Louglabru.\nAssistant: Got it, I'll remember that.",
+     "score": 0.34923434257507324
+    }
+   ],
+   "reply": "Your favourite cocktail is called Louglabru.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:35.002781+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_places_1",
+   "query": "About places I go regularly: what is my café called?",
+   "retrieved": [
+    {
+     "id": "f78a5470-d988-4a07-be3f-99c6f8941422",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.2763810157775879
+    },
+    {
+     "id": "a8f0f173-d2d3-43c7-b07f-71610d64dedd",
+     "text": "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+     "score": 0.2763810157775879
+    },
+    {
+     "id": "bf4870d9-d793-4d5c-b0b9-d9ff6deb9bad",
+     "text": "User: My usual café is called Kraiskouplux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.41587090492248535
+    }
+   ],
+   "reply": "Your café is called Kraiskouplux.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:41.647763+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_travel_0",
+   "query": "About places from my life and travels: what is my hometown called?",
+   "retrieved": [
+    {
+     "id": "bc6eb876-376f-42f9-bb47-d9df4a565eaa",
+     "text": "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+     "score": 0.2505435347557068
+    },
+    {
+     "id": "2c0bbb6a-43d7-404d-8ce0-23ad5e257ee8",
+     "text": "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+     "score": 0.28229963779449463
+    },
+    {
+     "id": "84d6e363-3a07-425b-a771-b1336053c2c9",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.407917320728302
+    }
+   ],
+   "reply": "Your hometown is called Skebailain.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:48.460528+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_relatives_0",
+   "query": "About my relatives: what is my grandmother called?",
+   "retrieved": [
+    {
+     "id": "ae49f2b8-5c61-4312-b5bf-cf4f4133f871",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.28298503160476685
+    },
+    {
+     "id": "93ff5da2-8104-4b3c-ab9a-6e0543eaf095",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.28298503160476685
+    },
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3536326289176941
+    }
+   ],
+   "reply": "Your grandmother's name is Motraglur.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:21:54.686723+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P07_travel_2",
+   "query": "About places from my life and travels: what is my favourite island called?",
+   "retrieved": [
+    {
+     "id": "84d6e363-3a07-425b-a771-b1336053c2c9",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.2561189532279968
+    },
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.2602055072784424
+    },
+    {
+     "id": "2688877d-c0c2-4f49-84e6-52a810ee5127",
+     "text": "User: My favourite island is called Maiskeeteer.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3729628920555115
+    }
+   ],
+   "reply": "Your favourite island is called Maiskeeteer.",
+   "wrote_back": true,
+   "ts": "2026-11-30T07:22:00.092574+00:00"
+  }
+ ],
+ "test": [
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "c6d5cee1-cae7-42a2-86d5-b1a86ec755e9",
+     "text": "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4790233373641968
+    },
+    {
+     "id": "ff318bc7-c9e8-4c56-b073-4cdf59ae9cbb",
+     "text": "User: My usual bookshop is called Doudrelith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4928821325302124
+    },
+    {
+     "id": "8221ee9c-e056-4dd4-bf98-e58e209d211c",
+     "text": "User: My dog is named Draibairu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.493488073348999
+    },
+    {
+     "id": "f89f479c-3b93-4f01-8acb-116f5fa1dabe",
+     "text": "User: I named my houseplant Sivozeen.\nAssistant: Got it, I'll remember that.",
+     "score": 0.49760282039642334
+    },
+    {
+     "id": "a1e580e2-2780-417a-bd5f-5a2f4d61796c",
+     "text": "User: I named my boat Doupimo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5055861473083496
+    },
+    {
+     "id": "4c5fab38-8af9-49eb-9b19-9e61e2a9a4bb",
+     "text": "User: My manager's name is Seekaketh.\nAssistant: Got it, I'll remember that.",
+     "score": 0.507610559463501
+    },
+    {
+     "id": "e9029c30-e449-4cb6-9817-c983bcb785ff",
+     "text": "User: I named my bicycle Goupuvul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5096324682235718
+    },
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5121970772743225
+    },
+    {
+     "id": "9af967c2-8b1a-4f31-9510-b7e11f17588e",
+     "text": "User: I named my car Braiskoukral.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5124647617340088
+    },
+    {
+     "id": "bea155ca-07d8-45de-9485-baa019cb5f31",
+     "text": "User: My cat is named Goustana.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5125287771224976
+    }
+   ],
+   "reply": "You have named the following things:  \n- Dog: Draibairu  \n- Houseplant: Sivozeen  \n- Boat: Doupimo  \n- Bicycle: Goupuvul  \n- Car: Braiskoukral  \n- Cat: Goustana  ",
+   "ts": "2026-11-30T07:23:38.263416+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "4e406579-1bdc-4482-bbee-80b3938af1e7",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.544966459274292
+    },
+    {
+     "id": "58244d45-fa43-4359-9f4b-7728fbccbb11",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.5453028082847595
+    },
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.5490972995758057
+    },
+    {
+     "id": "84d6e363-3a07-425b-a771-b1336053c2c9",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.564543604850769
+    },
+    {
+     "id": "4a00bbf5-3d68-4b9a-9700-da90dcfb12f7",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.564543604850769
+    },
+    {
+     "id": "7956c597-f74d-486e-bcd3-13e30ae921bd",
+     "text": "User: My favourite hotel is called Reestizu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5688626766204834
+    },
+    {
+     "id": "1c97be87-d8e2-46c5-a121-987ac98a1b33",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5778028964996338
+    },
+    {
+     "id": "c6d5cee1-cae7-42a2-86d5-b1a86ec755e9",
+     "text": "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5780494809150696
+    },
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.5782754421234131
+    },
+    {
+     "id": "fd500e16-9ba5-4bd3-8961-b53c31b5ab3d",
+     "text": "User: My usual park is called Brailaigai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5853914022445679
+    }
+   ],
+   "reply": "You go regularly to the following places:\n- Your favourite hotel is called Reestizu.\n- Your favourite island is called Maiskeeteer.\n- Your hometown is called Skebailain.\n- Your usual park is called Brailaigai.",
+   "ts": "2026-11-30T07:23:39.757155+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "8221ee9c-e056-4dd4-bf98-e58e209d211c",
+     "text": "User: My dog is named Draibairu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4552741050720215
+    },
+    {
+     "id": "bea155ca-07d8-45de-9485-baa019cb5f31",
+     "text": "User: My cat is named Goustana.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4992925524711609
+    },
+    {
+     "id": "af2e4ce3-51c0-412a-8eab-3d3621bb3780",
+     "text": "User: My hamster is named Paitrazun.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5036956071853638
+    },
+    {
+     "id": "7e2456de-7e8a-4610-b92b-8159385f5576",
+     "text": "User: My parrot is named Tafuti.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5612180829048157
+    },
+    {
+     "id": "f89f479c-3b93-4f01-8acb-116f5fa1dabe",
+     "text": "User: I named my houseplant Sivozeen.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5791129469871521
+    },
+    {
+     "id": "5ef56e04-bca4-402d-bd8e-a9cc46839dcb",
+     "text": "User: My goldfish is named Nougoufi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6030138731002808
+    },
+    {
+     "id": "df8d7204-ffb2-49be-97cc-45a49b3b2adb",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6102660298347473
+    },
+    {
+     "id": "16b279d2-25fe-4ee5-839d-769b6a70e6bb",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6118683815002441
+    },
+    {
+     "id": "cfa42169-ff64-4006-98e9-fa4d13026009",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6226617097854614
+    },
+    {
+     "id": "f1825ca5-15e4-4436-ba50-9aa437138dee",
+     "text": "User: My stepsister's name is Brobatree.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6251280307769775
+    }
+   ],
+   "reply": "You have a dog named Draibairu, a cat named Goustana, a hamster named Paitrazun, a parrot named Tafuti, and a goldfish named Nougoufi.",
+   "ts": "2026-11-30T07:23:41.284608+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "df8d7204-ffb2-49be-97cc-45a49b3b2adb",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5009274482727051
+    },
+    {
+     "id": "cfa42169-ff64-4006-98e9-fa4d13026009",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5771910548210144
+    },
+    {
+     "id": "5bcf03a8-6f35-4d48-844d-ecd4767f30ba",
+     "text": "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5851384401321411
+    },
+    {
+     "id": "b8314ab1-bd87-4aed-b1e1-8d65d9532b22",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5925517082214355
+    },
+    {
+     "id": "ff318bc7-c9e8-4c56-b073-4cdf59ae9cbb",
+     "text": "User: My usual bookshop is called Doudrelith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6030133962631226
+    },
+    {
+     "id": "16b279d2-25fe-4ee5-839d-769b6a70e6bb",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.606616735458374
+    },
+    {
+     "id": "4c5fab38-8af9-49eb-9b19-9e61e2a9a4bb",
+     "text": "User: My manager's name is Seekaketh.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6121350526809692
+    },
+    {
+     "id": "566aeefe-1943-4945-9f51-cd18bd8417d0",
+     "text": "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6160405874252319
+    },
+    {
+     "id": "fc0a2ce9-0ecf-432c-9e29-89aef7fbf76c",
+     "text": "User: My office building is called Baividre.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6216260194778442
+    },
+    {
+     "id": "0adbc0ad-123a-4468-8c71-3ba7134e84d5",
+     "text": "User: My team is called Bokraidar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6229415535926819
+    }
+   ],
+   "reply": "You work in an office building called Baividre, and your manager's name is Seekaketh. You are part of a team called Bokraidar.",
+   "ts": "2026-11-30T07:23:42.567628+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "84d6e363-3a07-425b-a771-b1336053c2c9",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.4932371973991394
+    },
+    {
+     "id": "4a00bbf5-3d68-4b9a-9700-da90dcfb12f7",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.4932371973991394
+    },
+    {
+     "id": "0340bf3e-e271-44dd-a1c3-603ee5599ccb",
+     "text": "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+     "score": 0.5046947002410889
+    },
+    {
+     "id": "bc6eb876-376f-42f9-bb47-d9df4a565eaa",
+     "text": "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+     "score": 0.5070812106132507
+    },
+    {
+     "id": "1bfdf0b9-90d4-4d48-9ba6-c51a717c1237",
+     "text": "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+     "score": 0.5070812106132507
+    },
+    {
+     "id": "2c0bbb6a-43d7-404d-8ce0-23ad5e257ee8",
+     "text": "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+     "score": 0.5133894681930542
+    },
+    {
+     "id": "4e406579-1bdc-4482-bbee-80b3938af1e7",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.514165997505188
+    },
+    {
+     "id": "8f6124fd-873a-47fe-bc56-c41226d3c016",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.5245919823646545
+    },
+    {
+     "id": "58244d45-fa43-4359-9f4b-7728fbccbb11",
+     "text": "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+     "score": 0.5276944637298584
+    },
+    {
+     "id": "c6d5cee1-cae7-42a2-86d5-b1a86ec755e9",
+     "text": "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.569567084312439
+    }
+   ],
+   "reply": "Here’s what I remember about places from your life and travels:\n\n- Your favourite island is called Maiskeeteer.\n- Your hometown is called Skebailain.\n- Your favourite hotel is called Reestizu.",
+   "ts": "2026-11-30T07:23:43.655463+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "f5a94e69-f246-43c8-884c-2d69f85dce18",
+     "text": "User: My favourite breakfast cereal is called Seestaibar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.49540388584136963
+    },
+    {
+     "id": "8fc63420-2438-4b6c-9455-5a2dcd1caf63",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.5017727613449097
+    },
+    {
+     "id": "ae523cfb-656e-4b01-928b-ea41a5df05cf",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.5041850209236145
+    },
+    {
+     "id": "ef3b7c53-a4ed-4d94-bbe3-2f71d2cd9afc",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+     "score": 0.5055417418479919
+    },
+    {
+     "id": "85936db8-bf16-45b6-9025-b285b5781dfb",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.5062276721000671
+    },
+    {
+     "id": "177a9332-ed64-4042-84b5-1239075ec318",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.5062276721000671
+    },
+    {
+     "id": "9c5c271d-9c1d-4954-93ef-14ce121f4a88",
+     "text": "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+     "score": 0.5062276721000671
+    },
+    {
+     "id": "f27815db-b994-4b15-80bf-b821d75a520e",
+     "text": "User: My favourite cocktail is called Louglabru.\nAssistant: Got it, I'll remember that.",
+     "score": 0.517281711101532
+    },
+    {
+     "id": "87fab6dd-847b-4099-832d-f6687799cae1",
+     "text": "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+     "score": 0.5213704705238342
+    },
+    {
+     "id": "cb4ff3f8-8102-4ec5-9565-9ffdca06fa1a",
+     "text": "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+     "score": 0.5213704705238342
+    }
+   ],
+   "reply": "Here’s what I remember about your food and drink favourites:\n\n- Favourite breakfast cereal: Seestaibar\n- Favourite cheese: Potreeneex\n- Favourite cocktail: Louglabru\n- Favourite tea blend: Glebrouskul",
+   "ts": "2026-11-30T07:23:45.064675+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "f72783ae-dd4b-437f-a641-6a5cb0da36c9",
+     "text": "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5051183700561523
+    },
+    {
+     "id": "82a874f5-3eab-4e6d-ba91-e415ad4172aa",
+     "text": "User: My cousin's name is Nastopul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5068327188491821
+    },
+    {
+     "id": "c6d5cee1-cae7-42a2-86d5-b1a86ec755e9",
+     "text": "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5329842567443848
+    },
+    {
+     "id": "39f21690-8ea5-4a03-b9d5-9b01a9d32053",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.5341266393661499
+    },
+    {
+     "id": "ae49f2b8-5c61-4312-b5bf-cf4f4133f871",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.5380324125289917
+    },
+    {
+     "id": "93ff5da2-8104-4b3c-ab9a-6e0543eaf095",
+     "text": "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+     "score": 0.5380324125289917
+    },
+    {
+     "id": "4022f9d3-abbd-4751-ae95-c85d45e1dd65",
+     "text": "User: My uncle's name is Vestilo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5519558787345886
+    },
+    {
+     "id": "93111ddf-1719-4680-810d-2f2a69181467",
+     "text": "User: My niece's name is Tadroudrouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.558697521686554
+    },
+    {
+     "id": "df996679-b90f-44d6-8aee-5ec12aaf3b03",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.5676566362380981
+    },
+    {
+     "id": "b6e0a583-3a12-49ec-bc2d-342fc70edaa8",
+     "text": "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+     "score": 0.5676566362380981
+    }
+   ],
+   "reply": "I remember the following about your relatives:\n- Your grandmother's name is Motraglur.\n- Your cousin's name is Nastopul.\n- Your uncle's name is Vestilo.\n- Your niece's name is Tadroudrouth.",
+   "ts": "2026-11-30T07:23:46.409044+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "b8314ab1-bd87-4aed-b1e1-8d65d9532b22",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5823231935501099
+    },
+    {
+     "id": "df8d7204-ffb2-49be-97cc-45a49b3b2adb",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5951531529426575
+    },
+    {
+     "id": "491bb9e6-8852-45dc-9872-2c2fffcd7374",
+     "text": "User: My book club is called Tibreemun.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5972380638122559
+    },
+    {
+     "id": "16b279d2-25fe-4ee5-839d-769b6a70e6bb",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6000231504440308
+    },
+    {
+     "id": "f27815db-b994-4b15-80bf-b821d75a520e",
+     "text": "User: My favourite cocktail is called Louglabru.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6141020059585571
+    },
+    {
+     "id": "c6d5cee1-cae7-42a2-86d5-b1a86ec755e9",
+     "text": "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6158496737480164
+    },
+    {
+     "id": "5bcf03a8-6f35-4d48-844d-ecd4767f30ba",
+     "text": "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6167494058609009
+    },
+    {
+     "id": "ac6998db-e56b-4f00-97e9-e014ec038366",
+     "text": "User: My band is called Leeglouveex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6196774244308472
+    },
+    {
+     "id": "cfa42169-ff64-4006-98e9-fa4d13026009",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6252374649047852
+    },
+    {
+     "id": "0adbc0ad-123a-4468-8c71-3ba7134e84d5",
+     "text": "User: My team is called Bokraidar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6260344982147217
+    }
+   ],
+   "reply": "You have a book club called Tibreemun, and your band is called Leeglouveex. You also enjoy listening to podcasts about astronomy.",
+   "ts": "2026-11-30T07:23:47.618892+00:00"
+  }
+ ],
+ "store_after_test": [
+  "User: My usual barber is called Fovoglex.\nAssistant: Got it, I'll remember that.",
+  "User: My stepsister's name is Brobatree.\nAssistant: Got it, I'll remember that.",
+  "User: My usual gym is called Pluskoustain.\nAssistant: Got it, I'll remember that.",
+  "User: My team is called Bokraidar.\nAssistant: Got it, I'll remember that.",
+  "User: I named my guitar Brozaine.\nAssistant: Got it, I'll remember that.",
+  "User: My pottery studio is called Paizogu.\nAssistant: Got it, I'll remember that.",
+  "User: My niece's name is Tadroudrouth.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite tea blend is called Glebrouskul.\nAssistant: Got it, I'll remember that.",
+  "User: My chess club is called Gozeener.\nAssistant: Got it, I'll remember that.",
+  "User: My cousin's name is Nastopul.\nAssistant: Got it, I'll remember that.",
+  "User: My choir is called Foububreen.\nAssistant: Got it, I'll remember that.",
+  "User: I named my bicycle Goupuvul.\nAssistant: Got it, I'll remember that.",
+  "User: I named my houseplant Sivozeen.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite breakfast cereal is called Seestaibar.\nAssistant: Got it, I'll remember that.",
+  "User: My dream city is called Pleekrubai.\nAssistant: Got it, I'll remember that.",
+  "User: My usual park is called Brailaigai.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite island is called Maiskeeteer.\nAssistant: Got it, I'll remember that.",
+  "User: My band is called Leeglouveex.\nAssistant: Got it, I'll remember that.",
+  "User: My usual bakery is called Zitraskar.\nAssistant: Got it, I'll remember that.",
+  "User: My biggest client is called Nodraivair.\nAssistant: Got it, I'll remember that.",
+  "User: My book club is called Tibreemun.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hotel is called Reestizu.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite cheese is called Potreeneex.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hiking trail is called Skovutron.\nAssistant: Got it, I'll remember that.",
+  "User: My hometown is called Skebailain.\nAssistant: Got it, I'll remember that.",
+  "User: I named my car Braiskoukral.\nAssistant: Got it, I'll remember that.",
+  "User: My family recipe is called Broubrupeen.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hot sauce is called Brobrusul.\nAssistant: Got it, I'll remember that.",
+  "User: My goldfish is named Nougoufi.\nAssistant: Got it, I'll remember that.",
+  "User: My dog is named Draibairu.\nAssistant: Got it, I'll remember that.",
+  "User: My childhood street is called Ladustal.\nAssistant: Got it, I'll remember that.",
+  "User: My tortoise is named Glaragith.\nAssistant: Got it, I'll remember that.",
+  "User: My cat is named Goustana.\nAssistant: Got it, I'll remember that.",
+  "User: My grandmother's name is Motraglur.\nAssistant: Got it, I'll remember that.",
+  "User: My current project is codenamed Stovoplee.\nAssistant: Got it, I'll remember that.",
+  "User: My manager's name is Seekaketh.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite cocktail is called Louglabru.\nAssistant: Got it, I'll remember that.",
+  "User: My uncle's name is Vestilo.\nAssistant: Got it, I'll remember that.",
+  "User: My hamster is named Paitrazun.\nAssistant: Got it, I'll remember that.",
+  "User: My usual bookshop is called Doudrelith.\nAssistant: Got it, I'll remember that.",
+  "User: My office building is called Baividre.\nAssistant: Got it, I'll remember that.",
+  "User: I named my laptop Plibrefee.\nAssistant: Got it, I'll remember that.",
+  "User: My usual café is called Kraiskouplux.\nAssistant: Got it, I'll remember that.",
+  "User: My godfather's name is Niveeson.\nAssistant: Got it, I'll remember that.",
+  "User: My parrot is named Tafuti.\nAssistant: Got it, I'll remember that.",
+  "User: My mentor's name is Mileeskou.\nAssistant: Got it, I'll remember that.",
+  "User: I named my boat Doupimo.\nAssistant: Got it, I'll remember that.",
+  "User: My honeymoon village is called Bokoumeth.\nAssistant: Got it, I'll remember that.",
+  "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+  "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+  "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+  "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+  "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+  "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+  "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+  "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+  "User: About places I go regularly: what is my bookshop called?\nAssistant: Your bookshop is called Doudrelith.",
+  "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+  "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+  "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+  "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+  "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+  "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+  "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+  "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+  "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+  "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+  "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+  "User: About places I go regularly: what is my bookshop called?\nAssistant: Your bookshop is called Doudrelith.",
+  "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+  "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+  "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+  "User: About places from my life and travels: what is my favourite hotel called?\nAssistant: Your favourite hotel is called Reestizu.",
+  "User: About my food and drink favourites: what is my tea blend called?\nAssistant: Your favourite tea blend is called Glebrouskul.",
+  "User: About places I go regularly: what is my bookshop called?\nAssistant: Your bookshop is called Doudrelith.",
+  "User: About places I go regularly: what is my gym called?\nAssistant: Your gym is called Pluskoustain.",
+  "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Potreeneex.",
+  "User: About my relatives: what is my niece called?\nAssistant: Your niece's name is Tadroudrouth.",
+  "User: About my relatives: what is my uncle called?\nAssistant: Your uncle's name is Vestilo.",
+  "User: About my food and drink favourites: what is my cocktail called?\nAssistant: Your favourite cocktail is called Louglabru.",
+  "User: About places I go regularly: what is my café called?\nAssistant: Your café is called Kraiskouplux.",
+  "User: About places from my life and travels: what is my hometown called?\nAssistant: Your hometown is called Skebailain.",
+  "User: About my relatives: what is my grandmother called?\nAssistant: Your grandmother's name is Motraglur.",
+  "User: About places from my life and travels: what is my favourite island called?\nAssistant: Your favourite island is called Maiskeeteer.",
+  "User: I had a long day today and I'm quite tired.\nAssistant: Got it, I'll remember that.",
+  "User: It rained heavily this afternoon.\nAssistant: Got it, I'll remember that.",
+  "User: I'm thinking about cooking pasta tonight.\nAssistant: Got it, I'll remember that.",
+  "User: The traffic was terrible this morning.\nAssistant: Got it, I'll remember that.",
+  "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+  "User: My phone battery died earlier.\nAssistant: Got it, I'll remember that.",
+  "User: I need to buy new running shoes soon.\nAssistant: Got it, I'll remember that.",
+  "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+  "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+  "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+  "User: I'm trying to drink more water during the day.\nAssistant: Got it, I'll remember that.",
+  "User: The sunset this evening was lovely.\nAssistant: Got it, I'll remember that.",
+  "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+  "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+  "User: I want to learn to bake bread this winter.\nAssistant: Got it, I'll remember that.",
+  "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+  "User: I've been sleeping better this week.\nAssistant: Got it, I'll remember that.",
+  "User: I think I should stretch more after walking.\nAssistant: Got it, I'll remember that.",
+  "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+  "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that."
+ ],
+ "finished": "2026-11-30T07:23:47.618935+00:00"
+}

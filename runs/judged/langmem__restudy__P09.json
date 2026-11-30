@@ -1,0 +1,133 @@
+{
+ "test": {
+  "places": {
+   "Stougikrai": false,
+   "Glaisabur": false,
+   "Glaibouzu": true,
+   "Gukaibri": true,
+   "Moukroute": false,
+   "Foukainoun": false,
+   "_raw": {
+    "Stougikrai": false,
+    "Glaisabur": false,
+    "Glaibouzu": true,
+    "Gukaibri": true,
+    "Moukroute": false,
+    "Foukainoun": false
+   }
+  },
+  "travel": {
+   "Kikimail": false,
+   "Zakivi": true,
+   "Trairono": false,
+   "Geebriruth": true,
+   "Gutirol": true,
+   "Kreefigu": true,
+   "_raw": {
+    "Kikimail": false,
+    "Zakivi": true,
+    "Trairono": false,
+    "Geebriruth": true,
+    "Gutirol": true,
+    "Kreefigu": true
+   }
+  },
+  "hobbies": {
+   "Dratrastoth": false,
+   "Fakeesin": false,
+   "Ristaiplai": false,
+   "Fakreskul": false,
+   "Toplopoux": true,
+   "Zaiskousto": false,
+   "_raw": {
+    "Dratrastoth": false,
+    "Fakeesin": false,
+    "Ristaiplai": false,
+    "Fakreskul": false,
+    "Toplopoux": true,
+    "Zaiskousto": false
+   }
+  },
+  "relatives": {
+   "Rousteedren": true,
+   "Skonebil": true,
+   "Faskoureeth": true,
+   "Nodromeen": true,
+   "Nelulir": true,
+   "Pleetreeda": true,
+   "_raw": {
+    "Rousteedren": true,
+    "Skonebil": true,
+    "Faskoureeth": true,
+    "Nodromeen": true,
+    "Nelulir": true,
+    "Pleetreeda": true
+   }
+  },
+  "work": {
+   "Breekedru": false,
+   "Nofusol": false,
+   "Plotroudix": false,
+   "Diskoutul": false,
+   "Trevougo": true,
+   "Stuplaiglain": false,
+   "_raw": {
+    "Breekedru": false,
+    "Nofusol": false,
+    "Plotroudix": false,
+    "Diskoutul": false,
+    "Trevougo": true,
+    "Stuplaiglain": false
+   }
+  },
+  "food": {
+   "Sumoupla": false,
+   "Roukaine": true,
+   "Trouneedir": true,
+   "Kitozai": false,
+   "Fodrouplu": true,
+   "Geebogour": true,
+   "_raw": {
+    "Sumoupla": false,
+    "Roukaine": true,
+    "Trouneedir": true,
+    "Kitozai": false,
+    "Fodrouplu": true,
+    "Geebogour": true
+   }
+  },
+  "pets": {
+   "Plorogou": true,
+   "Drikreedo": true,
+   "Toudrizeth": true,
+   "Drivaiso": false,
+   "Naitrure": true,
+   "Kebifith": true,
+   "_raw": {
+    "Plorogou": true,
+    "Drikreedo": true,
+    "Toudrizeth": true,
+    "Drivaiso": false,
+    "Naitrure": true,
+    "Kebifith": true
+   }
+  },
+  "possessions": {
+   "Goumobol": false,
+   "Glaikofun": true,
+   "Bibudai": false,
+   "Mamebi": false,
+   "Divageen": true,
+   "Beepubral": true,
+   "_raw": {
+    "Goumobol": false,
+    "Glaikofun": true,
+    "Bibudai": false,
+    "Mamebi": false,
+    "Divageen": true,
+    "Beepubral": true
+   }
+  }
+ },
+ "_complete": true
+}

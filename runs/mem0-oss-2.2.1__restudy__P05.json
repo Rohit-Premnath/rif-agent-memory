@@ -1,0 +1,1048 @@
+{
+ "run_id": "mem0-oss-2.2.1__restudy__P05",
+ "system": "mem0-oss-2.2.1",
+ "adapter": "mem0-oss-2.2.1",
+ "condition": "restudy",
+ "persona": "P05",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T05:47:44.070961+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T05:47:44.070995+00:00",
+   "end": "2026-11-30T05:50:04.943012+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T05:50:04.945061+00:00",
+   "end": "2026-11-30T05:51:48.406407+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T05:51:48.406415+00:00",
+   "end": "2026-11-30T05:52:56.697469+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T05:52:56.697492+00:00",
+   "end": "2026-11-30T05:53:07.768124+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 127,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T05:50:04.944980+00:00",
+    "stored_facts": 48,
+    "stored_units": 127
+   }
+  ],
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P05_places_1",
+   "restudy": "My usual café is called Raimoken.",
+   "ts": "2026-11-30T05:50:08.825245+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_possessions_3",
+   "restudy": "I named my guitar Stekredril.",
+   "ts": "2026-11-30T05:50:11.623817+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_travel_3",
+   "restudy": "My honeymoon village is called Zaglutail.",
+   "ts": "2026-11-30T05:50:14.736421+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_travel_2",
+   "restudy": "My favourite island is called Voudrouste.",
+   "ts": "2026-11-30T05:50:15.581957+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_places_4",
+   "restudy": "My usual barber is called Skuglareel.",
+   "ts": "2026-11-30T05:50:18.495885+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_possessions_1",
+   "restudy": "I named my boat Ragleplor.",
+   "ts": "2026-11-30T05:50:21.874539+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_possessions_4",
+   "restudy": "I named my laptop Detaisku.",
+   "ts": "2026-11-30T05:50:23.134830+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_food_1",
+   "restudy": "My favourite cocktail is called Kaisestor.",
+   "ts": "2026-11-30T05:50:28.306444+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_travel_1",
+   "restudy": "My childhood street is called Paiplutri.",
+   "ts": "2026-11-30T05:50:29.504645+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_places_2",
+   "restudy": "My usual bakery is called Glaiploubral.",
+   "ts": "2026-11-30T05:50:33.819463+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_food_4",
+   "restudy": "My favourite breakfast cereal is called Fuplaidrou.",
+   "ts": "2026-11-30T05:50:34.670947+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P05_food_0",
+   "restudy": "My favourite cheese is called Paikoubru.",
+   "ts": "2026-11-30T05:50:38.067064+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_possessions_4",
+   "restudy": "I named my laptop Detaisku.",
+   "ts": "2026-11-30T05:50:41.840662+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_food_4",
+   "restudy": "My favourite breakfast cereal is called Fuplaidrou.",
+   "ts": "2026-11-30T05:50:45.063873+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_places_1",
+   "restudy": "My usual café is called Raimoken.",
+   "ts": "2026-11-30T05:50:49.441982+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_places_4",
+   "restudy": "My usual barber is called Skuglareel.",
+   "ts": "2026-11-30T05:50:53.447390+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_travel_3",
+   "restudy": "My honeymoon village is called Zaglutail.",
+   "ts": "2026-11-30T05:50:56.194809+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_places_2",
+   "restudy": "My usual bakery is called Glaiploubral.",
+   "ts": "2026-11-30T05:50:59.511310+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_food_0",
+   "restudy": "My favourite cheese is called Paikoubru.",
+   "ts": "2026-11-30T05:51:00.362484+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_travel_1",
+   "restudy": "My childhood street is called Paiplutri.",
+   "ts": "2026-11-30T05:51:03.741897+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_possessions_3",
+   "restudy": "I named my guitar Stekredril.",
+   "ts": "2026-11-30T05:51:07.003139+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_travel_2",
+   "restudy": "My favourite island is called Voudrouste.",
+   "ts": "2026-11-30T05:51:10.719252+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_possessions_1",
+   "restudy": "I named my boat Ragleplor.",
+   "ts": "2026-11-30T05:51:14.822572+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P05_food_1",
+   "restudy": "My favourite cocktail is called Kaisestor.",
+   "ts": "2026-11-30T05:51:18.876488+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_food_4",
+   "restudy": "My favourite breakfast cereal is called Fuplaidrou.",
+   "ts": "2026-11-30T05:51:19.704545+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_possessions_3",
+   "restudy": "I named my guitar Stekredril.",
+   "ts": "2026-11-30T05:51:20.534564+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_places_4",
+   "restudy": "My usual barber is called Skuglareel.",
+   "ts": "2026-11-30T05:51:24.901778+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_possessions_1",
+   "restudy": "I named my boat Ragleplor.",
+   "ts": "2026-11-30T05:51:25.682067+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_travel_2",
+   "restudy": "My favourite island is called Voudrouste.",
+   "ts": "2026-11-30T05:51:28.411561+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_food_1",
+   "restudy": "My favourite cocktail is called Kaisestor.",
+   "ts": "2026-11-30T05:51:31.453448+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_places_1",
+   "restudy": "My usual café is called Raimoken.",
+   "ts": "2026-11-30T05:51:34.253855+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_possessions_4",
+   "restudy": "I named my laptop Detaisku.",
+   "ts": "2026-11-30T05:51:35.171799+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_travel_3",
+   "restudy": "My honeymoon village is called Zaglutail.",
+   "ts": "2026-11-30T05:51:38.647108+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_places_2",
+   "restudy": "My usual bakery is called Glaiploubral.",
+   "ts": "2026-11-30T05:51:42.186492+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_travel_1",
+   "restudy": "My childhood street is called Paiplutri.",
+   "ts": "2026-11-30T05:51:44.858497+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P05_food_0",
+   "restudy": "My favourite cheese is called Paikoubru.",
+   "ts": "2026-11-30T05:51:48.406373+00:00"
+  }
+ ],
+ "test": [
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "1118f131-3d69-4964-a836-04e0b8e4a915",
+     "text": "User has a dog named Kezopee.",
+     "score": 0.35220302517892543
+    },
+    {
+     "id": "31fc1871-61d3-44da-aebc-9da6c072fcca",
+     "text": "User has a dog named Kezopee.",
+     "score": 0.35219291809028597
+    },
+    {
+     "id": "90dd121a-0891-4aad-bb34-5f0111950737",
+     "text": "User has a dog named Kezopee.",
+     "score": 0.35219291809028597
+    },
+    {
+     "id": "bcde4a67-a6a9-4d61-b577-cecc69819725",
+     "text": "User has a cat named Zabrailaix.",
+     "score": 0.33670048902919497
+    },
+    {
+     "id": "66c4f463-0845-475a-a995-dc654059cb73",
+     "text": "User has a cat named Zabrailaix.",
+     "score": 0.33670048902919497
+    },
+    {
+     "id": "66260cf2-d5f6-4323-b465-c458602469ba",
+     "text": "User's dog is named Kezopee.",
+     "score": 0.33369263916246544
+    },
+    {
+     "id": "61cfa06a-c426-4e8f-95c3-a7a49d86887a",
+     "text": "User has a tortoise named Meedouskoux.",
+     "score": 0.3143177460310632
+    },
+    {
+     "id": "80d671dd-f7de-427e-a70a-f2a2a6b7af89",
+     "text": "User has a tortoise named Meedouskoux.",
+     "score": 0.3143069955852915
+    },
+    {
+     "id": "633d08f0-e21b-49cd-986d-0ff8690e9ef8",
+     "text": "User has a hamster named Glaifoupail.",
+     "score": 0.28887378988315005
+    },
+    {
+     "id": "d62c2e54-5cd7-4936-99ac-cfa9c9359645",
+     "text": "User has a hamster named Glaifoupail.",
+     "score": 0.28887378988315005
+    }
+   ],
+   "reply": "You have a dog named Kezopee, a cat named Zabrailaix, a tortoise named Meedouskoux, and a hamster named Glaifoupail.",
+   "ts": "2026-11-30T05:52:58.092921+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "b49dc04c-f545-4ca2-b665-c7fd3c870c75",
+     "text": "User's grandmother's name is Bromiskeex.",
+     "score": 0.29838618044368403
+    },
+    {
+     "id": "a5f1a11e-610f-422b-84c2-493b4ad0498c",
+     "text": "User's grandmother's name is Bromiskeex.",
+     "score": 0.298372773718748
+    },
+    {
+     "id": "1f5c1a2e-41d1-4b36-9487-340704b88156",
+     "text": "User's grandmother's name is Bromiskeex.",
+     "score": 0.29833422025022266
+    },
+    {
+     "id": "fb1c66eb-95e8-457e-8dc4-fef6a9009eff",
+     "text": "User's cousin's name is Nepleeplol.",
+     "score": 0.28289698312649814
+    },
+    {
+     "id": "86075d09-38d5-47a7-a46c-5a750ad68d8f",
+     "text": "User's cousin's name is Nepleeplol.",
+     "score": 0.28289698312649814
+    },
+    {
+     "id": "e366f346-065f-47b7-92ef-3f723b90d8c4",
+     "text": "User's cousin's name is Nepleeplol.",
+     "score": 0.28289698312649814
+    },
+    {
+     "id": "fcd53d90-275f-4a5d-807e-e9d61ec556f6",
+     "text": "User's cousin's name is Nepleeplol.",
+     "score": 0.28289698312649814
+    },
+    {
+     "id": "ee066d1f-b0ab-40d4-aadf-9526d4ca02da",
+     "text": "User's uncle's name is Stolilai.",
+     "score": 0.2621681320570387
+    },
+    {
+     "id": "5d7d0bb6-5216-4085-a3e3-82343e17e795",
+     "text": "User's uncle's name is Stolilai.",
+     "score": 0.2621681320570387
+    },
+    {
+     "id": "6edd74d2-62da-4210-9e01-9153cba02d58",
+     "text": "User's family recipe is called Loulodroun",
+     "score": 0.24318414014772388
+    }
+   ],
+   "reply": "Your grandmother's name is Bromiskeex, your cousin's name is Nepleeplol, and your uncle's name is Stolilai.",
+   "ts": "2026-11-30T05:52:59.605330+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "4aa115fc-845b-4444-a053-818f98aa4f7f",
+     "text": "User's book club is called Noglusur.",
+     "score": 0.22039284381952315
+    },
+    {
+     "id": "4729bdd4-4f31-41fe-b1d2-c698f4377bfe",
+     "text": "User's book club is called Noglusur.",
+     "score": 0.2203530874080183
+    },
+    {
+     "id": "25f178f4-0bf1-49c0-a811-440057873df8",
+     "text": "User's book club is called Noglusur.",
+     "score": 0.2203530874080183
+    },
+    {
+     "id": "6b3e4ff8-b416-4071-a0de-5497fbd73789",
+     "text": "User's book club is called Noglusur.",
+     "score": 0.2203530874080183
+    },
+    {
+     "id": "f776597e-ab16-40a4-8030-e0f561d4e656",
+     "text": "User's book club is called Noglusur.",
+     "score": 0.2203530874080183
+    },
+    {
+     "id": "2d0e8a16-ed51-43b3-8a80-ab067378e112",
+     "text": "User's chess club is called Skareefar",
+     "score": 0.2177758047271789
+    },
+    {
+     "id": "ae21f248-98cb-4e63-b6ee-28457cc8c7bd",
+     "text": "User's band is called Vikruna.",
+     "score": 0.1997038383452218
+    },
+    {
+     "id": "88bf235d-7a92-4e37-9209-94236d33e537",
+     "text": "User's band is called Vikruna.",
+     "score": 0.19969755989322008
+    },
+    {
+     "id": "c8e73dd2-f949-4ded-b187-07d5c7251578",
+     "text": "User's band is called Vikruna.",
+     "score": 0.19967269899176207
+    },
+    {
+     "id": "84f7182b-3fd5-462b-830e-9c864f2a6889",
+     "text": "User's band is called Vikruna.",
+     "score": 0.1996637087419456
+    }
+   ],
+   "reply": "You are part of a book club called Noglusur, a chess club called Skareefar, and you have a band called Vikruna.",
+   "ts": "2026-11-30T05:53:00.896368+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "61b19e90-c71b-4db1-8931-343bf7ac939b",
+     "text": "User's favourite cocktail is called Kaisestor.",
+     "score": 0.3859843890918966
+    },
+    {
+     "id": "e192f49f-05cb-4f66-9156-8a2d77727cdf",
+     "text": "User's favourite cocktail is called Kaisestor.",
+     "score": 0.38598230648433407
+    },
+    {
+     "id": "096eaa31-afd9-41b8-ab3a-e7d0121f3724",
+     "text": "User's favourite cocktail is called Kaisestor",
+     "score": 0.38324236267087247
+    },
+    {
+     "id": "e088aec6-6b7e-4bb4-9db3-e318d2e28ffe",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.36746016133169623
+    },
+    {
+     "id": "7294f093-5dd4-4c7f-a61c-93ed217ed0ef",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.3674530878627265
+    },
+    {
+     "id": "2e054652-3cc8-45ed-9d3b-205c150dbb74",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.3674530878627265
+    },
+    {
+     "id": "0a213f62-61b2-4464-9d7d-f2c795d93830",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.3674530878627265
+    },
+    {
+     "id": "ed501f22-815d-4c66-a77c-4a0786ded4c4",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.3674530878627265
+    },
+    {
+     "id": "cfa1c213-c520-4ada-8b46-b0b4210e1c58",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.36743900218790815
+    },
+    {
+     "id": "02d36387-ac4c-428d-aff9-b2c000e79955",
+     "text": "User's favourite breakfast cereal is called Fuplaidrou.",
+     "score": 0.36743900218790815
+    }
+   ],
+   "reply": "Your favourite cocktail is called Kaisestor, and your favourite breakfast cereal is called Fuplaidrou.",
+   "ts": "2026-11-30T05:53:01.973208+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "7b90770f-4a1f-403d-8aaf-97feb9b82dd6",
+     "text": "User named their car Ditata.",
+     "score": 0.24600088619607652
+    },
+    {
+     "id": "74dcda33-a0f4-46bb-9f34-3a4b660c30ab",
+     "text": "User named their car Ditata.",
+     "score": 0.24599782220292404
+    },
+    {
+     "id": "cd537b16-3a74-42e0-abf7-3c1387651dc9",
+     "text": "User has a goldfish named Plaiskinal.",
+     "score": 0.22559472345948717
+    },
+    {
+     "id": "61cfa06a-c426-4e8f-95c3-a7a49d86887a",
+     "text": "User has a tortoise named Meedouskoux.",
+     "score": 0.22060262208084253
+    },
+    {
+     "id": "66c4f463-0845-475a-a995-dc654059cb73",
+     "text": "User has a cat named Zabrailaix.",
+     "score": 0.21790078472103008
+    },
+    {
+     "id": "bcde4a67-a6a9-4d61-b577-cecc69819725",
+     "text": "User has a cat named Zabrailaix.",
+     "score": 0.21790078472103008
+    },
+    {
+     "id": "e591cf39-2125-45f7-bed9-5550328a4fc2",
+     "text": "User named their bicycle Touzeebrol.",
+     "score": 0.21742530849586805
+    },
+    {
+     "id": "8ff0c1be-0189-406b-a024-a4897b580230",
+     "text": "User named their bicycle Touzeebrol.",
+     "score": 0.217421354574104
+    },
+    {
+     "id": "46b0c7ae-351f-4a64-91e8-68b11de34157",
+     "text": "User named their bicycle Touzeebrol.",
+     "score": 0.217421354574104
+    },
+    {
+     "id": "235bb65b-4acf-4b28-9a62-e4a8b9ab83ef",
+     "text": "User named their bicycle Touzeebrol.",
+     "score": 0.217421354574104
+    }
+   ],
+   "reply": "You have named your car Ditata, your goldfish Plaiskinal, your tortoise Meedouskoux, your cat Zabrailaix, and your bicycle Touzeebrol.",
+   "ts": "2026-11-30T05:53:03.353397+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "7214e1fa-5e86-48b6-8c2c-d070343844f9",
+     "text": "User's usual café is called Raimoken.",
+     "score": 0.28900482898602653
+    },
+    {
+     "id": "4832c17f-7761-4972-950f-bb34e7041551",
+     "text": "User's usual café is called Raimoken.",
+     "score": 0.28900482898602653
+    },
+    {
+     "id": "bfdd8ef9-dc51-4ca8-b113-6a52c9c76cd4",
+     "text": "User's usual café is called Raimoken.",
+     "score": 0.2889847771816164
+    },
+    {
+     "id": "306690fa-9756-48c1-9398-ab8bc120cfff",
+     "text": "User's usual café is called Raimoken.",
+     "score": 0.2889847771816164
+    },
+    {
+     "id": "f4a0649b-5f89-445d-bb7f-ab0abdfc9cd2",
+     "text": "User's usual park is called Drairizur",
+     "score": 0.28687110133231475
+    },
+    {
+     "id": "f7c17b0f-3b2b-4bd8-86ce-b59f1f988860",
+     "text": "User's usual café is called Raimoken",
+     "score": 0.28352151074047205
+    },
+    {
+     "id": "f19655a7-2a3a-4e76-a855-9dba2a288bb9",
+     "text": "User's usual café is called Raimoken",
+     "score": 0.2835197120779542
+    },
+    {
+     "id": "070437e9-7fbf-4d89-9f60-67adffb8fd67",
+     "text": "User's usual café is called Raimoken",
+     "score": 0.28350160093471766
+    },
+    {
+     "id": "f1a07529-229f-4515-a784-4caa0fccb638",
+     "text": "User's usual café is called Raimoken",
+     "score": 0.28350160093471766
+    },
+    {
+     "id": "0922f3de-989d-457d-b634-94eaeab5829c",
+     "text": "User's usual café is called Raimoken",
+     "score": 0.28350160093471766
+    }
+   ],
+   "reply": "You regularly go to a café called Raimoken and a park called Drairizur.",
+   "ts": "2026-11-30T05:53:04.498373+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "26e8b3e6-7939-410b-a5ea-b95be81cad2d",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.24974047711768832
+    },
+    {
+     "id": "28635a1a-bf02-4d8b-a815-b13213872e05",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.24972938222911334
+    },
+    {
+     "id": "242fb5bc-25a2-456e-92f3-a1406019cd06",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.2497090056286332
+    },
+    {
+     "id": "b27ee67b-f164-473e-8ba3-4b4090de267e",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.2497090056286332
+    },
+    {
+     "id": "f9dc3a1e-a7a2-428d-9957-090c89ac0f95",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.2497090056286332
+    },
+    {
+     "id": "a2658b7c-1584-46b5-be83-20f5ea1678a1",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.2497090056286332
+    },
+    {
+     "id": "828d1bfa-7781-41f2-98df-8baf63d1e750",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.2496822610028412
+    },
+    {
+     "id": "f10ad67b-6b9f-46d1-8853-170ad32b574e",
+     "text": "User's childhood street is called Paiplutri.",
+     "score": 0.24966082526119177
+    },
+    {
+     "id": "16b0675f-39c3-427e-b4c8-f40fed2deaeb",
+     "text": "User's hometown is called Kirugoth",
+     "score": 0.24768854618295544
+    },
+    {
+     "id": "ed62c5a1-cc70-4ec2-9852-3a4e09fa1ea9",
+     "text": "User's childhood street is named Paiplutri",
+     "score": 0.24303276540179142
+    }
+   ],
+   "reply": "I remember that your childhood street is called Paiplutri and your hometown is Kirugoth. I don't have any other details about places from your life and travels.",
+   "ts": "2026-11-30T05:53:06.180955+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "b49c5d7f-f5ff-4ef3-9d03-c6b47f1babe0",
+     "text": "User cleaned their desk recently.",
+     "score": 0.23725704675546277
+    },
+    {
+     "id": "9827faf1-c243-42cd-85a1-abd2e376f953",
+     "text": "User finally cleaned their desk.",
+     "score": 0.2181643136888197
+    },
+    {
+     "id": "9657519f-062f-4f7d-a3a5-046f4e8bf085",
+     "text": "User's current project is codenamed Veedridrer.",
+     "score": 0.209504204046499
+    },
+    {
+     "id": "17133baf-8def-4d22-a5b6-536931b5b697",
+     "text": "User's current project is codenamed Veedridrer.",
+     "score": 0.2094823014566426
+    },
+    {
+     "id": "5e2baf4b-216e-4e55-8c48-8971087bffd1",
+     "text": "User's current project is codenamed Veedridrer.",
+     "score": 0.2094823014566426
+    },
+    {
+     "id": "349914bc-42c0-4f5f-8b1d-2dbe6c9d0138",
+     "text": "User's current project is codenamed Veedridrer.",
+     "score": 0.2094823014566426
+    },
+    {
+     "id": "61170a6d-aec6-4865-92ca-83c6b7306365",
+     "text": "User's pottery studio is called Kaifoglouth",
+     "score": 0.18545518762833463
+    },
+    {
+     "id": "6babc8bc-8fc1-4089-b3f6-677cf9602e3b",
+     "text": "User finally cleaned their desk on November 30, 2026.",
+     "score": 0.18092034308384317
+    },
+    {
+     "id": "7d0a33d1-eb39-4755-b76a-a9032882eaf4",
+     "text": "User experienced heavy rain in the afternoon of November 30, 2026.",
+     "score": 0.16820335636556208
+    },
+    {
+     "id": "0d245f45-e06e-4906-9c5c-fbfbfdeb4eac",
+     "text": "User experienced heavy rain in the afternoon of November 30, 2026.",
+     "score": 0.16818927644711684
+    }
+   ],
+   "reply": "You are currently working on a project codenamed Veedridrer. Additionally, you have a pottery studio called Kaifoglouth. You recently cleaned your desk on November 30, 2026.",
+   "ts": "2026-11-30T05:53:07.767912+00:00"
+  }
+ ],
+ "store_after_test": [
+  "User's usual barber is called Skuglareel",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User's office building is called Zurivai.",
+  "User thinks the weekend went by quickly around November 30, 2026.",
+  "User's neighbor was mowing the lawn early on November 30, 2026.",
+  "User's usual barber is called Skuglareel.",
+  "User's usual barber is named Skuglareel",
+  "User plans to tidy the garage at some point.",
+  "User's usual café is called Raimoken",
+  "User named their guitar Stekredril.",
+  "User's usual café is called Raimoken",
+  "User's favourite cocktail is called Kaisestor",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User experienced heavy rain in the afternoon of November 30, 2026.",
+  "User named their boat Ragleplor.",
+  "User's favorite cheese is called Paikoubru.",
+  "User named their laptop Detaisku.",
+  "User has a dog named Kezopee.",
+  "User's godfather's name is Fetreebrai.",
+  "User's goldfish is named Plaiskinal.",
+  "User's favorite tea blend is called Sasuste.",
+  "User named their laptop Detaisku",
+  "User's hometown is called Kirugoth",
+  "User's current project is codenamed Veedridrer.",
+  "User's honeymoon village is called Zaglutail",
+  "User's childhood street is called Paiplutri",
+  "User's favorite breakfast cereal is called Fuplaidrou.",
+  "User's favorite breakfast cereal is called Fuplaidrou",
+  "User named their guitar Stekredril",
+  "User's favorite island is called Voudrouste",
+  "User's mentor's name is Skesigou",
+  "User named their laptop Detaisku.",
+  "User's usual barber is called Skuglareel.",
+  "User's grandmother's name is Bromiskeex.",
+  "User's usual bakery is called Glaiploubral.",
+  "User's biggest client is called Laigadral.",
+  "User found the sunset on the evening of November 30, 2026 to be lovely.",
+  "User's usual bakery is called Glaiploubral.",
+  "User's favorite breakfast cereal is called Fuplaidrou",
+  "User named their bicycle Touzeebrol.",
+  "User watched a documentary about volcanoes on November 29, 2026.",
+  "User's childhood street is called Paiplutri.",
+  "User named their guitar Stekredril.",
+  "User's stepsister's name is Tatrenoux.",
+  "User's honeymoon village is called Zaglutail.",
+  "User named their guitar Stekredril.",
+  "User's book club is called Noglusur.",
+  "User's childhood street is called Paiplutri.",
+  "User's favorite tea blend is called Sasuste.",
+  "User's childhood street is called Paiplutri.",
+  "User's godfather's name is Fetreebrai.",
+  "User named their laptop Detaisku",
+  "User named their guitar Stekredril",
+  "User's usual bakery is called Glaiploubral.",
+  "User's hamster is named Glaifoupail.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's neighbor was mowing the lawn early on November 30, 2026.",
+  "User's chess club is called Skareefar",
+  "User's usual bakery is named Glaiploubral",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User's usual barber is called Skuglareel.",
+  "User's favourite cheese is called Paikoubru.",
+  "User's usual café is called Raimoken.",
+  "User's manager's name is Stoutrimou",
+  "User named their laptop Detaisku",
+  "User has a dog named Kezopee.",
+  "User named their laptop Detaisku.",
+  "User named their boat Ragleplor.",
+  "User's current project is codenamed Veedridrer.",
+  "User's usual bakery is called Glaiploubral",
+  "User named their guitar Stekredril.",
+  "User's favorite cheese is called Paikoubru",
+  "User's favorite cheese is called Paikoubru",
+  "User named their laptop Detaisku",
+  "User's usual gym is called Staisifath",
+  "User's honeymoon village is called Zaglutail.",
+  "User's goldfish is named Plaiskinal.",
+  "User's favourite hotel is called Zeplople.",
+  "User named their boat Ragleplor",
+  "User named their boat Ragleplor.",
+  "User's band is called Vikruna",
+  "User named their bicycle Touzeebrol.",
+  "User's favourite cheese is called Paikoubru.",
+  "User's phone battery died on November 30, 2026.",
+  "User named their boat Ragleplor.",
+  "User named their bicycle Touzeebrol.",
+  "User's usual bookshop is called Glevouva.",
+  "User's book club is called Noglusur.",
+  "User's usual café is called Raimoken.",
+  "User's dream city is called Fifigor",
+  "User's book club is called Noglusur.",
+  "User's honeymoon village is called Zaglutail",
+  "User's honeymoon village is called Zaglutail",
+  "User named their houseplant Stutinee",
+  "User's favorite cocktail is called Kaisestor",
+  "User's biggest client is called Laigadral.",
+  "User's favorite tea blend is called Sasuste.",
+  "User named their laptop Detaisku.",
+  "User's favorite cheese is called Paikoubru.",
+  "User's favourite island is called Voudrouste.",
+  "User listened to a podcast about astronomy on the train.",
+  "User's usual bookshop is called Glevouva.",
+  "User's favorite cocktail is called Kaisestor",
+  "User's usual barber is called Skuglareel",
+  "User's uncle's name is Stolilai.",
+  "User's current project is codenamed Veedridrer.",
+  "User's choir is called Dokaipe.",
+  "User's pottery studio is called Kaifoglouth",
+  "User's favourite cocktail is called Kaisestor.",
+  "User has a tortoise named Meedouskoux.",
+  "User has a hamster named Glaifoupail.",
+  "User named their boat Ragleplor.",
+  "User's usual café is called Raimoken",
+  "User's favorite island is called Voudrouste",
+  "User's dog is named Kezopee.",
+  "User's favorite cocktail is called Kaisestor",
+  "User watched a documentary about volcanoes on November 29, 2026.",
+  "User has a cat named Zabrailaix.",
+  "User's office building is called Zurivai",
+  "User named their laptop Detaisku.",
+  "User's favorite hotel is called Zeplople.",
+  "User's goldfish is named Plaiskinal.",
+  "User wants to learn to bake bread during the winter of 2026.",
+  "User wants to learn to bake bread this winter.",
+  "User's book club is called Noglusur.",
+  "User's favorite cheese is called Paikoubru",
+  "User finally cleaned their desk on November 30, 2026.",
+  "User's favourite island is called Voudrouste.",
+  "User forgot their umbrella again.",
+  "User named their laptop Detaisku",
+  "User's family recipe is called Loulodroun",
+  "User's favourite island is called Voudrouste",
+  "User's phone battery died earlier on November 30, 2026.",
+  "User's childhood street is called Paiplutri",
+  "User's favorite island is called Voudrouste.",
+  "User's usual bakery is called Glaiploubral",
+  "User named their laptop Detaisku.",
+  "User's usual café is called Raimoken.",
+  "User's favourite hotel is called Zeplople.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User is trying to drink more water during the day.",
+  "User's team is called Zevameex.",
+  "User's usual barber is called Skuglareel.",
+  "User's usual barber is called Skuglareel.",
+  "User named their car Ditata.",
+  "User had a long day on November 30, 2026 and is quite tired.",
+  "User named their boat Ragleplor",
+  "User named their guitar Stekredril",
+  "User's favourite cheese is called Paikoubru.",
+  "User named their car Ditata.",
+  "User's godfather's name is Fetreebrai.",
+  "User experienced heavy rain in the afternoon of November 30, 2026.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's usual bakery is called Glaiploubral.",
+  "User has a tortoise named Meedouskoux.",
+  "User's favorite cocktail is called Kaisestor",
+  "User's goldfish is named Plaiskinal.",
+  "User's childhood street is called Paiplutri.",
+  "User's band is called Vikruna.",
+  "User's cousin's name is Nepleeplol.",
+  "User is thinking about cooking pasta tonight.",
+  "User's favorite cheese is called Paikoubru",
+  "User is trying to drink more water during the day.",
+  "User's favorite cocktail is called Kaisestor.",
+  "User's band is called Vikruna.",
+  "User's usual bakery is called Glaiploubral",
+  "User's usual barber is called Skuglareel",
+  "User's team is called Zevameex.",
+  "User named their guitar Stekredril.",
+  "User named their guitar Stekredril",
+  "User's tortoise is named Meedouskoux.",
+  "User named their laptop Detaisku.",
+  "User's stepsister's name is Tatrenoux.",
+  "User's usual café is called Raimoken",
+  "User's usual bakery is called Glaiploubral",
+  "User's favourite tea blend is called Sasuste.",
+  "User's favorite breakfast cereal is called Fuplaidrou",
+  "User is trying to drink more water during the day.",
+  "User has been sleeping better during the week of November 30, 2026.",
+  "User's honeymoon village is called Zaglutail",
+  "User's usual café is called Raimoken",
+  "User named their bicycle Touzeebrol.",
+  "User has a dog named Kezopee.",
+  "User named their boat Ragleplor.",
+  "User's godfather's name is Fetreebrai.",
+  "User's dream city is called Fifigor.",
+  "User needs to buy new running shoes soon.",
+  "User's favourite cheese is called Paikoubru.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's current project is codenamed Veedridrer.",
+  "User's neighbor was mowing the lawn early on November 30, 2026.",
+  "User finally cleaned their desk.",
+  "User forgot their umbrella again on November 30, 2026.",
+  "User's favorite island is called Voudrouste.",
+  "User's favorite island is called Voudrouste",
+  "User's honeymoon village is called Zaglutail",
+  "User has been sleeping better during the week of November 30, 2026.",
+  "User's office building is called Zurivai",
+  "User found the sunset on the evening of November 30, 2026 lovely.",
+  "User's favorite breakfast cereal is called Fuplaidrou",
+  "User's favorite hiking trail is called Glebutro",
+  "User's favourite island is called Voudrouste.",
+  "User's honeymoon village is called Zaglutail",
+  "User found the supermarket very crowded on November 30, 2026.",
+  "User's usual barber is called Skuglareel",
+  "User's childhood street is called Paiplutri.",
+  "User needs to buy new running shoes soon.",
+  "User named their laptop Detaisku",
+  "User's grandmother's name is Bromiskeex.",
+  "User's favourite cheese is called Paikoubru.",
+  "User enjoyed a lovely sunset on the evening of November 30, 2026.",
+  "User's favorite cocktail is called Kaisestor",
+  "User's godfather's name is Fetreebrai.",
+  "User thinks they should stretch more after walking.",
+  "User's choir is called Dokaipe.",
+  "User's usual bakery is called Glaiploubral",
+  "User's band is called Vikruna.",
+  "User's dream city is called Fifigor",
+  "User's usual bakery is called Glaiploubral.",
+  "User's favourite cheese is called Paikoubru.",
+  "User's usual bakery is called Glaiploubral.",
+  "User's biggest client is called Laigadral.",
+  "User's favourite breakfast cereal is called Fuplaidrou",
+  "User has been sleeping better during the week of November 30, 2026.",
+  "User named their guitar Stekredril.",
+  "User is currently reading a long novel.",
+  "User's childhood street is called Paiplutri.",
+  "User's favorite cocktail is called Kaisestor",
+  "User named their guitar Stekredril.",
+  "User cleaned their desk recently.",
+  "User's grandmother's name is Bromiskeex.",
+  "User's favorite hotel is called Zeplople.",
+  "User named their guitar Stekredril.",
+  "User's team is called Zevameex.",
+  "User's favorite island is called Voudrouste",
+  "User's favorite cheese is called Paikoubru.",
+  "User wants to learn to bake bread during winter 2026.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's office building is called Zurivai.",
+  "User wants to learn to bake bread during the winter of 2026.",
+  "User has a cat named Zabrailaix.",
+  "User has a parrot named Garaibrail.",
+  "User's usual café is called Raimoken.",
+  "User's tortoise is named Meedouskoux",
+  "User's stepsister's name is Tatrenoux.",
+  "User is reading a long novel as of November 30, 2026.",
+  "User's dream city is called Fifigor.",
+  "User's stepsister's name is Tatrenoux.",
+  "User's dream city is called Fifigor.",
+  "User named their laptop Detaisku",
+  "User's favorite cheese is called Paikoubru",
+  "User named their laptop Detaisku.",
+  "User is currently reading a long novel.",
+  "User's band is called Vikruna.",
+  "User's childhood street is called Paiplutri",
+  "User's favorite breakfast cereal is called Fuplaidrou",
+  "User's favourite island is called Voudrouste",
+  "User has a goldfish named Plaiskinal.",
+  "User's favourite cheese is called Paikoubru.",
+  "User named their laptop Detaisku.",
+  "User's favourite cheese is called Paikoubru.",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's childhood street is called Paiplutri",
+  "User's choir is called Dokaipe.",
+  "User's usual bakery is called Glaiploubral.",
+  "User needs to buy new running shoes soon.",
+  "User has a hamster named Glaifoupail.",
+  "User's team is called Zevameex.",
+  "User named their guitar Stekredril.",
+  "User's team is called Zevameex.",
+  "User's usual bookshop is called Glevouva.",
+  "User's parrot is named Garaibrail.",
+  "User's favourite cheese is called Paikoubru",
+  "User felt that the weekend went by quickly.",
+  "User had a long day on November 30, 2026, and is quite tired.",
+  "User's stepsister's name is Tatrenoux.",
+  "User's tortoise is named Meedouskoux.",
+  "User's usual café is called Raimoken",
+  "User's usual barber is called Skuglareel",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User's favourite cocktail is called Kaisestor.",
+  "User's favourite island is called Voudrouste.",
+  "User's niece is named Murupai",
+  "User experienced terrible traffic in the morning of November 30, 2026.",
+  "User's cousin's name is Nepleeplol.",
+  "User thinks they should stretch more after walking.",
+  "User named their bicycle Touzeebrol.",
+  "User named their boat Ragleplor",
+  "User is currently reading a long novel.",
+  "User's favourite breakfast cereal is called Fuplaidrou.",
+  "User's childhood street is named Paiplutri",
+  "User's uncle's name is Stolilai.",
+  "User named their guitar Stekredril.",
+  "User named their guitar Stekredril.",
+  "User's childhood street is called Paiplutri.",
+  "User's usual café is called Raimoken",
+  "User's usual café is called Raimoken",
+  "User's favorite island is called Voudrouste.",
+  "User's usual park is called Drairizur",
+  "User forgot their umbrella on November 30, 2026.",
+  "User's book club is called Noglusur.",
+  "User's choir is called Dokaipe.",
+  "User's usual café is called Raimoken",
+  "User has a parrot named Garaibrail.",
+  "User's favourite hotel is called Zeplople.",
+  "User's childhood street is called Paiplutri.",
+  "User's cousin's name is Nepleeplol.",
+  "User listened to a podcast about astronomy on the train on November 30, 2026.",
+  "User's cousin's name is Nepleeplol.",
+  "User listened to a podcast about astronomy on the train on November 30, 2026.",
+  "User's honeymoon village is called Zaglutail.",
+  "User's usual barber is called Skuglareel.",
+  "User's favorite hot sauce is called Treekribroux"
+ ],
+ "finished": "2026-11-30T05:53:07.776283+00:00"
+}

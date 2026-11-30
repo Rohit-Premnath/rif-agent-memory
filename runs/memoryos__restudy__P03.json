@@ -1,0 +1,2056 @@
+{
+ "run_id": "memoryos__restudy__P03",
+ "system": "memoryos",
+ "adapter": "memoryos",
+ "condition": "restudy",
+ "persona": "P03",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T07:21:22.557124+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T07:21:22.557155+00:00",
+   "end": "2026-11-30T07:23:21.414472+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T07:23:21.443541+00:00",
+   "end": "2026-11-30T07:25:37.233425+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T07:25:37.233432+00:00",
+   "end": "2026-11-30T07:27:37.717773+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T07:27:37.717801+00:00",
+   "end": "2026-11-30T07:27:49.582496+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 143,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T07:23:21.443366+00:00",
+    "stored_facts": 48,
+    "stored_units": 143
+   }
+  ],
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P03_possessions_1",
+   "restudy": "I named my boat Kruglaste.",
+   "ts": "2026-11-30T07:23:23.970330+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_places_4",
+   "restudy": "My usual barber is called Sakrerix.",
+   "ts": "2026-11-30T07:23:34.471377+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_travel_3",
+   "restudy": "My honeymoon village is called Baimeester.",
+   "ts": "2026-11-30T07:23:36.713501+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_travel_4",
+   "restudy": "My favourite hotel is called Sateeduth.",
+   "ts": "2026-11-30T07:23:38.727971+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_relatives_5",
+   "restudy": "My stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T07:23:40.939398+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_travel_0",
+   "restudy": "My hometown is called Stuseefun.",
+   "ts": "2026-11-30T07:23:42.638813+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_relatives_2",
+   "restudy": "My cousin's name is Stoskeskeel.",
+   "ts": "2026-11-30T07:23:44.608917+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_possessions_5",
+   "restudy": "I named my houseplant Laistatron.",
+   "ts": "2026-11-30T07:23:55.602546+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_possessions_0",
+   "restudy": "I named my car Louzizur.",
+   "ts": "2026-11-30T07:23:57.571406+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_places_2",
+   "restudy": "My usual bakery is called Kaivava.",
+   "ts": "2026-11-30T07:23:59.790766+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_places_5",
+   "restudy": "My usual park is called Peeseelail.",
+   "ts": "2026-11-30T07:24:02.034454+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P03_relatives_3",
+   "restudy": "My niece's name is Vitukrol.",
+   "ts": "2026-11-30T07:24:04.183336+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_travel_3",
+   "restudy": "My honeymoon village is called Baimeester.",
+   "ts": "2026-11-30T07:24:06.463676+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_relatives_2",
+   "restudy": "My cousin's name is Stoskeskeel.",
+   "ts": "2026-11-30T07:24:08.673915+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_relatives_5",
+   "restudy": "My stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T07:24:11.571245+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_possessions_0",
+   "restudy": "I named my car Louzizur.",
+   "ts": "2026-11-30T07:24:13.239695+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_possessions_5",
+   "restudy": "I named my houseplant Laistatron.",
+   "ts": "2026-11-30T07:24:26.002002+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_places_4",
+   "restudy": "My usual barber is called Sakrerix.",
+   "ts": "2026-11-30T07:24:28.301533+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_possessions_1",
+   "restudy": "I named my boat Kruglaste.",
+   "ts": "2026-11-30T07:24:30.199815+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_places_5",
+   "restudy": "My usual park is called Peeseelail.",
+   "ts": "2026-11-30T07:24:32.423378+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_relatives_3",
+   "restudy": "My niece's name is Vitukrol.",
+   "ts": "2026-11-30T07:24:34.478673+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_travel_0",
+   "restudy": "My hometown is called Stuseefun.",
+   "ts": "2026-11-30T07:24:36.365296+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_places_2",
+   "restudy": "My usual bakery is called Kaivava.",
+   "ts": "2026-11-30T07:24:38.586362+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P03_travel_4",
+   "restudy": "My favourite hotel is called Sateeduth.",
+   "ts": "2026-11-30T07:24:40.629467+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_relatives_5",
+   "restudy": "My stepsister's name is Plefidrail.",
+   "ts": "2026-11-30T07:24:42.599281+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_relatives_3",
+   "restudy": "My niece's name is Vitukrol.",
+   "ts": "2026-11-30T07:24:54.964882+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_possessions_1",
+   "restudy": "I named my boat Kruglaste.",
+   "ts": "2026-11-30T07:24:57.135003+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_relatives_2",
+   "restudy": "My cousin's name is Stoskeskeel.",
+   "ts": "2026-11-30T07:24:58.981520+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_places_5",
+   "restudy": "My usual park is called Peeseelail.",
+   "ts": "2026-11-30T07:25:00.844726+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_possessions_5",
+   "restudy": "I named my houseplant Laistatron.",
+   "ts": "2026-11-30T07:25:02.866459+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_travel_4",
+   "restudy": "My favourite hotel is called Sateeduth.",
+   "ts": "2026-11-30T07:25:04.672685+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_travel_0",
+   "restudy": "My hometown is called Stuseefun.",
+   "ts": "2026-11-30T07:25:06.702984+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_places_4",
+   "restudy": "My usual barber is called Sakrerix.",
+   "ts": "2026-11-30T07:25:08.804057+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_places_2",
+   "restudy": "My usual bakery is called Kaivava.",
+   "ts": "2026-11-30T07:25:11.161464+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_travel_3",
+   "restudy": "My honeymoon village is called Baimeester.",
+   "ts": "2026-11-30T07:25:24.544483+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P03_possessions_0",
+   "restudy": "I named my car Louzizur.",
+   "ts": "2026-11-30T07:25:37.233401+00:00"
+  }
+ ],
+ "test": [
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "page_b7587e77",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_e8483f5c",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_fd14b25c",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_1b51ee8a",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_7d0a9162",
+     "text": "User: My favourite hiking trail is called Kotroleeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_b63073a8",
+     "text": "User: My usual café is called Skeepoukux.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c1b2c385",
+     "text": "User: My usual park is called Peeseelail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c205c2f1",
+     "text": "User: My usual park is called Peeseelail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_8fd401ee",
+     "text": "User: My usual park is called Peeseelail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_8cc13d24",
+     "text": "User: My usual park is called Peeseelail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Usual park: Peeseelail (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Honeymoon village: Baimeester (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:23:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:21:40)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister name: Plefidrail (Timestamp: 2026-11-30 07:23:38)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Manager's name: Naikeepail (Timestamp: 2026-11-30 07:21:49)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "You go regularly to the following places:\n\n- Favourite hotel: Sateeduth\n- Usual café: Skeepoukux\n- Usual park: Peeseelail",
+   "ts": "2026-11-30T07:27:39.330324+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "page_52c5771a",
+     "text": "User: My childhood street is called Glibrugleth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_5533c1d9",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ec2338ee",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_3cc19848",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ca752273",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_02ae766a",
+     "text": "User: My cousin's name is Stoskeskeel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_cd5351a6",
+     "text": "User: My usual bookshop is called Meepaibrou.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_946bcc36",
+     "text": "User: My mentor's name is Zeloreel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_816d6869",
+     "text": "User: My niece's name is Vitukrol.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_574f6d18",
+     "text": "User: My niece's name is Vitukrol.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Paifeeplee (Timestamp: 2026-11-30 07:22:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bicycle name: Laibraigouth (Timestamp: 2026-11-30 07:22:51)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister name: Plefidrail (Timestamp: 2026-11-30 07:23:38)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Car name: Louzizur (Timestamp: 2026-11-30 07:23:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Car name: Louzizur (Timestamp: 2026-11-30 07:25:24)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Car name: Louzizur (Timestamp: 2026-11-30 07:22:00)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "You have named your houseplant Laistatron, your bicycle Laibraigouth, and your car Louzizur.",
+   "ts": "2026-11-30T07:27:40.734972+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "page_cf0e4e6e",
+     "text": "User: My dog is named Trogleezou.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_fa9116ae",
+     "text": "User: My hamster is named Taimeeglex.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_9fdc5147",
+     "text": "User: My parrot is named Seedrutree.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_3cc19848",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ec2338ee",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_5533c1d9",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_ca752273",
+     "text": "User: I named my houseplant Laistatron.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c52d4bd0",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_e32e3a8b",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_14356e4a",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Dog name: Trogleezou (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cat name: Faskoustoul (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hamster name: Taimeeglex (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Parrot name: Seedrutree (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Goldfish name: Loplaira (Timestamp: 2026-11-30 07:22:43)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Usual park: Peeseelail (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "You have a dog named Trogleezou, a hamster named Taimeeglex, a parrot named Seedrutree, and a goldfish named Loplaira.",
+   "ts": "2026-11-30T07:27:42.103644+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "page_361a13c1",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_bf2a5016",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_946bcc36",
+     "text": "User: My mentor's name is Zeloreel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_db6bc2e9",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c52d4bd0",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_e32e3a8b",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_14356e4a",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_b63073a8",
+     "text": "User: My usual café is called Skeepoukux.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hot sauce: Gloubouzu (Timestamp: 2026-11-30 07:22:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Manager's name: Naikeepail (Timestamp: 2026-11-30 07:21:49)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister name: Plefidrail (Timestamp: 2026-11-30 07:23:38)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bakery name: Kaivava (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "I remember your manager's name is Naikeepail.",
+   "ts": "2026-11-30T07:27:43.172886+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "page_0cde8f9e",
+     "text": "User: My grandmother's name is Zopeenu.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_7fbd4f21",
+     "text": "User: My uncle's name is Futrekeeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_02ae766a",
+     "text": "User: My cousin's name is Stoskeskeel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_8f1b9330",
+     "text": "User: My cousin's name is Stoskeskeel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_0bb619ec",
+     "text": "User: My cousin's name is Stoskeskeel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_562c2b34",
+     "text": "User: My cousin's name is Stoskeskeel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_111458a1",
+     "text": "User: My godfather's name is Paifeeplee.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_a6e82903",
+     "text": "User: My stepsister's name is Plefidrail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_548a65d1",
+     "text": "User: My stepsister's name is Plefidrail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_1ee65655",
+     "text": "User: My stepsister's name is Plefidrail.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Paifeeplee (Timestamp: 2026-11-30 07:22:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister name: Plefidrail (Timestamp: 2026-11-30 07:23:38)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:23:41)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Here’s what I remember about your relatives:\n\n- Grandmother's name: Zopeenu\n- Uncle's name: Futrekeeth\n- Cousin's name: Stoskeskeel\n- Godfather's name: Paifeeplee\n- Stepsister's name: Plefidrail\n- Niece's name: Vitukrol",
+   "ts": "2026-11-30T07:27:44.828594+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "page_e8483f5c",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_b7587e77",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_fd14b25c",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_1b51ee8a",
+     "text": "User: My favourite hotel is called Sateeduth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_7d0a9162",
+     "text": "User: My favourite hiking trail is called Kotroleeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_bf2a5016",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_68983151",
+     "text": "User: My dream city is called Mekredeer.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_b63073a8",
+     "text": "User: My usual café is called Skeepoukux.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Honeymoon village: Baimeester (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:23:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:21:40)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Usual park: Peeseelail (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Paifeeplee (Timestamp: 2026-11-30 07:22:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Boat name: Kruglaste (Timestamp: 2026-11-30 07:24:55)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Boat name: Kruglaste (Timestamp: 2026-11-30 07:23:21)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Here’s what I remember about places from your life and travels:\n\n- Favourite hotel: Sateeduth\n- Favourite island: Dougumu\n- Childhood street: Glibrugleth\n- Honeymoon village: Baimeester\n- Hometown: Stuseefun\n- Usual park: Peeseelail",
+   "ts": "2026-11-30T07:27:46.937780+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "page_bf2a5016",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_7d0a9162",
+     "text": "User: My favourite hiking trail is called Kotroleeth.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_946bcc36",
+     "text": "User: My mentor's name is Zeloreel.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_946d2691",
+     "text": "User: My family recipe is called Kegloutee.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_b63073a8",
+     "text": "User: My usual café is called Skeepoukux.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Godfather's name: Paifeeplee (Timestamp: 2026-11-30 07:22:27)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Honeymoon village: Baimeester (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bicycle name: Laibraigouth (Timestamp: 2026-11-30 07:22:51)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Usual park: Peeseelail (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Manager's name: Naikeepail (Timestamp: 2026-11-30 07:21:49)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "I don't remember.",
+   "ts": "2026-11-30T07:27:47.995513+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "page_69565799",
+     "text": "User: My favourite breakfast cereal is called Leezulol.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_49e657bd",
+     "text": "User: My favourite cheese is called Deebrobra.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_d0af69b5",
+     "text": "User: My favourite cocktail is called Foudreeme.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_946d2691",
+     "text": "User: My family recipe is called Kegloutee.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_e139afaa",
+     "text": "User: My favourite hot sauce is called Gloubouzu.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_c52d4bd0",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_db6bc2e9",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_14356e4a",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_e32e3a8b",
+     "text": "User: My usual bakery is called Kaivava.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": "page_b63073a8",
+     "text": "User: My usual café is called Skeepoukux.\nAssistant: Got it, I'll remember that.",
+     "score": null,
+     "src": "mid_term_page"
+    },
+    {
+     "id": null,
+     "text": "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Favourite hot sauce: Gloubouzu (Timestamp: 2026-11-30 07:22:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Bakery name: Kaivava (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Honeymoon village: Baimeester (2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:21:23)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Usual park: Peeseelail (Timestamp: 2026-11-30)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:21:40)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:23:41)",
+     "score": null,
+     "src": "user_knowledge"
+    },
+    {
+     "id": null,
+     "text": "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+     "score": null,
+     "src": "user_knowledge"
+    }
+   ],
+   "reply": "Here are your food and drink favourites:\n\n- Favourite breakfast cereal: Leezulol\n- Favourite cheese: Deebrobra\n- Favourite cocktail: Foudreeme\n- Favourite hot sauce: Gloubouzu\n- Family recipe: Kegloutee",
+   "ts": "2026-11-30T07:27:49.582481+00:00"
+  }
+ ],
+ "store_after_test": [
+  "- Assistant remembered names at 2026-11-30",
+  "- Assistant remembered data at 2026-11-30 07:21:22",
+  "- Assistant remembered data at 2026-11-30 07:21:23",
+  "- Assistant remembered data at 2026-11-30 07:21:23",
+  "- Assistant remembered data at 2026-11-30 07:21:40",
+  "- Assistant remembered barber name at 2026-11-30 07:21:23",
+  "- Assistant remembered cat name at 2026-11-30 07:21:36",
+  "- Assistant remembered boat name at 2026-11-30 07:21:38",
+  "- Assistant remembered guitar name at 2026-11-30 07:21:44",
+  "- Assistant remembered name at 2026-11-30 07:21:46",
+  "- Assistant remembered name at 2026-11-30 07:21:49",
+  "- Assistant remembered name at 2026-11-30 07:22:00",
+  "- Assistant remembered name at 2026-11-30 07:22:25",
+  "- Assistant remembered user preferences at various times.",
+  "- Assistant remembered information at 2026-11-30 07:22:27",
+  "- Assistant remembered information at 2026-11-30 07:22:43",
+  "- Assistant remembered information at 2026-11-30 07:22:51",
+  "- Assistant remembered information at 2026-11-30 07:23:15",
+  "- Assistant remembered boat name at 2026-11-30 07:23:21",
+  "- Assistant remembered barber name at 2026-11-30 07:23:24",
+  "- Assistant remembered stepsister name at 2026-11-30 07:23:38",
+  "- Assistant remembered cousin name at 2026-11-30 07:23:42",
+  "- Assistant remembered car name at 2026-11-30 07:23:55",
+  "- Assistant remembered cousin's name at 2026-11-30 07:24:06",
+  "- Assistant remembered stepsister's name at 2026-11-30 07:24:08",
+  "- Assistant remembered barber name at 2026-11-30",
+  "- Assistant remembered boat name at 2026-11-30",
+  "- Assistant remembered niece's name at 2026-11-30",
+  "- Assistant remembered stepsister's name at 2026-11-30",
+  "- Assistant remembered data at 2026-11-30 07:23:41",
+  "- Assistant remembered data at 2026-11-30 07:24:02",
+  "- Assistant remembered data at 2026-11-30 07:24:34",
+  "- Assistant remembered data at 2026-11-30 07:24:42",
+  "- Assistant remembered user park name at multiple timestamps (2026-11-30 07:22:45, 07:23:59, 07:24:30, 07:24:59)",
+  "- Assistant remembered houseplant name at multiple timestamps (2026-11-30 07:23:07, 07:23:44, 07:24:13, 07:25:00)",
+  "- Assistant remembered user’s favourite hotel at multiple timestamps (2026-11-30 07:23:09, 07:23:36, 07:24:38, 07:25:02)",
+  "- Assistant remembered bakery name at multiple timestamps (2026-11-30 07:22:07, 07:23:57, 07:24:36, 07:25:08)",
+  "- Assistant remembered user data at multiple times (2026-11-30)",
+  "- Assistant remembered boat name at 2026-11-30 07:24:55",
+  "- Assistant remembered cousin's name at 2026-11-30 07:24:57",
+  "- Assistant remembered barber's name at 2026-11-30 07:25:06",
+  "- Assistant remembered car name at 2026-11-30 07:25:24",
+  "**Updated User Profile:**\n\n1. **Animal Concern (High)**: The user demonstrates a strong interest in animals, as evidenced by their engagement in naming their cat Faskoustoul and their goldfish Loplaira. This indicates a high level of care and concern for their pets.\n\n2. **Need for Belonging (Medium)**: The act of sharing the names of their pets, barber, boat, guitar, stepsister, manager, car, uncle, grandmother, and now personal favorites like breakfast cereal, island, hot sauce, cheese, and their niece suggests a desire for connection and sharing personal aspects of their life, indicating a medium level of need for belonging.\n\n3. **Emotional Expression (Medium)**: The user expresses personal aspects of their life through the naming of their cat, goldfish, bicycle, niece, and other possessions, which suggests a medium preference for emotional expression, as they are comfortable sharing this information.\n\n4. **Helpfulness (High)**: The user expects the AI to remember the names of their barber, cat, goldfish, bicycle, grandmother, niece, and other personal identifiers, indicating a high expectation for the AI to be helpful and supportive in retaining personal information.\n\n5. **Instruction Compliance (High)**: The user provides clear instructions by naming various individuals and possessions, and the AI's compliance in acknowledging this indicates that the user values adherence to their requests.\n\n6. **Conciseness (High)**: The user communicates in a straightforward and brief manner when naming their barber, pets, family members, and favorite items, reflecting a preference for concise communication.\n\n7. **Coherence (High)**: The user’s statements are clear and logically structured, demonstrating a preference for coherent communication.\n\n8. **Need for Autonomy (Medium)**: The user independently shares personal information such as names of their barber, cat, goldfish, bicycle, grandmother, niece, and favorite food items, suggesting a medium preference for making their own choices and decisions without external influence.\n\n9. **Cognitive Needs (Medium)**: The user’s engagement in sharing specific names and favorite items indicates a desire for knowledge and understanding about their personal history and interests, reflecting a medium level of cognitive curiosity.\n\n10. **Need for Achievement (Medium)**: The user’s act of naming their boat, guitar, car, goldfish, bicycle, niece, and favorite food items suggests a sense of personal accomplishment and pride in ownership, indicating a medium level of value placed on achievements.\n\n11. **Need for Order (Medium)**: The user’s systematic sharing of names and favorites in a structured manner suggests a medium preference for organization and clarity in their communication.\n\n12. **Openness (Medium)**: The user’s willingness to share unique names like Kruglaste for their boat and Plefidrail for their stepsister, along with their hometown Stuseefun and niece Vitukrol, indicates a medium level of openness to new ideas and experiences, as they embrace creativity in naming.\n\n13. **Need for Security (Medium)**: The user’s consistent sharing of personal identifiers and names suggests a desire for stability and familiarity in their interactions, reflecting a medium level of concern for security.\n\n14. **Need for Self-Esteem (Medium)**: The user’s pride in naming their boat, niece, and sharing personal identifiers indicates a medium level of desire for recognition and respect from others, as they take ownership of their choices and preferences.\n\n15. **Cognitive Needs (Medium)**: The user’s recent naming of their houseplant Laistatron indicates a continued desire for knowledge and understanding about their personal interests, reflecting a medium level of cognitive curiosity.\n\n16. **Need for Achievement (Medium)**: The user’s repeated emphasis on their favorite hotel, Sateeduth, suggests a sense of personal pride and ownership in their preferences, reinforcing their medium level of value placed on achievements.\n\n17. **Need for Order (Medium)**: The user’s repeated emphasis on their usual bakery, Kaivava, reflects a preference for consistency and routine in their choices, indicating a medium level of need for order in their life.\n\n18. **Need for Autonomy (Medium)**: The user’s insistence on repeating the name of their honeymoon village, Baimeester, suggests a desire for control over their narrative and the importance of this detail to them, reinforcing their medium preference for autonomy.\n\n19. **Complexity (Medium)**: The user’s engagement in naming various personal items and family members suggests a medium preference for detailed information, as they provide specific names that reflect their personal connections.\n\nThis profile reflects the user's personality preferences based on their recent interactions, emphasizing their affinity for animals, straightforward communication style, and a desire for the AI to assist in remembering personal details. The addition of new names shared in the latest conversation further illustrates the user's inclination to connect through personal identifiers and their organized approach to sharing information.",
+  "- Parrot name: Seedrutree (2026-11-30)",
+  "- Dog name: Trogleezou (2026-11-30)",
+  "- Tortoise name: Pedimai (2026-11-30)",
+  "- Hamster name: Taimeeglex (2026-11-30)",
+  "- Childhood street: Glibrugleth (Timestamp: 2026-11-30 07:21:22)",
+  "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:21:23)",
+  "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:21:23)",
+  "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:21:40)",
+  "- Barber name: Sakrerix (2026-11-30)",
+  "- Cat name: Faskoustoul (2026-11-30)",
+  "- Boat name: Kruglaste (2026-11-30)",
+  "- Guitar name: Gokraigli (2026-11-30)",
+  "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:21:46)",
+  "- Manager's name: Naikeepail (Timestamp: 2026-11-30 07:21:49)",
+  "- Car name: Louzizur (Timestamp: 2026-11-30 07:22:00)",
+  "- Uncle's name: Futrekeeth (Timestamp: 2026-11-30 07:22:25)",
+  "- Favourite breakfast cereal: Leezulol (Timestamp: 2026-11-30 07:21:22)",
+  "- Favourite island: Dougumu (Timestamp: 2026-11-30 07:22:04)",
+  "- Favourite hot sauce: Gloubouzu (Timestamp: 2026-11-30 07:22:41)",
+  "- Favourite cheese: Deebrobra (Timestamp: 2026-11-30 07:23:02)",
+  "- Godfather's name: Paifeeplee (Timestamp: 2026-11-30 07:22:27)",
+  "- Goldfish name: Loplaira (Timestamp: 2026-11-30 07:22:43)",
+  "- Bicycle name: Laibraigouth (Timestamp: 2026-11-30 07:22:51)",
+  "- Grandmother's name: Zopeenu (Timestamp: 2026-11-30 07:23:15)",
+  "- Boat name: Kruglaste (Timestamp: 2026-11-30 07:23:21)",
+  "- Barber name: Sakrerix (Timestamp: 2026-11-30 07:23:24)",
+  "- Stepsister name: Plefidrail (Timestamp: 2026-11-30 07:23:38)",
+  "- Cousin name: Stoskeskeel (Timestamp: 2026-11-30 07:23:42)",
+  "- Car name: Louzizur (Timestamp: 2026-11-30 07:23:55)",
+  "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:06)",
+  "- Stepsister's name: Plefidrail (Timestamp: 2026-11-30 07:24:08)",
+  "- Barber name: Sakrerix (2026-11-30)",
+  "- Boat name: Kruglaste (2026-11-30)",
+  "- Niece's name: Vitukrol (2026-11-30)",
+  "- Stepsister's name: Plefidrail (2026-11-30)",
+  "- Hometown: Stuseefun (Timestamp: 2026-11-30 07:23:41)",
+  "- Niece's name: Vitukrol (Timestamp: 2026-11-30 07:24:02)",
+  "- Usual park: Peeseelail (Timestamp: 2026-11-30)",
+  "- Houseplant name: Laistatron (Timestamp: 2026-11-30)",
+  "- Favourite hotel: Sateeduth (Timestamp: 2026-11-30)",
+  "- Bakery name: Kaivava (Timestamp: 2026-11-30)",
+  "- Honeymoon village: Baimeester (2026-11-30)",
+  "- Boat name: Kruglaste (Timestamp: 2026-11-30 07:24:55)",
+  "- Cousin's name: Stoskeskeel (Timestamp: 2026-11-30 07:24:57)",
+  "- Barber's name: Sakrerix (Timestamp: 2026-11-30 07:25:06)",
+  "- Car name: Louzizur (Timestamp: 2026-11-30 07:25:24)",
+  "User shares parrot's name.",
+  "My parrot is named Seedrutree.",
+  "Got it, I'll remember that.",
+  "My dog is named Trogleezou.",
+  "Got it, I'll remember that.",
+  "My tortoise is named Pedimai.",
+  "Got it, I'll remember that.",
+  "My hamster is named Taimeeglex.",
+  "Got it, I'll remember that.",
+  "User shares childhood street name.",
+  "My childhood street is called Glibrugleth.",
+  "Got it, I'll remember that.",
+  "My niece's name is Vitukrol.",
+  "Got it, I'll remember that.",
+  "My cousin's name is Stoskeskeel.",
+  "Got it, I'll remember that.",
+  "My hometown is called Stuseefun.",
+  "Got it, I'll remember that.",
+  "My hometown is called Stuseefun.",
+  "Got it, I'll remember that.",
+  "My niece's name is Vitukrol.",
+  "Got it, I'll remember that.",
+  "My hometown is called Stuseefun.",
+  "Got it, I'll remember that.",
+  "My niece's name is Vitukrol.",
+  "Got it, I'll remember that.",
+  "My hometown is called Stuseefun.",
+  "Got it, I'll remember that.",
+  "User shares favorite cereal.",
+  "My favourite breakfast cereal is called Leezulol.",
+  "Got it, I'll remember that.",
+  "My favourite island is called Dougumu.",
+  "Got it, I'll remember that.",
+  "My favourite hot sauce is called Gloubouzu.",
+  "Got it, I'll remember that.",
+  "My favourite cheese is called Deebrobra.",
+  "Got it, I'll remember that.",
+  "My favourite tea blend is called Skaikruplin.",
+  "Got it, I'll remember that.",
+  "User mentions office building name.",
+  "My office building is called Neepagain.",
+  "Got it, I'll remember that.",
+  "User mentions their barber's name.",
+  "My usual barber is called Sakrerix.",
+  "Got it, I'll remember that.",
+  "My cat is named Faskoustoul.",
+  "Got it, I'll remember that.",
+  "I named my boat Kruglaste.",
+  "Got it, I'll remember that.",
+  "I named my guitar Gokraigli.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Plefidrail.",
+  "Got it, I'll remember that.",
+  "My manager's name is Naikeepail.",
+  "Got it, I'll remember that.",
+  "I named my car Louzizur.",
+  "Got it, I'll remember that.",
+  "My uncle's name is Futrekeeth.",
+  "Got it, I'll remember that.",
+  "My godfather's name is Paifeeplee.",
+  "Got it, I'll remember that.",
+  "My goldfish is named Loplaira.",
+  "Got it, I'll remember that.",
+  "I named my bicycle Laibraigouth.",
+  "Got it, I'll remember that.",
+  "My grandmother's name is Zopeenu.",
+  "Got it, I'll remember that.",
+  "I named my boat Kruglaste.",
+  "Got it, I'll remember that.",
+  "My usual barber is called Sakrerix.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Plefidrail.",
+  "Got it, I'll remember that.",
+  "My cousin's name is Stoskeskeel.",
+  "Got it, I'll remember that.",
+  "I named my car Louzizur.",
+  "Got it, I'll remember that.",
+  "My cousin's name is Stoskeskeel.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Plefidrail.",
+  "Got it, I'll remember that.",
+  "I named my car Louzizur.",
+  "Got it, I'll remember that.",
+  "My usual barber is called Sakrerix.",
+  "Got it, I'll remember that.",
+  "I named my boat Kruglaste.",
+  "Got it, I'll remember that.",
+  "My niece's name is Vitukrol.",
+  "Got it, I'll remember that.",
+  "My stepsister's name is Plefidrail.",
+  "Got it, I'll remember that.",
+  "I named my boat Kruglaste.",
+  "Got it, I'll remember that.",
+  "My cousin's name is Stoskeskeel.",
+  "Got it, I'll remember that.",
+  "My usual barber is called Sakrerix.",
+  "Got it, I'll remember that.",
+  "I named my car Louzizur.",
+  "Got it, I'll remember that.",
+  "User shares choir name.",
+  "My choir is called Vebeba.",
+  "Got it, I'll remember that.",
+  "My band is called Zastaistuth.",
+  "Got it, I'll remember that.",
+  "User shares chess club name.",
+  "My chess club is called Tuloudrir.",
+  "Got it, I'll remember that.",
+  "My book club is called Plaiskiglur.",
+  "Got it, I'll remember that.",
+  "My team is called Naizougix.",
+  "Got it, I'll remember that.",
+  "User mentions their gym name.",
+  "My usual gym is called Skuploumai.",
+  "Got it, I'll remember that.",
+  "User shares project codename.",
+  "My current project is codenamed Mepaimu.",
+  "Got it, I'll remember that.",
+  "My pottery studio is called Remeekreex.",
+  "Got it, I'll remember that.",
+  "User mentions their mentor's name.",
+  "My mentor's name is Zeloreel.",
+  "Got it, I'll remember that.",
+  "User mentions favorite café.",
+  "My usual café is called Skeepoukux.",
+  "Got it, I'll remember that.",
+  "User shares a family recipe.",
+  "My family recipe is called Kegloutee.",
+  "Got it, I'll remember that.",
+  "User's favorite bakery is Kaivava.",
+  "My usual bakery is called Kaivava.",
+  "Got it, I'll remember that.",
+  "My usual bakery is called Kaivava.",
+  "Got it, I'll remember that.",
+  "My usual bakery is called Kaivava.",
+  "Got it, I'll remember that.",
+  "My usual bakery is called Kaivava.",
+  "Got it, I'll remember that.",
+  "User shares favorite hiking trail.",
+  "My favourite hiking trail is called Kotroleeth.",
+  "Got it, I'll remember that.",
+  "User mentions their usual park.",
+  "My usual park is called Peeseelail.",
+  "Got it, I'll remember that.",
+  "My usual park is called Peeseelail.",
+  "Got it, I'll remember that.",
+  "My usual park is called Peeseelail.",
+  "Got it, I'll remember that.",
+  "My usual park is called Peeseelail.",
+  "Got it, I'll remember that.",
+  "User shares honeymoon village name.",
+  "My honeymoon village is called Baimeester.",
+  "Got it, I'll remember that.",
+  "My honeymoon village is called Baimeester.",
+  "Got it, I'll remember that.",
+  "My honeymoon village is called Baimeester.",
+  "Got it, I'll remember that.",
+  "My honeymoon village is called Baimeester.",
+  "Got it, I'll remember that.",
+  "User's ideal city name is Mekredeer.",
+  "My dream city is called Mekredeer.",
+  "Got it, I'll remember that.",
+  "User's favorite cocktail is Foudreeme.",
+  "My favourite cocktail is called Foudreeme.",
+  "Got it, I'll remember that.",
+  "User shares their usual bookshop name.",
+  "My usual bookshop is called Meepaibrou.",
+  "Got it, I'll remember that.",
+  "User named their houseplant Laistatron.",
+  "I named my houseplant Laistatron.",
+  "Got it, I'll remember that.",
+  "I named my houseplant Laistatron.",
+  "Got it, I'll remember that.",
+  "I named my houseplant Laistatron.",
+  "Got it, I'll remember that.",
+  "I named my houseplant Laistatron.",
+  "Got it, I'll remember that.",
+  "User's favorite hotel is Sateeduth.",
+  "My favourite hotel is called Sateeduth.",
+  "Got it, I'll remember that.",
+  "My favourite hotel is called Sateeduth.",
+  "Got it, I'll remember that.",
+  "My favourite hotel is called Sateeduth.",
+  "Got it, I'll remember that.",
+  "My favourite hotel is called Sateeduth.",
+  "Got it, I'll remember that.",
+  "User names laptop Dedreeden.",
+  "I named my laptop Dedreeden.",
+  "Got it, I'll remember that.",
+  "User mentions biggest client.",
+  "My biggest client is called Trebreelee.",
+  "Got it, I'll remember that.",
+  "User expresses tiredness after a long day.",
+  "I had a long day today and I'm quite tired.",
+  "Got it, I'll remember that.",
+  "User mentions heavy rain.",
+  "It rained heavily this afternoon.",
+  "Got it, I'll remember that.",
+  "Assistant acknowledges user's statement.",
+  "It rained heavily this afternoon.",
+  "Got it, I'll remember that.",
+  "The traffic was terrible this morning.",
+  "Got it, I'll remember that.",
+  "My phone battery died earlier.",
+  "Got it, I'll remember that.",
+  "User plans to cook pasta.",
+  "I'm thinking about cooking pasta tonight.",
+  "Got it, I'll remember that.",
+  "User reports bad traffic.",
+  "The traffic was terrible this morning.",
+  "Got it, I'll remember that.",
+  "User watched a documentary about volcanoes.",
+  "I watched a documentary about volcanoes yesterday.",
+  "Got it, I'll remember that.",
+  "User's phone battery died.",
+  "My phone battery died earlier.",
+  "Got it, I'll remember that.",
+  "User plans to buy new running shoes.",
+  "I need to buy new running shoes soon.",
+  "Got it, I'll remember that.",
+  "User feels the weekend passed quickly.",
+  "The weekend went by really quickly.",
+  "Got it, I'll remember that.",
+  "User enjoyed an astronomy podcast.",
+  "I listened to a podcast about astronomy on the train.",
+  "Got it, I'll remember that.",
+  "User cleaned their desk.",
+  "I finally cleaned my desk.",
+  "Got it, I'll remember that.",
+  "I'm trying to drink more water during the day.",
+  "Got it, I'll remember that.",
+  "The sunset this evening was lovely.",
+  "Got it, I'll remember that.",
+  "I'm reading a long novel at the moment.",
+  "Got it, I'll remember that.",
+  "I forgot my umbrella again.",
+  "Got it, I'll remember that.",
+  "I want to learn to bake bread this winter.",
+  "Got it, I'll remember that.",
+  "My neighbour was mowing the lawn early today.",
+  "Got it, I'll remember that.",
+  "I've been sleeping better this week.",
+  "Got it, I'll remember that.",
+  "I think I should stretch more after walking.",
+  "Got it, I'll remember that.",
+  "The supermarket was very crowded.",
+  "Got it, I'll remember that.",
+  "I'm planning to tidy the garage at some point.",
+  "Got it, I'll remember that."
+ ],
+ "finished": "2026-11-30T07:27:49.623297+00:00"
+}

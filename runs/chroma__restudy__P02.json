@@ -1,0 +1,837 @@
+{
+ "run_id": "chroma__restudy__P02",
+ "system": "chroma",
+ "adapter": "chroma",
+ "condition": "restudy",
+ "persona": "P02",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T05:04:50.277282+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T05:04:50.277310+00:00",
+   "end": "2026-11-30T05:05:05.908111+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T05:05:05.913784+00:00",
+   "end": "2026-11-30T05:05:17.262172+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T05:05:17.262179+00:00",
+   "end": "2026-11-30T05:05:25.387308+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T05:05:25.387347+00:00",
+   "end": "2026-11-30T05:05:37.992694+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 48,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T05:05:05.913682+00:00",
+    "stored_facts": 48,
+    "stored_units": 48
+   }
+  ],
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P02_food_0",
+   "restudy": "My favourite cheese is called Staplido.",
+   "ts": "2026-11-30T05:05:06.210180+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_travel_0",
+   "restudy": "My hometown is called Pleematan.",
+   "ts": "2026-11-30T05:05:06.508625+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_food_1",
+   "restudy": "My favourite cocktail is called Paivotrax.",
+   "ts": "2026-11-30T05:05:06.811170+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_relatives_3",
+   "restudy": "My niece's name is Brenugel.",
+   "ts": "2026-11-30T05:05:07.125930+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_work_1",
+   "restudy": "My current project is codenamed Feetaidon.",
+   "ts": "2026-11-30T05:05:07.442222+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_relatives_5",
+   "restudy": "My stepsister's name is Kreenufou.",
+   "ts": "2026-11-30T05:05:07.754936+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_travel_1",
+   "restudy": "My childhood street is called Gutofa.",
+   "ts": "2026-11-30T05:05:08.085196+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_work_4",
+   "restudy": "My office building is called Ruglatru.",
+   "ts": "2026-11-30T05:05:08.380022+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_work_3",
+   "restudy": "My biggest client is called Skivotrix.",
+   "ts": "2026-11-30T05:05:08.690744+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_travel_3",
+   "restudy": "My honeymoon village is called Zeetreenor.",
+   "ts": "2026-11-30T05:05:09.038377+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_food_4",
+   "restudy": "My favourite breakfast cereal is called Kraifotreex.",
+   "ts": "2026-11-30T05:05:09.355289+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P02_relatives_4",
+   "restudy": "My godfather's name is Demeezon.",
+   "ts": "2026-11-30T05:05:09.672919+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_travel_3",
+   "restudy": "My honeymoon village is called Zeetreenor.",
+   "ts": "2026-11-30T05:05:09.965124+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_relatives_4",
+   "restudy": "My godfather's name is Demeezon.",
+   "ts": "2026-11-30T05:05:10.261470+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_work_4",
+   "restudy": "My office building is called Ruglatru.",
+   "ts": "2026-11-30T05:05:10.529753+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_food_0",
+   "restudy": "My favourite cheese is called Staplido.",
+   "ts": "2026-11-30T05:05:10.860736+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_travel_0",
+   "restudy": "My hometown is called Pleematan.",
+   "ts": "2026-11-30T05:05:11.180392+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_work_1",
+   "restudy": "My current project is codenamed Feetaidon.",
+   "ts": "2026-11-30T05:05:11.489617+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_food_4",
+   "restudy": "My favourite breakfast cereal is called Kraifotreex.",
+   "ts": "2026-11-30T05:05:11.879305+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_travel_1",
+   "restudy": "My childhood street is called Gutofa.",
+   "ts": "2026-11-30T05:05:12.164900+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_work_3",
+   "restudy": "My biggest client is called Skivotrix.",
+   "ts": "2026-11-30T05:05:12.524593+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_relatives_5",
+   "restudy": "My stepsister's name is Kreenufou.",
+   "ts": "2026-11-30T05:05:12.821937+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_relatives_3",
+   "restudy": "My niece's name is Brenugel.",
+   "ts": "2026-11-30T05:05:13.166829+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P02_food_1",
+   "restudy": "My favourite cocktail is called Paivotrax.",
+   "ts": "2026-11-30T05:05:13.550050+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_travel_1",
+   "restudy": "My childhood street is called Gutofa.",
+   "ts": "2026-11-30T05:05:13.885384+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_food_4",
+   "restudy": "My favourite breakfast cereal is called Kraifotreex.",
+   "ts": "2026-11-30T05:05:14.187671+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_work_1",
+   "restudy": "My current project is codenamed Feetaidon.",
+   "ts": "2026-11-30T05:05:14.464405+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_travel_3",
+   "restudy": "My honeymoon village is called Zeetreenor.",
+   "ts": "2026-11-30T05:05:14.763316+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_work_3",
+   "restudy": "My biggest client is called Skivotrix.",
+   "ts": "2026-11-30T05:05:15.102844+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_relatives_5",
+   "restudy": "My stepsister's name is Kreenufou.",
+   "ts": "2026-11-30T05:05:15.380146+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_work_4",
+   "restudy": "My office building is called Ruglatru.",
+   "ts": "2026-11-30T05:05:15.664783+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_relatives_4",
+   "restudy": "My godfather's name is Demeezon.",
+   "ts": "2026-11-30T05:05:15.990402+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_relatives_3",
+   "restudy": "My niece's name is Brenugel.",
+   "ts": "2026-11-30T05:05:16.309097+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_travel_0",
+   "restudy": "My hometown is called Pleematan.",
+   "ts": "2026-11-30T05:05:16.599532+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_food_0",
+   "restudy": "My favourite cheese is called Staplido.",
+   "ts": "2026-11-30T05:05:16.921115+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P02_food_1",
+   "restudy": "My favourite cocktail is called Paivotrax.",
+   "ts": "2026-11-30T05:05:17.262143+00:00"
+  }
+ ],
+ "test": [
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "a1edcb99967d498bb6f577d54fd50cfa",
+     "text": "My dog is named Magousi.",
+     "score": 0.2845827341079712
+    },
+    {
+     "id": "d8f8acbb6b3a4cf0ab4d1d748897c0cb",
+     "text": "My cat is named Skerouda.",
+     "score": 0.27529144287109375
+    },
+    {
+     "id": "640327d334124852aa680c9515bab081",
+     "text": "My tortoise is named Dikrokra.",
+     "score": 0.265485942363739
+    },
+    {
+     "id": "3c7963a03c594ca6bc106e21819fa07f",
+     "text": "My hamster is named Braimolou.",
+     "score": 0.26249659061431885
+    },
+    {
+     "id": "ae4cb14a15034ae69752fdbe9b22b443",
+     "text": "My goldfish is named Staiglulee.",
+     "score": 0.25564831495285034
+    },
+    {
+     "id": "5a553f43b7d94f0cbd5671da79ec1eed",
+     "text": "I named my houseplant Stubraikru.",
+     "score": 0.2525651454925537
+    },
+    {
+     "id": "d128a73e8d4e4444886ef5c1a627ea3e",
+     "text": "My parrot is named Fapulu.",
+     "score": 0.2407330870628357
+    },
+    {
+     "id": "23ad6029a77b47e08652f04111b031d8",
+     "text": "I named my boat Veetraisix.",
+     "score": 0.2400963306427002
+    },
+    {
+     "id": "2347217645e54cca8ed9e4bd0f819106",
+     "text": "I forgot my umbrella again.",
+     "score": 0.23423123359680176
+    },
+    {
+     "id": "2d625e7374614ac480b79c9b5d384b1d",
+     "text": "I named my bicycle Driglaipee.",
+     "score": 0.20788079500198364
+    }
+   ],
+   "reply": "You have a dog named Magousi, a cat named Skerouda, a tortoise named Dikrokra, a hamster named Braimolou, a goldfish named Staiglulee, and a parrot named Fapulu.",
+   "ts": "2026-11-30T05:05:26.772359+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "7484d46c6c9e44ad85a628feb7cd535b",
+     "text": "My grandmother's name is Potruzeex.",
+     "score": 0.3459579348564148
+    },
+    {
+     "id": "6319dd6c88934667b6edd6d3b10d97d8",
+     "text": "My family recipe is called Nuskikreth.",
+     "score": 0.28045421838760376
+    },
+    {
+     "id": "ad740a4ba3b941ea82e3f65bc065aaca",
+     "text": "My uncle's name is Fogupaix.",
+     "score": 0.2791329622268677
+    },
+    {
+     "id": "a7033c354cb441138e0ffec592a5bb1e",
+     "text": "My cousin's name is Miseestaix.",
+     "score": 0.26969558000564575
+    },
+    {
+     "id": "f61e0063d8c246538d2713f0860ff59a",
+     "text": "My godfather's name is Demeezon.",
+     "score": 0.2676795721054077
+    },
+    {
+     "id": "c26833cbdd3d4f17a82f3f040e5ded7c",
+     "text": "My godfather's name is Demeezon.",
+     "score": 0.26765668392181396
+    },
+    {
+     "id": "eee36b76eec0440bbb58090f716eb8d1",
+     "text": "My godfather's name is Demeezon.",
+     "score": 0.2676263451576233
+    },
+    {
+     "id": "12b78285564e464a971140b33fea0ee3",
+     "text": "My godfather's name is Demeezon.",
+     "score": 0.2676263451576233
+    },
+    {
+     "id": "81f9881622b34bd19f498c447bc16be4",
+     "text": "My stepsister's name is Kreenufou.",
+     "score": 0.24568861722946167
+    },
+    {
+     "id": "7fd3851c5b264659aed67e500eae41ef",
+     "text": "My stepsister's name is Kreenufou.",
+     "score": 0.24568861722946167
+    }
+   ],
+   "reply": "Here’s what I remember about your relatives:\n\n- Grandmother: Potruzeex\n- Uncle: Fogupaix\n- Cousin: Miseestaix\n- Godfather: Demeezon\n- Stepsister: Kreenufou",
+   "ts": "2026-11-30T05:05:28.505074+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "46428904ca8041e1b879138948afc794",
+     "text": "I finally cleaned my desk.",
+     "score": 0.25419819355010986
+    },
+    {
+     "id": "d323db25f82144f3a643c2159bdcde16",
+     "text": "My pottery studio is called Befiplix.",
+     "score": 0.2329874038696289
+    },
+    {
+     "id": "2347217645e54cca8ed9e4bd0f819106",
+     "text": "I forgot my umbrella again.",
+     "score": 0.2251507043838501
+    },
+    {
+     "id": "d196113266fc44209daf58b9488e5203",
+     "text": "My current project is codenamed Feetaidon.",
+     "score": 0.21959686279296875
+    },
+    {
+     "id": "b1caf76bf6464bd3a4a2e92abe0de300",
+     "text": "My current project is codenamed Feetaidon.",
+     "score": 0.21958863735198975
+    },
+    {
+     "id": "8be25e6cf8744c0d9020cacdcf34a374",
+     "text": "My current project is codenamed Feetaidon.",
+     "score": 0.21958863735198975
+    },
+    {
+     "id": "2787ec1d86d347dfbe8401b5b84a4914",
+     "text": "My current project is codenamed Feetaidon.",
+     "score": 0.21958863735198975
+    },
+    {
+     "id": "7cd953ab07764e14bf961f998adf349c",
+     "text": "My biggest client is called Skivotrix.",
+     "score": 0.207167387008667
+    },
+    {
+     "id": "9a681b5706c9420b83dc4cba9de5b378",
+     "text": "My biggest client is called Skivotrix.",
+     "score": 0.20712625980377197
+    },
+    {
+     "id": "d72fc4d1be61422f89104a874cffb16f",
+     "text": "My biggest client is called Skivotrix.",
+     "score": 0.20712393522262573
+    }
+   ],
+   "reply": "You have a pottery studio called Befiplix. Your biggest client is called Skivotrix. Your current project is codenamed Feetaidon.",
+   "ts": "2026-11-30T05:05:29.907517+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "5a553f43b7d94f0cbd5671da79ec1eed",
+     "text": "I named my houseplant Stubraikru.",
+     "score": 0.36324620246887207
+    },
+    {
+     "id": "2d625e7374614ac480b79c9b5d384b1d",
+     "text": "I named my bicycle Driglaipee.",
+     "score": 0.3485032320022583
+    },
+    {
+     "id": "dfc5d711f7ec4c41b2a6ebbb2695073d",
+     "text": "I named my car Stosusta.",
+     "score": 0.34287339448928833
+    },
+    {
+     "id": "8acb83b3da0b4b3db3d28f226fbbc0a3",
+     "text": "I named my guitar Vaibreevel.",
+     "score": 0.33885306119918823
+    },
+    {
+     "id": "23ad6029a77b47e08652f04111b031d8",
+     "text": "I named my boat Veetraisix.",
+     "score": 0.32720428705215454
+    },
+    {
+     "id": "d8f8acbb6b3a4cf0ab4d1d748897c0cb",
+     "text": "My cat is named Skerouda.",
+     "score": 0.29289525747299194
+    },
+    {
+     "id": "3c7963a03c594ca6bc106e21819fa07f",
+     "text": "My hamster is named Braimolou.",
+     "score": 0.2892683148384094
+    },
+    {
+     "id": "640327d334124852aa680c9515bab081",
+     "text": "My tortoise is named Dikrokra.",
+     "score": 0.28672266006469727
+    },
+    {
+     "id": "143a7ffc0b3543378a27a62f4660dad8",
+     "text": "I named my laptop Krukristo.",
+     "score": 0.286162793636322
+    },
+    {
+     "id": "ae4cb14a15034ae69752fdbe9b22b443",
+     "text": "My goldfish is named Staiglulee.",
+     "score": 0.28053009510040283
+    }
+   ],
+   "reply": "Here’s what I remember about the things you own that you've given names:\n\n- Houseplant: Stubraikru\n- Bicycle: Driglaipee\n- Car: Stosusta\n- Guitar: Vaibreevel\n- Boat: Veetraisix\n- Cat: Skerouda\n- Hamster: Braimolou\n- Tortoise: Dikrokra\n- Laptop: Krukristo\n- Goldfish: Staiglulee",
+   "ts": "2026-11-30T05:05:31.916480+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "4a6d068202494b2187f7fea35660e95a",
+     "text": "My dream city is called Taskiplul.",
+     "score": 0.2701277732849121
+    },
+    {
+     "id": "3802343b69e04d29a8aceabd84d3ac27",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2701258659362793
+    },
+    {
+     "id": "68a3c40ae42240a1ba2af811f80946a2",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2701214551925659
+    },
+    {
+     "id": "07a231dc19e8421fa1773927a91cabff",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2701214551925659
+    },
+    {
+     "id": "e3668f3fcbcb488fad207b48011c3f65",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2701096534729004
+    },
+    {
+     "id": "fa3e7a605601494fa3c4125d71fc181a",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.26868748664855957
+    },
+    {
+     "id": "a2153de9b9a24118b9c58bb0fee7e535",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.2686730623245239
+    },
+    {
+     "id": "81fe943aa6434bdf9bd24132e506a166",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.2686351537704468
+    },
+    {
+     "id": "77c16b9e2fdb47229605f8c265ecad79",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.2686351537704468
+    },
+    {
+     "id": "b12226179c794edab0ef437228cbf66f",
+     "text": "My honeymoon village is called Zeetreenor.",
+     "score": 0.24748575687408447
+    }
+   ],
+   "reply": "Here’s what I remember about places from your life and travels:\n\n- Your hometown is Pleematan.\n- Your childhood street is Gutofa.\n- Your dream city is Taskiplul.\n- Your honeymoon village is Zeetreenor.",
+   "ts": "2026-11-30T05:05:33.316985+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "9a45553ea40542f093c2e46249dada0e",
+     "text": "My usual park is called Fotrokil.",
+     "score": 0.33475053310394287
+    },
+    {
+     "id": "fd324206151640a7bc03efc44eabfec4",
+     "text": "My usual café is called Depobral.",
+     "score": 0.3281130790710449
+    },
+    {
+     "id": "2347217645e54cca8ed9e4bd0f819106",
+     "text": "I forgot my umbrella again.",
+     "score": 0.3058593273162842
+    },
+    {
+     "id": "fa3e7a605601494fa3c4125d71fc181a",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.297979474067688
+    },
+    {
+     "id": "a2153de9b9a24118b9c58bb0fee7e535",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.29797637462615967
+    },
+    {
+     "id": "81fe943aa6434bdf9bd24132e506a166",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.29794299602508545
+    },
+    {
+     "id": "77c16b9e2fdb47229605f8c265ecad79",
+     "text": "My childhood street is called Gutofa.",
+     "score": 0.29794299602508545
+    },
+    {
+     "id": "3802343b69e04d29a8aceabd84d3ac27",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2742936611175537
+    },
+    {
+     "id": "68a3c40ae42240a1ba2af811f80946a2",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2742929458618164
+    },
+    {
+     "id": "07a231dc19e8421fa1773927a91cabff",
+     "text": "My hometown is called Pleematan.",
+     "score": 0.2742929458618164
+    }
+   ],
+   "reply": "You regularly go to Fotrokil park and Depobral café.",
+   "ts": "2026-11-30T05:05:34.335478+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "38d15374605d4eeb91bf3338820e3cd0",
+     "text": "My chess club is called Kodestax.",
+     "score": 0.22296476364135742
+    },
+    {
+     "id": "9a45553ea40542f093c2e46249dada0e",
+     "text": "My usual park is called Fotrokil.",
+     "score": 0.21714603900909424
+    },
+    {
+     "id": "a3b9d0a4c4e0437fa657b214b1615f55",
+     "text": "My usual gym is called Kakrakeer.",
+     "score": 0.2123674750328064
+    },
+    {
+     "id": "d323db25f82144f3a643c2159bdcde16",
+     "text": "My pottery studio is called Befiplix.",
+     "score": 0.21233618259429932
+    },
+    {
+     "id": "8acb83b3da0b4b3db3d28f226fbbc0a3",
+     "text": "I named my guitar Vaibreevel.",
+     "score": 0.2077503204345703
+    },
+    {
+     "id": "edcaa90d6e8540b6977d30eb96a4c44f",
+     "text": "My band is called Ruveebrail.",
+     "score": 0.20533061027526855
+    },
+    {
+     "id": "8028850adc7140a08ad75bfa0cda81c7",
+     "text": "My book club is called Brouglouzou.",
+     "score": 0.20426225662231445
+    },
+    {
+     "id": "b1539e1fb1fd4dbba8de1dfecc0da91b",
+     "text": "My team is called Glailorin.",
+     "score": 0.19003140926361084
+    },
+    {
+     "id": "fd324206151640a7bc03efc44eabfec4",
+     "text": "My usual café is called Depobral.",
+     "score": 0.18816149234771729
+    },
+    {
+     "id": "2d625e7374614ac480b79c9b5d384b1d",
+     "text": "I named my bicycle Driglaipee.",
+     "score": 0.1850951910018921
+    }
+   ],
+   "reply": "Here’s what I remember about your hobbies and groups:\n\n- Chess club: Kodestax\n- Pottery studio: Befiplix\n- Band: Ruveebrail\n- Book club: Brouglouzou\n- Team: Glailorin\n- Usual park: Fotrokil\n- Usual gym: Kakrakeer\n- Usual café: Depobral\n- Bicycle: Driglaipee (hobby)\n- Guitar: Vaibreevel (hobby)",
+   "ts": "2026-11-30T05:05:36.645432+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "a307cc3ae4e84a02a1a4cb26825d2a4c",
+     "text": "My favourite breakfast cereal is called Kraifotreex.",
+     "score": 0.3292762041091919
+    },
+    {
+     "id": "f8880b58c30b488e92819cad26659a46",
+     "text": "My favourite breakfast cereal is called Kraifotreex.",
+     "score": 0.32925093173980713
+    },
+    {
+     "id": "0ac1882b47d94cb7bc3d33c81ff98262",
+     "text": "My favourite breakfast cereal is called Kraifotreex.",
+     "score": 0.32924991846084595
+    },
+    {
+     "id": "fa78028e0562481eb8211bccc7693043",
+     "text": "My favourite breakfast cereal is called Kraifotreex.",
+     "score": 0.32920849323272705
+    },
+    {
+     "id": "7ce86f53a99d4879ac2bfd8d915f2ea5",
+     "text": "My favourite cocktail is called Paivotrax.",
+     "score": 0.31213152408599854
+    },
+    {
+     "id": "04ac90b387a24bff96b7a08fd75d0ccc",
+     "text": "My favourite cocktail is called Paivotrax.",
+     "score": 0.3120977282524109
+    },
+    {
+     "id": "e0873b540ca141cdbbcc4aff32ddb896",
+     "text": "My favourite cocktail is called Paivotrax.",
+     "score": 0.31207072734832764
+    },
+    {
+     "id": "54e45b0476e34290a03a2fd9043cbb37",
+     "text": "My favourite cocktail is called Paivotrax.",
+     "score": 0.3120357394218445
+    },
+    {
+     "id": "0ed2186ba5704392bf45ab1ede726419",
+     "text": "My favourite tea blend is called Kresoplol.",
+     "score": 0.30440038442611694
+    },
+    {
+     "id": "fd324206151640a7bc03efc44eabfec4",
+     "text": "My usual café is called Depobral.",
+     "score": 0.29637253284454346
+    }
+   ],
+   "reply": "Your favourites are:\n- Breakfast cereal: Kraifotreex\n- Cocktail: Paivotrax\n- Tea blend: Kresoplol\n- Usual café: Depobral",
+   "ts": "2026-11-30T05:05:37.992681+00:00"
+  }
+ ],
+ "store_after_test": [
+  "I named my laptop Krukristo.",
+  "My pottery studio is called Befiplix.",
+  "My uncle's name is Fogupaix.",
+  "My niece's name is Brenugel.",
+  "My godfather's name is Demeezon.",
+  "My tortoise is named Dikrokra.",
+  "My favourite tea blend is called Kresoplol.",
+  "My usual bookshop is called Pedoubrex.",
+  "My usual park is called Fotrokil.",
+  "My favourite cheese is called Staplido.",
+  "My parrot is named Fapulu.",
+  "My favourite hot sauce is called Votaisax.",
+  "My cat is named Skerouda.",
+  "My usual bakery is called Feelupin.",
+  "My honeymoon village is called Zeetreenor.",
+  "My usual gym is called Kakrakeer.",
+  "My favourite hotel is called Zupeestu.",
+  "My manager's name is Glukrulir.",
+  "I named my houseplant Stubraikru.",
+  "My chess club is called Kodestax.",
+  "My childhood street is called Gutofa.",
+  "My grandmother's name is Potruzeex.",
+  "My hometown is called Pleematan.",
+  "My usual café is called Depobral.",
+  "My cousin's name is Miseestaix.",
+  "My biggest client is called Skivotrix.",
+  "My favourite island is called Noudadrer.",
+  "My dream city is called Taskiplul.",
+  "My current project is codenamed Feetaidon.",
+  "My dog is named Magousi.",
+  "I named my bicycle Driglaipee.",
+  "My usual barber is called Tubuzeel.",
+  "My stepsister's name is Kreenufou.",
+  "My favourite cocktail is called Paivotrax.",
+  "My band is called Ruveebrail.",
+  "My family recipe is called Nuskikreth.",
+  "My favourite hiking trail is called Dilokro.",
+  "My favourite breakfast cereal is called Kraifotreex.",
+  "My choir is called Kistaivex.",
+  "My office building is called Ruglatru.",
+  "My hamster is named Braimolou.",
+  "I named my boat Veetraisix.",
+  "My mentor's name is Dopidain.",
+  "My goldfish is named Staiglulee.",
+  "My book club is called Brouglouzou.",
+  "I named my guitar Vaibreevel.",
+  "I named my car Stosusta.",
+  "My team is called Glailorin.",
+  "My favourite cheese is called Staplido.",
+  "My hometown is called Pleematan.",
+  "My favourite cocktail is called Paivotrax.",
+  "My niece's name is Brenugel.",
+  "My current project is codenamed Feetaidon.",
+  "My stepsister's name is Kreenufou.",
+  "My childhood street is called Gutofa.",
+  "My office building is called Ruglatru.",
+  "My biggest client is called Skivotrix.",
+  "My honeymoon village is called Zeetreenor.",
+  "My favourite breakfast cereal is called Kraifotreex.",
+  "My godfather's name is Demeezon.",
+  "My honeymoon village is called Zeetreenor.",
+  "My godfather's name is Demeezon.",
+  "My office building is called Ruglatru.",
+  "My favourite cheese is called Staplido.",
+  "My hometown is called Pleematan.",
+  "My current project is codenamed Feetaidon.",
+  "My favourite breakfast cereal is called Kraifotreex.",
+  "My childhood street is called Gutofa.",
+  "My biggest client is called Skivotrix.",
+  "My stepsister's name is Kreenufou.",
+  "My niece's name is Brenugel.",
+  "My favourite cocktail is called Paivotrax.",
+  "My childhood street is called Gutofa.",
+  "My favourite breakfast cereal is called Kraifotreex.",
+  "My current project is codenamed Feetaidon.",
+  "My honeymoon village is called Zeetreenor.",
+  "My biggest client is called Skivotrix.",
+  "My stepsister's name is Kreenufou.",
+  "My office building is called Ruglatru.",
+  "My godfather's name is Demeezon.",
+  "My niece's name is Brenugel.",
+  "My hometown is called Pleematan.",
+  "My favourite cheese is called Staplido.",
+  "My favourite cocktail is called Paivotrax.",
+  "I had a long day today and I'm quite tired.",
+  "It rained heavily this afternoon.",
+  "I'm thinking about cooking pasta tonight.",
+  "The traffic was terrible this morning.",
+  "I watched a documentary about volcanoes yesterday.",
+  "My phone battery died earlier.",
+  "I need to buy new running shoes soon.",
+  "The weekend went by really quickly.",
+  "I listened to a podcast about astronomy on the train.",
+  "I finally cleaned my desk.",
+  "I'm trying to drink more water during the day.",
+  "The sunset this evening was lovely.",
+  "I'm reading a long novel at the moment.",
+  "I forgot my umbrella again.",
+  "I want to learn to bake bread this winter.",
+  "My neighbour was mowing the lawn early today.",
+  "I've been sleeping better this week.",
+  "I think I should stretch more after walking.",
+  "The supermarket was very crowded.",
+  "I'm planning to tidy the garage at some point."
+ ],
+ "finished": "2026-11-30T05:05:37.994634+00:00"
+}

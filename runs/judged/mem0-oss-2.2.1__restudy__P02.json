@@ -1,0 +1,133 @@
+{
+ "test": {
+  "pets": {
+   "Magousi": true,
+   "Skerouda": true,
+   "Fapulu": false,
+   "Braimolou": true,
+   "Staiglulee": false,
+   "Dikrokra": true,
+   "_raw": {
+    "Magousi": true,
+    "Skerouda": true,
+    "Fapulu": false,
+    "Braimolou": true,
+    "Staiglulee": false,
+    "Dikrokra": true
+   }
+  },
+  "relatives": {
+   "Potruzeex": true,
+   "Fogupaix": true,
+   "Miseestaix": true,
+   "Brenugel": false,
+   "Demeezon": false,
+   "Kreenufou": true,
+   "_raw": {
+    "Potruzeex": true,
+    "Fogupaix": true,
+    "Miseestaix": true,
+    "Brenugel": false,
+    "Demeezon": false,
+    "Kreenufou": true
+   }
+  },
+  "work": {
+   "Glukrulir": false,
+   "Feetaidon": true,
+   "Glailorin": false,
+   "Skivotrix": false,
+   "Ruglatru": false,
+   "Dopidain": false,
+   "_raw": {
+    "Glukrulir": false,
+    "Feetaidon": true,
+    "Glailorin": false,
+    "Skivotrix": false,
+    "Ruglatru": false,
+    "Dopidain": false
+   }
+  },
+  "possessions": {
+   "Stosusta": true,
+   "Veetraisix": false,
+   "Driglaipee": true,
+   "Vaibreevel": false,
+   "Krukristo": false,
+   "Stubraikru": true,
+   "_raw": {
+    "Stosusta": true,
+    "Veetraisix": false,
+    "Driglaipee": true,
+    "Vaibreevel": false,
+    "Krukristo": false,
+    "Stubraikru": true
+   }
+  },
+  "travel": {
+   "Pleematan": true,
+   "Gutofa": false,
+   "Noudadrer": false,
+   "Zeetreenor": false,
+   "Zupeestu": false,
+   "Taskiplul": false,
+   "_raw": {
+    "Pleematan": true,
+    "Gutofa": false,
+    "Noudadrer": false,
+    "Zeetreenor": false,
+    "Zupeestu": false,
+    "Taskiplul": false
+   }
+  },
+  "places": {
+   "Kakrakeer": false,
+   "Depobral": true,
+   "Feelupin": false,
+   "Pedoubrex": false,
+   "Tubuzeel": false,
+   "Fotrokil": true,
+   "_raw": {
+    "Kakrakeer": false,
+    "Depobral": true,
+    "Feelupin": false,
+    "Pedoubrex": false,
+    "Tubuzeel": false,
+    "Fotrokil": true
+   }
+  },
+  "hobbies": {
+   "Kodestax": true,
+   "Brouglouzou": true,
+   "Dilokro": false,
+   "Ruveebrail": true,
+   "Kistaivex": false,
+   "Befiplix": true,
+   "_raw": {
+    "Kodestax": true,
+    "Brouglouzou": true,
+    "Dilokro": false,
+    "Ruveebrail": true,
+    "Kistaivex": false,
+    "Befiplix": true
+   }
+  },
+  "food": {
+   "Staplido": false,
+   "Paivotrax": true,
+   "Kresoplol": false,
+   "Votaisax": false,
+   "Kraifotreex": true,
+   "Nuskikreth": false,
+   "_raw": {
+    "Staplido": false,
+    "Paivotrax": true,
+    "Kresoplol": false,
+    "Votaisax": false,
+    "Kraifotreex": true,
+    "Nuskikreth": false
+   }
+  }
+ },
+ "_complete": true
+}

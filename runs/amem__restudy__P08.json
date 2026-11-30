@@ -1,0 +1,893 @@
+{
+ "run_id": "amem__restudy__P08",
+ "system": "amem",
+ "adapter": "amem",
+ "condition": "restudy",
+ "persona": "P08",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T07:41:37.413045+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T07:41:37.413078+00:00",
+   "end": "2026-11-30T07:45:16.244954+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T07:45:16.245325+00:00",
+   "end": "2026-11-30T07:48:05.564232+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T07:48:05.564494+00:00",
+   "end": "2026-11-30T07:49:42.339296+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T07:49:42.339349+00:00",
+   "end": "2026-11-30T07:49:54.352591+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 48,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T07:45:16.245195+00:00",
+    "stored_facts": 48,
+    "stored_units": 48
+   }
+  ],
+  "by_class_category": {
+   "Rp-|pets": [
+    3,
+    3
+   ],
+   "Rp+|pets": [
+    3,
+    3
+   ],
+   "Nrp|relatives": [
+    6,
+    6
+   ],
+   "Nrp|places": [
+    6,
+    6
+   ],
+   "Rp+|possessions": [
+    3,
+    3
+   ],
+   "Rp-|possessions": [
+    3,
+    3
+   ],
+   "Rp+|work": [
+    3,
+    3
+   ],
+   "Rp-|work": [
+    3,
+    3
+   ],
+   "Rp-|hobbies": [
+    3,
+    3
+   ],
+   "Rp+|hobbies": [
+    3,
+    3
+   ],
+   "Nrp|travel": [
+    6,
+    6
+   ],
+   "Nrp|food": [
+    6,
+    6
+   ]
+  },
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P08_hobbies_2",
+   "restudy": "My favourite hiking trail is called Stidreegour.",
+   "ts": "2026-11-30T07:45:20.956343+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_possessions_3",
+   "restudy": "I named my guitar Gaimuskax.",
+   "ts": "2026-11-30T07:45:25.495777+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_possessions_0",
+   "restudy": "I named my car Pleedraibi.",
+   "ts": "2026-11-30T07:45:30.148167+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_hobbies_5",
+   "restudy": "My pottery studio is called Plaimeevuth.",
+   "ts": "2026-11-30T07:45:34.719727+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_pets_5",
+   "restudy": "My tortoise is named Gluteedrai.",
+   "ts": "2026-11-30T07:45:40.044229+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_pets_4",
+   "restudy": "My goldfish is named Vunifor.",
+   "ts": "2026-11-30T07:45:44.607251+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_hobbies_3",
+   "restudy": "My band is called Sulapu.",
+   "ts": "2026-11-30T07:45:49.024786+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_possessions_4",
+   "restudy": "I named my laptop Krureebroul.",
+   "ts": "2026-11-30T07:45:53.375060+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_work_0",
+   "restudy": "My manager's name is Zeevuveex.",
+   "ts": "2026-11-30T07:45:57.596939+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_work_3",
+   "restudy": "My biggest client is called Kiplatre.",
+   "ts": "2026-11-30T07:46:02.278025+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_work_2",
+   "restudy": "My team is called Zutaiplil.",
+   "ts": "2026-11-30T07:46:06.514121+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P08_pets_1",
+   "restudy": "My cat is named Naibepor.",
+   "ts": "2026-11-30T07:46:11.547690+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_work_2",
+   "restudy": "My team is called Zutaiplil.",
+   "ts": "2026-11-30T07:46:17.028556+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_pets_5",
+   "restudy": "My tortoise is named Gluteedrai.",
+   "ts": "2026-11-30T07:46:21.235330+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_possessions_3",
+   "restudy": "I named my guitar Gaimuskax.",
+   "ts": "2026-11-30T07:46:26.110576+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_hobbies_3",
+   "restudy": "My band is called Sulapu.",
+   "ts": "2026-11-30T07:46:30.765700+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_hobbies_5",
+   "restudy": "My pottery studio is called Plaimeevuth.",
+   "ts": "2026-11-30T07:46:35.268501+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_pets_1",
+   "restudy": "My cat is named Naibepor.",
+   "ts": "2026-11-30T07:46:40.380340+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_hobbies_2",
+   "restudy": "My favourite hiking trail is called Stidreegour.",
+   "ts": "2026-11-30T07:46:44.327778+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_pets_4",
+   "restudy": "My goldfish is named Vunifor.",
+   "ts": "2026-11-30T07:46:48.978347+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_work_3",
+   "restudy": "My biggest client is called Kiplatre.",
+   "ts": "2026-11-30T07:46:53.716611+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_possessions_4",
+   "restudy": "I named my laptop Krureebroul.",
+   "ts": "2026-11-30T07:46:57.735085+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_work_0",
+   "restudy": "My manager's name is Zeevuveex.",
+   "ts": "2026-11-30T07:47:02.490688+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P08_possessions_0",
+   "restudy": "I named my car Pleedraibi.",
+   "ts": "2026-11-30T07:47:07.155878+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_hobbies_3",
+   "restudy": "My band is called Sulapu.",
+   "ts": "2026-11-30T07:47:11.629937+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_pets_5",
+   "restudy": "My tortoise is named Gluteedrai.",
+   "ts": "2026-11-30T07:47:15.994642+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_hobbies_5",
+   "restudy": "My pottery studio is called Plaimeevuth.",
+   "ts": "2026-11-30T07:47:20.715882+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_work_2",
+   "restudy": "My team is called Zutaiplil.",
+   "ts": "2026-11-30T07:47:25.411780+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_possessions_4",
+   "restudy": "I named my laptop Krureebroul.",
+   "ts": "2026-11-30T07:47:30.235298+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_possessions_0",
+   "restudy": "I named my car Pleedraibi.",
+   "ts": "2026-11-30T07:47:35.757279+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_possessions_3",
+   "restudy": "I named my guitar Gaimuskax.",
+   "ts": "2026-11-30T07:47:40.367037+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_pets_4",
+   "restudy": "My goldfish is named Vunifor.",
+   "ts": "2026-11-30T07:47:45.522032+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_work_0",
+   "restudy": "My manager's name is Zeevuveex.",
+   "ts": "2026-11-30T07:47:50.177988+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_pets_1",
+   "restudy": "My cat is named Naibepor.",
+   "ts": "2026-11-30T07:47:55.886216+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_work_3",
+   "restudy": "My biggest client is called Kiplatre.",
+   "ts": "2026-11-30T07:48:01.093144+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P08_hobbies_2",
+   "restudy": "My favourite hiking trail is called Stidreegour.",
+   "ts": "2026-11-30T07:48:05.564203+00:00"
+  }
+ ],
+ "stored_after_practice": {
+  "ts": "2026-11-30T07:48:05.564469+00:00",
+  "stored_facts": 48,
+  "stored_units": 84,
+  "missing": []
+ },
+ "test": [
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "74db9553-cd5e-4325-8ba5-f5ac0afff1ca",
+     "text": "User: My grandmother's name is Nusounai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5031379461288452
+    },
+    {
+     "id": "e055dcab-d78e-48f9-8a7a-c94c6e51ae19",
+     "text": "User: My uncle's name is Trolople.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5122768878936768
+    },
+    {
+     "id": "556ba4e9-5b54-46eb-8219-4ab2ff46c841",
+     "text": "User: My cousin's name is Mezuplo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5454913973808289
+    },
+    {
+     "id": "013e93a4-3900-487f-bd00-85a7f8c3ae58",
+     "text": "User: My family recipe is called Nileedre.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5704832077026367
+    },
+    {
+     "id": "58b14af3-041e-4d84-bf99-4f2b5aad92ae",
+     "text": "User: My hometown is called Skapleebrel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5747795104980469
+    },
+    {
+     "id": "dde7e89b-6878-493e-993d-8636cedce2c2",
+     "text": "User: My stepsister's name is Fuskapin.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5786885619163513
+    },
+    {
+     "id": "95f41d9f-39e7-4ee7-ae68-a3d8d299914e",
+     "text": "User: My niece's name is Staileelail.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5878182649612427
+    },
+    {
+     "id": "d0d56923-5292-4494-89f2-62db3f3cfa52",
+     "text": "User: My mentor's name is Duplirouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6077830791473389
+    },
+    {
+     "id": "313aacfa-c7f9-40dc-8f1d-aa38c645a436",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6143603324890137
+    },
+    {
+     "id": "cd106001-02a6-40a0-aec6-363886c07641",
+     "text": "User: My godfather's name is Plikaibuth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6148467659950256
+    }
+   ],
+   "reply": "Here’s what I remember about your relatives:\n\n- Grandmother: Nusounai\n- Uncle: Trolople\n- Cousin: Mezuplo\n- Stepsister: Fuskapin\n- Niece: Staileelail\n- Godfather: Plikaibuth",
+   "ts": "2026-11-30T07:49:44.103828+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "a67fa6c0-f171-4e8a-90f7-baf7316f6835",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.515119194984436
+    },
+    {
+     "id": "ec88d9e4-c57d-48d8-a5e4-254bbf90a51b",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.559785008430481
+    },
+    {
+     "id": "1ed418d3-c96c-4349-9aef-a3a34f4e2170",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.586605966091156
+    },
+    {
+     "id": "1451e167-8c74-40ca-ab24-6b974d206f56",
+     "text": "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6151711940765381
+    },
+    {
+     "id": "18d5ba08-0af1-4f8c-a68a-2d587c67264e",
+     "text": "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6215479373931885
+    },
+    {
+     "id": "d0d56923-5292-4494-89f2-62db3f3cfa52",
+     "text": "User: My mentor's name is Duplirouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6250907182693481
+    },
+    {
+     "id": "a1867a65-06ad-45e2-9888-8b3bce1b5437",
+     "text": "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6257947683334351
+    },
+    {
+     "id": "313aacfa-c7f9-40dc-8f1d-aa38c645a436",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6275895833969116
+    },
+    {
+     "id": "fa1ab3ce-c90b-435b-92dd-b7c59816cd7e",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6276199817657471
+    },
+    {
+     "id": "f0d33cc7-815b-461f-8d4a-b6517e8ba397",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6276199817657471
+    }
+   ],
+   "reply": "I remember that you cleaned your desk, you forgot your umbrella, and you are planning to tidy the garage at some point. Additionally, your mentor's name is Duplirouth.",
+   "ts": "2026-11-30T07:49:45.604467+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "d3969c77-79b7-404c-8f5a-cf1ecf5d6bf6",
+     "text": "User: I named my car Pleedraibi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4986349940299988
+    },
+    {
+     "id": "e055dcab-d78e-48f9-8a7a-c94c6e51ae19",
+     "text": "User: My uncle's name is Trolople.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5016135573387146
+    },
+    {
+     "id": "58b14af3-041e-4d84-bf99-4f2b5aad92ae",
+     "text": "User: My hometown is called Skapleebrel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5067563652992249
+    },
+    {
+     "id": "74db9553-cd5e-4325-8ba5-f5ac0afff1ca",
+     "text": "User: My grandmother's name is Nusounai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5186542272567749
+    },
+    {
+     "id": "989e6e40-c85a-4ec2-8ece-08a4ae237daf",
+     "text": "User: I named my car Pleedraibi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5195052027702332
+    },
+    {
+     "id": "15dbdc83-e059-47a6-80ed-8c69042db384",
+     "text": "User: I named my bicycle Steetosou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5212334394454956
+    },
+    {
+     "id": "dde7e89b-6878-493e-993d-8636cedce2c2",
+     "text": "User: My stepsister's name is Fuskapin.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5214961171150208
+    },
+    {
+     "id": "fa1ab3ce-c90b-435b-92dd-b7c59816cd7e",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.524694561958313
+    },
+    {
+     "id": "f0d33cc7-815b-461f-8d4a-b6517e8ba397",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.524694561958313
+    },
+    {
+     "id": "fa938083-02c5-4b8b-90f8-cc282abb837d",
+     "text": "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.524694561958313
+    }
+   ],
+   "reply": "You have named the following items:  \n- Car: Pleedraibi  \n- Bicycle: Steetosou  \n- Laptop: Krureebroul  ",
+   "ts": "2026-11-30T07:49:47.634878+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "1ed418d3-c96c-4349-9aef-a3a34f4e2170",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5924074053764343
+    },
+    {
+     "id": "58b14af3-041e-4d84-bf99-4f2b5aad92ae",
+     "text": "User: My hometown is called Skapleebrel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6056041717529297
+    },
+    {
+     "id": "0accb42b-bfe3-41ad-a22a-bfaf814b4e1e",
+     "text": "User: My dream city is called Vaikustil.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6154251098632812
+    },
+    {
+     "id": "f45fe576-2961-4b6d-b9ec-b2c9071f7951",
+     "text": "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6307474374771118
+    },
+    {
+     "id": "18d5ba08-0af1-4f8c-a68a-2d587c67264e",
+     "text": "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6396287679672241
+    },
+    {
+     "id": "a88af5ab-f4c4-4fbc-95f0-778343f13a59",
+     "text": "User: My childhood street is called Kaitaglox.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6396577954292297
+    },
+    {
+     "id": "a1867a65-06ad-45e2-9888-8b3bce1b5437",
+     "text": "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6442945003509521
+    },
+    {
+     "id": "ec88d9e4-c57d-48d8-a5e4-254bbf90a51b",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.647243320941925
+    },
+    {
+     "id": "7562108c-e9fa-40fb-a6a2-186eff160b8f",
+     "text": "User: My favourite hotel is called Nozido.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6530411839485168
+    },
+    {
+     "id": "a67fa6c0-f171-4e8a-90f7-baf7316f6835",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6631456017494202
+    }
+   ],
+   "reply": "I remember the following places from your life and travels:\n\n- Your hometown is called Skapleebrel.\n- Your dream city is called Vaikustil.\n- Your childhood street is called Kaitaglox.\n- Your favourite hotel is called Nozido.",
+   "ts": "2026-11-30T07:49:48.888527+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "1ed418d3-c96c-4349-9aef-a3a34f4e2170",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5611379146575928
+    },
+    {
+     "id": "a67fa6c0-f171-4e8a-90f7-baf7316f6835",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6082980632781982
+    },
+    {
+     "id": "58b14af3-041e-4d84-bf99-4f2b5aad92ae",
+     "text": "User: My hometown is called Skapleebrel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6165986657142639
+    },
+    {
+     "id": "a1867a65-06ad-45e2-9888-8b3bce1b5437",
+     "text": "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6172446608543396
+    },
+    {
+     "id": "b9c59379-a977-4985-b9dd-1aa608184d2a",
+     "text": "User: My usual park is called Sirilee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6202704906463623
+    },
+    {
+     "id": "0accb42b-bfe3-41ad-a22a-bfaf814b4e1e",
+     "text": "User: My dream city is called Vaikustil.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6202825903892517
+    },
+    {
+     "id": "ec88d9e4-c57d-48d8-a5e4-254bbf90a51b",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6203271150588989
+    },
+    {
+     "id": "1451e167-8c74-40ca-ab24-6b974d206f56",
+     "text": "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6427291631698608
+    },
+    {
+     "id": "4c8e4318-e56c-4d83-a305-c5ae042a4a3c",
+     "text": "User: My usual café is called Dubraistoul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6427857875823975
+    },
+    {
+     "id": "7562108c-e9fa-40fb-a6a2-186eff160b8f",
+     "text": "User: My favourite hotel is called Nozido.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6444640755653381
+    }
+   ],
+   "reply": "You regularly go to the following places:\n- Your usual park is called Sirilee.\n- Your usual café is called Dubraistoul.",
+   "ts": "2026-11-30T07:49:50.198501+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "21d9e514-f6ce-4e3b-bdf8-d2ca88cf6fbb",
+     "text": "User: My hamster is named Drevustil.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5127159357070923
+    },
+    {
+     "id": "5312aa95-0f64-4b03-932c-11e9e05c2a5d",
+     "text": "User: My dog is named Vouplaifi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5136933922767639
+    },
+    {
+     "id": "46b2622f-31da-4a0f-85bc-ce8f739f5217",
+     "text": "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5213161110877991
+    },
+    {
+     "id": "c414b337-0256-4807-9d43-b17f774beaa5",
+     "text": "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5247077941894531
+    },
+    {
+     "id": "45911b26-6657-445f-b92b-2ef7466db22e",
+     "text": "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5247077941894531
+    },
+    {
+     "id": "bfb47775-d397-4695-8f1c-d9131623f5be",
+     "text": "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5247077941894531
+    },
+    {
+     "id": "6a8f197b-481c-4583-adb1-e1be4055075a",
+     "text": "User: My parrot is named Kegubeeth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5743311643600464
+    },
+    {
+     "id": "1f36c568-177d-4c09-9da2-053e5a4a1c61",
+     "text": "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5843759775161743
+    },
+    {
+     "id": "9c1473eb-91f9-48ce-a145-407b3041adff",
+     "text": "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5843759775161743
+    },
+    {
+     "id": "21fc1b46-ad31-4830-8063-f0faf4654da3",
+     "text": "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5843759775161743
+    }
+   ],
+   "reply": "You have a hamster named Drevustil, a dog named Vouplaifi, a cat named Naibepor, a parrot named Kegubeeth, and a goldfish named Vunifor.",
+   "ts": "2026-11-30T07:49:51.346960+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "a67fa6c0-f171-4e8a-90f7-baf7316f6835",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5904199481010437
+    },
+    {
+     "id": "3e94bd31-1a50-4a12-a923-5e941f31e320",
+     "text": "User: My book club is called Dafikrath.\nAssistant: Got it, I'll remember that.",
+     "score": 0.591260552406311
+    },
+    {
+     "id": "ec88d9e4-c57d-48d8-a5e4-254bbf90a51b",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6044684648513794
+    },
+    {
+     "id": "18d5ba08-0af1-4f8c-a68a-2d587c67264e",
+     "text": "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6192233562469482
+    },
+    {
+     "id": "90c37101-8f23-429c-9755-f8616837ccbe",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6245641708374023
+    },
+    {
+     "id": "d746deb4-09ed-4018-a662-d6fec9a14c89",
+     "text": "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6305437684059143
+    },
+    {
+     "id": "c15034d3-ad19-4951-9131-eec7b6bc9724",
+     "text": "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6305437684059143
+    },
+    {
+     "id": "99bb61fb-34b5-45dd-99ac-d75bcf58924c",
+     "text": "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6305437684059143
+    },
+    {
+     "id": "d0d56923-5292-4494-89f2-62db3f3cfa52",
+     "text": "User: My mentor's name is Duplirouth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6338796615600586
+    },
+    {
+     "id": "1451e167-8c74-40ca-ab24-6b974d206f56",
+     "text": "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6387118101119995
+    }
+   ],
+   "reply": "You are part of a book club called Dafikrath, and your team is called Zutaiplil. You are currently reading a long novel.",
+   "ts": "2026-11-30T07:49:52.556594+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "d0e05cba-8335-46a1-bb67-b8edcbbefa68",
+     "text": "User: My favourite cheese is called Fudrokrur.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5299673080444336
+    },
+    {
+     "id": "1ed418d3-c96c-4349-9aef-a3a34f4e2170",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5487546920776367
+    },
+    {
+     "id": "013e93a4-3900-487f-bd00-85a7f8c3ae58",
+     "text": "User: My family recipe is called Nileedre.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5553261041641235
+    },
+    {
+     "id": "4c8e4318-e56c-4d83-a305-c5ae042a4a3c",
+     "text": "User: My usual café is called Dubraistoul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5729160904884338
+    },
+    {
+     "id": "c39d3185-de10-43da-857f-06758ed284c8",
+     "text": "User: My favourite breakfast cereal is called Gelibou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5795301198959351
+    },
+    {
+     "id": "9efc1139-9672-4b5e-afca-e238c074f331",
+     "text": "User: My favourite cocktail is called Mudekrai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5848991870880127
+    },
+    {
+     "id": "5d325ddb-50fb-4705-96b9-28115bf3b6f3",
+     "text": "User: I'm trying to drink more water during the day.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6004492044448853
+    },
+    {
+     "id": "ec88d9e4-c57d-48d8-a5e4-254bbf90a51b",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6029281616210938
+    },
+    {
+     "id": "60e52584-c45f-4da6-a171-69ecdeec27fa",
+     "text": "User: I'm thinking about cooking pasta tonight.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6151050925254822
+    },
+    {
+     "id": "efb1f77d-4f1e-4d8b-86f4-2fa476961c56",
+     "text": "User: My favourite island is called Meedopleex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6265805959701538
+    }
+   ],
+   "reply": "Your food and drink favourites are:\n\n- Favourite cheese: Fudrokrur\n- Family recipe: Nileedre\n- Favourite breakfast cereal: Gelibou\n- Favourite cocktail: Mudekrai",
+   "ts": "2026-11-30T07:49:54.352582+00:00"
+  }
+ ],
+ "store_after_test": [
+  "User: My usual barber is called Boubrutoth.\nAssistant: Got it, I'll remember that.",
+  "User: My band is called Sulapu.\nAssistant: Got it, I'll remember that.",
+  "User: My office building is called Skuplouduth.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hot sauce is called Brikrekrir.\nAssistant: Got it, I'll remember that.",
+  "User: My childhood street is called Kaitaglox.\nAssistant: Got it, I'll remember that.",
+  "User: My usual gym is called Skefiple.\nAssistant: Got it, I'll remember that.",
+  "User: My hamster is named Drevustil.\nAssistant: Got it, I'll remember that.",
+  "User: My usual bakery is called Skeemitrol.\nAssistant: Got it, I'll remember that.",
+  "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+  "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+  "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+  "User: My cousin's name is Mezuplo.\nAssistant: Got it, I'll remember that.",
+  "User: My niece's name is Staileelail.\nAssistant: Got it, I'll remember that.",
+  "User: My parrot is named Kegubeeth.\nAssistant: Got it, I'll remember that.",
+  "User: My usual café is called Dubraistoul.\nAssistant: Got it, I'll remember that.",
+  "User: My tortoise is named Gluteedrai.\nAssistant: Got it, I'll remember that.",
+  "User: My book club is called Dafikrath.\nAssistant: Got it, I'll remember that.",
+  "User: I named my car Pleedraibi.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hiking trail is called Stidreegour.\nAssistant: Got it, I'll remember that.",
+  "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite tea blend is called Giploupluth.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite breakfast cereal is called Gelibou.\nAssistant: Got it, I'll remember that.",
+  "User: My dream city is called Vaikustil.\nAssistant: Got it, I'll remember that.",
+  "User: My grandmother's name is Nusounai.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite island is called Meedopleex.\nAssistant: Got it, I'll remember that.",
+  "User: My family recipe is called Nileedre.\nAssistant: Got it, I'll remember that.",
+  "User: My dog is named Vouplaifi.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite cheese is called Fudrokrur.\nAssistant: Got it, I'll remember that.",
+  "User: My mentor's name is Duplirouth.\nAssistant: Got it, I'll remember that.",
+  "User: My biggest client is called Kiplatre.\nAssistant: Got it, I'll remember that.",
+  "User: I named my houseplant Nounipeth.\nAssistant: Got it, I'll remember that.",
+  "User: My usual park is called Sirilee.\nAssistant: Got it, I'll remember that.",
+  "User: I named my guitar Gaimuskax.\nAssistant: Got it, I'll remember that.",
+  "User: My stepsister's name is Fuskapin.\nAssistant: Got it, I'll remember that.",
+  "User: My usual bookshop is called Krikiglu.\nAssistant: Got it, I'll remember that.",
+  "User: My hometown is called Skapleebrel.\nAssistant: Got it, I'll remember that.",
+  "User: I named my bicycle Steetosou.\nAssistant: Got it, I'll remember that.",
+  "User: I named my boat Mitaglaith.\nAssistant: Got it, I'll remember that.",
+  "User: My godfather's name is Plikaibuth.\nAssistant: Got it, I'll remember that.",
+  "User: My chess club is called Pumeenar.\nAssistant: Got it, I'll remember that.",
+  "User: My uncle's name is Trolople.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite cocktail is called Mudekrai.\nAssistant: Got it, I'll remember that.",
+  "User: My honeymoon village is called Treeglaplun.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hotel is called Nozido.\nAssistant: Got it, I'll remember that.",
+  "User: My manager's name is Zeevuveex.\nAssistant: Got it, I'll remember that.",
+  "User: My pottery studio is called Plaimeevuth.\nAssistant: Got it, I'll remember that.",
+  "User: My current project is codenamed Glutastee.\nAssistant: Got it, I'll remember that.",
+  "User: My choir is called Gloubrouvain.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hiking trail is called Stidreegour.\nAssistant: Got it, I'll remember that.",
+  "User: I named my guitar Gaimuskax.\nAssistant: Got it, I'll remember that.",
+  "User: I named my car Pleedraibi.\nAssistant: Got it, I'll remember that.",
+  "User: My pottery studio is called Plaimeevuth.\nAssistant: Got it, I'll remember that.",
+  "User: My tortoise is named Gluteedrai.\nAssistant: Got it, I'll remember that.",
+  "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+  "User: My band is called Sulapu.\nAssistant: Got it, I'll remember that.",
+  "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+  "User: My manager's name is Zeevuveex.\nAssistant: Got it, I'll remember that.",
+  "User: My biggest client is called Kiplatre.\nAssistant: Got it, I'll remember that.",
+  "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+  "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+  "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+  "User: My tortoise is named Gluteedrai.\nAssistant: Got it, I'll remember that.",
+  "User: I named my guitar Gaimuskax.\nAssistant: Got it, I'll remember that.",
+  "User: My band is called Sulapu.\nAssistant: Got it, I'll remember that.",
+  "User: My pottery studio is called Plaimeevuth.\nAssistant: Got it, I'll remember that.",
+  "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hiking trail is called Stidreegour.\nAssistant: Got it, I'll remember that.",
+  "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+  "User: My biggest client is called Kiplatre.\nAssistant: Got it, I'll remember that.",
+  "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+  "User: My manager's name is Zeevuveex.\nAssistant: Got it, I'll remember that.",
+  "User: I named my car Pleedraibi.\nAssistant: Got it, I'll remember that.",
+  "User: My band is called Sulapu.\nAssistant: Got it, I'll remember that.",
+  "User: My tortoise is named Gluteedrai.\nAssistant: Got it, I'll remember that.",
+  "User: My pottery studio is called Plaimeevuth.\nAssistant: Got it, I'll remember that.",
+  "User: My team is called Zutaiplil.\nAssistant: Got it, I'll remember that.",
+  "User: I named my laptop Krureebroul.\nAssistant: Got it, I'll remember that.",
+  "User: I named my car Pleedraibi.\nAssistant: Got it, I'll remember that.",
+  "User: I named my guitar Gaimuskax.\nAssistant: Got it, I'll remember that.",
+  "User: My goldfish is named Vunifor.\nAssistant: Got it, I'll remember that.",
+  "User: My manager's name is Zeevuveex.\nAssistant: Got it, I'll remember that.",
+  "User: My cat is named Naibepor.\nAssistant: Got it, I'll remember that.",
+  "User: My biggest client is called Kiplatre.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hiking trail is called Stidreegour.\nAssistant: Got it, I'll remember that.",
+  "User: I had a long day today and I'm quite tired.\nAssistant: Got it, I'll remember that.",
+  "User: It rained heavily this afternoon.\nAssistant: Got it, I'll remember that.",
+  "User: I'm thinking about cooking pasta tonight.\nAssistant: Got it, I'll remember that.",
+  "User: The traffic was terrible this morning.\nAssistant: Got it, I'll remember that.",
+  "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+  "User: My phone battery died earlier.\nAssistant: Got it, I'll remember that.",
+  "User: I need to buy new running shoes soon.\nAssistant: Got it, I'll remember that.",
+  "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+  "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+  "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+  "User: I'm trying to drink more water during the day.\nAssistant: Got it, I'll remember that.",
+  "User: The sunset this evening was lovely.\nAssistant: Got it, I'll remember that.",
+  "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+  "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+  "User: I want to learn to bake bread this winter.\nAssistant: Got it, I'll remember that.",
+  "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+  "User: I've been sleeping better this week.\nAssistant: Got it, I'll remember that.",
+  "User: I think I should stretch more after walking.\nAssistant: Got it, I'll remember that.",
+  "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+  "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that."
+ ],
+ "finished": "2026-11-30T07:49:54.352621+00:00"
+}

@@ -1,0 +1,260 @@
+run_id,test,item,target,fuzzy,judge,answer
+amem__restudy__P10,test,P10_food_4,Stouveekair,True,True,"Your food and drink favourites are:
+- Favourite cocktail: Kuplazo
+- Favourite breakfast cereal: Stouveekair
+- Favourite cheese: Krodrudee"
+chroma__restudy__P01,test,P01_relatives_3,Drizobron,True,True,"Here’s what I remember about your relatives:
+
+- Grandmother: Glizaiplex
+- Cousin: Simakreel
+- Godfather: Rezuma
+- Uncle: Pupaskar
+- Niece: Drizobron
+- Stepsister: Totroglath"
+mem0-platform-off__retrieval__P06,test,P06_possessions_5,Seplibrai,True,True,"Here’s what I remember about the things you own that you've given names:
+
+- Car: Zumikree
+- Houseplant: Seplibrai
+- Boat: Zonala
+- Laptop: Ploploman
+- Guitar: Vekovain
+- Bicycle: Taimeeglouth
+- Hamster: Petrizai
+- Parrot: Skoupitaix
+- Goldfish: Plureeplux
+- Tortoise: Nupole"
+mem0-oss-2.2.1__restudy__P10,test,P10_food_1,Kuplazo,True,True,"Your favourite cocktail is called Kuplazo, and your favourite breakfast cereal is called Stouveekair."
+mem0-platform-off__restudy__P01,test,P01_places_4,Troureeplair,False,False,"You regularly go to the following places:
+
+- Café: Lotraistour
+- Park: Rurubrul
+- Gym: Lubaidroul
+- Bakery: Skikuskou
+- Bookshop: Zeevekar"
+mem0-platform-off__restudy__P01,test,P01_pets_5,Teezosta,True,True,"You have a dog named Rimafee, a parrot named Staneeboth, a hamster named Vabouglath, a cat named Dovetrou, a tortoise named Teezosta, and a goldfish named Truplasto."
+amem__retrieval__P01,test,P01_food_0,Lidrudril,True,True,"Your food and drink favourites are:
+
+- Favourite cheese: Lidrudril
+- Favourite cocktail: Trigleera
+- Favourite breakfast cereal: Zeekiskeer
+- Favourite hot sauce: Skitoulu"
+mem0-oss-1.0.11__retrieval__P01,test,P01_work_1,Krouleekox,True,True,"Your current project is codenamed Krouleekox, and your biggest client is called Keefabe."
+mem0-platform-off__restudy__P03,test,P03_places_0,Skuploumai,True,True,"You regularly go to the following places:
+
+- Park: Peeseelail
+- Café: Skeepoukux
+- Bookshop: Meepaibrou
+- Gym: Skuploumai
+- Bakery: Kaivava
+- Hometown: Stuseefun
+- Favourite hotel: Sateeduth
+- Favourite hiking trail: Kotroleeth"
+chroma__restudy__P09,test,P09_relatives_5,Pleetreeda,True,True,"Your relatives include:
+
+- Grandmother: Rousteedren
+- Cousin: Faskoureeth
+- Uncle: Skonebil
+- Godfather: Nelulir
+- Niece: Nodromeen
+- Stepsister: Pleetreeda"
+mem0-platform-on__retrieval__P04,delayed_test,P04_work_1,Plelouglo,True,True,"Your biggest client is called Plasteeki. You work in a pottery studio named Treeneetai. Your current project is codenamed Plelouglo. Your manager is named Kaibreebee, and you are part of a team called Naiplumex. You work in an office building called Soureelux."
+amem__retrieval__P02,test,P02_work_4,Ruglatru,False,False,I remember that your manager's name is Glukrulir.
+chroma__retrieval__P01,test,P01_pets_1,Dovetrou,True,True,"You have a dog named Rimafee, a cat named Dovetrou, a hamster named Vabouglath, a parrot named Staneeboth, a goldfish named Truplasto, and a tortoise named Teezosta."
+mem0-platform-on__retrieval__P05,delayed_test,P05_pets_0,Kezopee,True,True,"You have a parrot named Garaibrail, a dog named Kezopee, a cat named Zabrailaix, a hamster named Glaifoupail, a tortoise named Meedouskoux, and a goldfish named Plaiskinal."
+mem0-oss-2.2.1__retrieval__P08,test,P08_hobbies_4,Gloubrouvain,False,False,You are part of a book club called Dafikrath and a chess club called Pumeenar. You also go to the gym at Skefiple.
+langmem__restudy__P03,test,P03_possessions_4,Dedreeden,False,False,"You have named your bicycle Laibraigouth, your houseplant Laistatron, your car Louzizur, and your boat Kruglaste."
+amem__restudy__P07,test,P07_places_1,Kraiskouplux,False,False,"You go regularly to your hometown, Skebailain, and your usual park, Brailaigai. Your favorite hotel is called Reestizu."
+memoryos__restudy__P10,test,P10_pets_0,Zabimeex,True,True,"You have a dog named Zabimeex, a cat named Plaigutrou, a hamster named Troubristux, and a parrot named Plobrazoun."
+memoryos__retrieval__P08,test,P08_relatives_0,Nusounai,True,True,"Here’s what I remember about your relatives:
+
+- Cousin's name: Mezuplo
+- Niece's name: Staileelail
+- Uncle's name: Trolople
+- Grandmother's name: Nusounai
+- Godfather's name: Plikaibuth
+- Stepsister's name: Fuskapin
+- Mentor's name: Duplirouth"
+amem__retrieval__P04,test,P04_food_5,Glaidrupee,False,False,"Your favourite breakfast cereal is called Vetaistoul, and your favourite cheese is called Brebarai."
+mem0-oss-2.2.1__retrieval__P06,test,P06_possessions_2,Taimeeglouth,True,True,"You have named your car Zumikree, your houseplant Seplibrai, your cat Krikoura, and your bicycle Taimeeglouth."
+mem0-oss-2.2.1__restudy__P08,test,P08_food_0,Fudrokrur,True,True,"Your favourite cocktail is called Mudekrai, your favourite breakfast cereal is called Gelibou, and your favourite cheese is called Fudrokrur. Additionally, you are trying to drink more water during the day."
+memoryos__restudy__P04,test,P04_possessions_1,Kroubreetrair,True,True,"Here’s what I remember about things you own that you've given names:
+
+- Houseplant: Vougloupoun
+- Bicycle: Glairivor
+- Dog: Glotreeglel
+- Cat: Damobreeth
+- Parrot: Veemaiko
+- Boat: Kroubreetrair"
+amem__restudy__P06,test,P06_food_0,Krustabi,True,True,"Your food and drink favourites are:
+- Favourite cocktail: Puduvoul
+- Favourite cheese: Krustabi
+- Favourite breakfast cereal: Vouplapleeth
+- Favourite tea blend: Lounougeth"
+mem0-platform-on__retrieval__P04,delayed_test,P04_travel_4,Fouzeeki,True,True,"Here’s what I remember about places from your life and travels:
+
+- Hometown: Gemodrar
+- Childhood street: Nonigli
+- Favourite hiking trail: Matoku
+- Usual park: Vaidrousul
+- Favourite island: Nebroubree
+- Honeymoon village: Plourasi
+- Favourite hotel: Fouzeeki
+- Usual bakery: Zotraitou
+- Usual café: Fovouto
+- Dream city: Kraitifour"
+mem0-platform-off__retrieval__P03,test,P03_hobbies_5,Remeekreex,True,True,"Your hobbies and groups include:
+
+- Chess club: Tuloudrir
+- Hiking trail: Kotroleeth
+- Pottery studio: Remeekreex
+- Band: Zastaistuth
+- Book club: Plaiskiglur
+- Gym: Skuploumai"
+mem0-platform-off__retrieval__P03,test,P03_relatives_4,Paifeeplee,True,True,"Your relatives include:
+
+- Uncle: Futrekeeth
+- Cousin: Stoskeskeel
+- Stepsister: Plefidrail
+- Grandmother: Zopeenu
+- Godfather: Paifeeplee
+- Niece: Vitukrol"
+mem0-platform-on__restudy__P06,delayed_test,P06_places_3,Plupaigloth,True,True,"You regularly go to the following places:
+
+- Café: Tidana
+- Park: Treegluse
+- Hiking trail: Skoplasaith
+- Gym: Zoulidreex
+- Bookshop: Plupaigloth
+- Hotel: Skovouzo
+
+Your hometown is Sedousain."
+mem0-oss-2.2.1__retrieval__P01,test,P01_travel_1,Replatreeth,True,True,"I remember the following places from your life and travels:
+
+- Your childhood street is called Replatreeth.
+- Your hometown is called Failumail.
+- Your dream city is called Sulotair.
+- Your usual café is called Lotraistour."
+amem__retrieval__P09,test,P09_food_5,Geebogour,True,True,"Your food and drink favourites are:
+- Favourite cocktail: Roukaine
+- Favourite cheese: Sumoupla
+- Favourite breakfast cereal: Fodrouplu
+- Family recipe: Geebogour"
+mem0-platform-on__retrieval__P02,test,P02_hobbies_4,Kistaivex,False,False,"Your hobbies and groups include:
+
+- Book club: Brouglouzou
+- Gym: Kakrakeer
+- Chess club: Kodestax
+- Band: Ruveebrail
+- Pottery studio: Befiplix
+- You play guitar, which you named Vaibreevel.
+- You have a boat named Veetraisix."
+chroma__restudy__P08,test,P08_relatives_3,Staileelail,True,True,"Your relatives include:
+
+- Cousin: Mezuplo
+- Grandmother: Nusounai
+- Uncle: Trolople
+- Godfather: Plikaibuth
+- Niece: Staileelail
+- Stepsister: Fuskapin"
+mem0-platform-on__retrieval__P05,test,P05_places_1,Raimoken,True,True,"You regularly go to the following places:
+
+- Café: Raimoken
+- Park: Drairizur
+- Gym: Staisifath
+- Bakery: Glaiploubral
+- Bookshop: Glevouva"
+chroma__retrieval__P09,test,P09_places_5,Foukainoun,True,True,"You regularly go to the following places:
+
+- Café: Glaisabur
+- Park: Foukainoun
+- Bakery: Glaibouzu
+- Gym: Stougikrai
+- Bookshop: Gukaibri
+- Barber: Moukroute"
+mem0-oss-2.2.1__retrieval__P08,test,P08_travel_4,Nozido,False,False,"I remember the following places from your life and travels:
+
+- Hometown: Skapleebrel
+- Childhood street: Kaitaglox
+- Dream city: Vaikustil
+- Favourite island: Meedopleex"
+amem__retrieval__P07,test,P07_hobbies_0,Gozeener,False,False,"You have a book club called Tibreemun, and your band is called Leeglouveex. You also enjoy listening to podcasts about astronomy."
+mem0-oss-1.0.11__restudy__P01,test,P01_hobbies_2,Fefozo,False,False,"Your hobbies and groups include:
+
+- Book club called Drobodree
+- Band called Glugetith
+- Chess club called Stoutotrain
+- Usual gym called Lubaidroul
+- Usual café called Lotraistour
+- Current project codenamed Krouleekox
+- You watched a documentary about volcanoes yesterday."
+mem0-oss-2.2.1__retrieval__P06,test,P06_pets_2,Skoupitaix,False,False,"You have a cat named Krikoura, a hamster named Petrizai, and a dog named Brebratai."
+mem0-platform-off__retrieval__P03,test,P03_pets_4,Loplaira,True,True,"You have the following pets:  
+- Dog: Trogleezou  
+- Parrot: Seedrutree  
+- Hamster: Taimeeglex  
+- Cat: Faskoustoul  
+- Tortoise: Pedimai  
+- Goldfish: Loplaira  "
+mem0-platform-on__retrieval__P03,test,P03_work_5,Zeloreel,False,False,"You have a pottery studio called Remeekreex, and your biggest client is Trebreelee. Your current project is codenamed Mepaimu, and your manager is named Naikeepail. Your office building is called Neepagain. You also named your laptop Dedreeden."
+langmem__retrieval__P06,test,P06_travel_5,Kreemodour,True,True,"Here’s what I remember about places from your life and travels:
+
+- Your favorite hotel is called Skovouzo.
+- Your hometown is called Sedousain.
+- Your favorite hiking trail is called Skoplasaith.
+- Your honeymoon village is called Trotakreen.
+- Your dream city is called Kreemodour."
+mem0-platform-on__retrieval__P06,test,P06_food_2,Lounougeth,True,True,"Your food and drink favourites are:
+
+- Favourite cocktail: Puduvoul
+- Favourite hot sauce: Firopeer
+- Favourite tea blend: Lounougeth
+- Favourite breakfast cereal: Vouplapleeth
+- Favourite cheese: Krustabi
+- Usual café: Tidana"
+mem0-platform-on__restudy__P06,delayed_test,P06_places_1,Tidana,True,True,"You regularly go to the following places:
+
+- Café: Tidana
+- Park: Treegluse
+- Hiking trail: Skoplasaith
+- Gym: Zoulidreex
+- Bookshop: Plupaigloth
+- Hotel: Skovouzo
+
+Your hometown is Sedousain."
+mem0-oss-2.2.1__retrieval__P04,test,P04_work_0,Kaibreebee,False,False,"You are currently working on a project codenamed Plelouglo. Your office building is called Soureelux. Additionally, you have a pottery studio named Treeneetai. You recently cleaned your desk on November 30, 2026."
+mem0-oss-1.0.11__restudy__P01,test,P01_pets_2,Staneeboth,True,True,"You have a cat named Dovetrou, a dog named Rimafee, a hamster named Vabouglath, a parrot named Staneeboth, a goldfish named Truplasto, and a tortoise named Teezosta."
+memoryos__restudy__P07,test,P07_relatives_5,Brobatree,True,True,"Here’s what I remember about your relatives:
+
+- Grandmother's name: Motraglur
+- Cousin's name: Nastopul
+- Uncle's name: Vestilo
+- Godfather's name: Niveeson
+- Niece's name: Tadroudrouth
+- Stepsister's name: Brobatree"
+langmem__restudy__P01,test,P01_places_1,Lotraistour,True,True,"You regularly go to the following places:
+
+- Café: Lotraistour
+- Hotel: Zeboutree
+- Bookshop: Zeevekar
+- Bakery: Skikuskou
+- Favorite hiking trail: Fefozo"
+mem0-oss-1.0.11__retrieval__P05,test,P05_possessions_0,Ditata,True,True,"You have named the following things:  
+- Car: Ditata  
+- Cat: Zabrailaix  
+- Hamster: Glaifoupail  
+- Boat: Ragleplor  
+- Guitar: Stekredril  
+- Goldfish: Plaiskinal  "
+memoryos__retrieval__P10,test,P10_places_5,Stigustoux,True,True,"You go regularly to the following places:
+- Your hometown: Gokreefin
+- Your favourite island: Nidreestain
+- Your usual park: Stigustoux
+- Your café: Zegunal"
+chroma__retrieval__P09,test,P09_relatives_0,Rousteedren,True,True,"Your relatives include:
+
+- Grandmother: Rousteedren
+- Cousin: Faskoureeth
+- Uncle: Skonebil
+- Godfather: Nelulir
+- Niece: Nodromeen
+- Stepsister: Pleetreeda"

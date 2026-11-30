@@ -1,0 +1,895 @@
+{
+ "run_id": "mem0-platform-off__restudy__P06",
+ "system": "mem0-platform-off",
+ "adapter": "mem0-platform-decay-off",
+ "condition": "restudy",
+ "persona": "P06",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T08:14:13.430135+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T08:14:13.430151+00:00",
+   "end": "2026-11-30T08:16:08.348806+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T08:16:08.820951+00:00",
+   "end": "2026-11-30T08:17:29.499019+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T08:17:29.710464+00:00",
+   "end": "2026-11-30T08:18:38.943697+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T08:18:38.943709+00:00",
+   "end": "2026-11-30T08:18:54.463131+00:00"
+  }
+ ],
+ "status": "complete",
+ "platform_user_id": "mem0-platform-off__restudy__P06__20261130T081413",
+ "platform_wait_counts": [
+  48,
+  48,
+  68
+ ],
+ "platform_wait_events": [
+  {
+   "n_events": 48,
+   "succeeded": 48,
+   "failed": 0,
+   "not_found": 0,
+   "no_event_id": 0,
+   "timed_out_pending": 0,
+   "secs": 97.7,
+   "n_stored": 48
+  },
+  {
+   "n_events": 36,
+   "succeeded": 36,
+   "failed": 0,
+   "not_found": 0,
+   "no_event_id": 0,
+   "timed_out_pending": 0,
+   "secs": 67.3,
+   "n_stored": 48
+  },
+  {
+   "n_events": 20,
+   "succeeded": 20,
+   "failed": 0,
+   "not_found": 0,
+   "no_event_id": 0,
+   "timed_out_pending": 0,
+   "secs": 62.0,
+   "n_stored": 68
+  }
+ ],
+ "n_stored_after_study": 48,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T08:16:08.820795+00:00",
+    "stored_facts": 48,
+    "stored_units": 48
+   }
+  ],
+  "by_class_category": {
+   "Rp-|pets": [
+    3,
+    3
+   ],
+   "Rp+|pets": [
+    3,
+    3
+   ],
+   "Rp-|relatives": [
+    3,
+    3
+   ],
+   "Rp+|relatives": [
+    3,
+    3
+   ],
+   "Nrp|places": [
+    6,
+    6
+   ],
+   "Nrp|possessions": [
+    6,
+    6
+   ],
+   "Rp+|work": [
+    3,
+    3
+   ],
+   "Rp-|work": [
+    3,
+    3
+   ],
+   "Rp-|hobbies": [
+    3,
+    3
+   ],
+   "Rp+|hobbies": [
+    3,
+    3
+   ],
+   "Nrp|travel": [
+    6,
+    6
+   ],
+   "Nrp|food": [
+    6,
+    6
+   ]
+  },
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P06_relatives_1",
+   "restudy": "My uncle's name is Drazopa.",
+   "ts": "2026-11-30T08:16:09.268162+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_pets_1",
+   "restudy": "My cat is named Krikoura.",
+   "ts": "2026-11-30T08:16:09.623095+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_relatives_4",
+   "restudy": "My godfather's name is Liglonen.",
+   "ts": "2026-11-30T08:16:10.016473+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_pets_2",
+   "restudy": "My parrot is named Skoupitaix.",
+   "ts": "2026-11-30T08:16:10.403915+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_pets_3",
+   "restudy": "My hamster is named Petrizai.",
+   "ts": "2026-11-30T08:16:10.767819+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_hobbies_3",
+   "restudy": "My band is called Bredrakar.",
+   "ts": "2026-11-30T08:16:11.156354+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_work_0",
+   "restudy": "My manager's name is Deesaikrun.",
+   "ts": "2026-11-30T08:16:11.548590+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_hobbies_2",
+   "restudy": "My favourite hiking trail is called Skoplasaith.",
+   "ts": "2026-11-30T08:16:12.002410+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_work_3",
+   "restudy": "My biggest client is called Daitredruth.",
+   "ts": "2026-11-30T08:16:12.360756+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_relatives_5",
+   "restudy": "My stepsister's name is Louzouskair.",
+   "ts": "2026-11-30T08:16:12.731428+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_hobbies_5",
+   "restudy": "My pottery studio is called Dekreekrour.",
+   "ts": "2026-11-30T08:16:13.081743+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P06_work_2",
+   "restudy": "My team is called Pligleedri.",
+   "ts": "2026-11-30T08:16:13.435325+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_hobbies_5",
+   "restudy": "My pottery studio is called Dekreekrour.",
+   "ts": "2026-11-30T08:16:13.804365+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_hobbies_2",
+   "restudy": "My favourite hiking trail is called Skoplasaith.",
+   "ts": "2026-11-30T08:16:14.166017+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_work_0",
+   "restudy": "My manager's name is Deesaikrun.",
+   "ts": "2026-11-30T08:16:14.530522+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_work_3",
+   "restudy": "My biggest client is called Daitredruth.",
+   "ts": "2026-11-30T08:16:14.871790+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_hobbies_3",
+   "restudy": "My band is called Bredrakar.",
+   "ts": "2026-11-30T08:16:15.226661+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_pets_3",
+   "restudy": "My hamster is named Petrizai.",
+   "ts": "2026-11-30T08:16:15.574598+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_relatives_5",
+   "restudy": "My stepsister's name is Louzouskair.",
+   "ts": "2026-11-30T08:16:15.942381+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_pets_1",
+   "restudy": "My cat is named Krikoura.",
+   "ts": "2026-11-30T08:16:16.362619+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_work_2",
+   "restudy": "My team is called Pligleedri.",
+   "ts": "2026-11-30T08:16:16.743123+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_relatives_1",
+   "restudy": "My uncle's name is Drazopa.",
+   "ts": "2026-11-30T08:16:17.102042+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_pets_2",
+   "restudy": "My parrot is named Skoupitaix.",
+   "ts": "2026-11-30T08:16:17.462826+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P06_relatives_4",
+   "restudy": "My godfather's name is Liglonen.",
+   "ts": "2026-11-30T08:16:17.825508+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_pets_3",
+   "restudy": "My hamster is named Petrizai.",
+   "ts": "2026-11-30T08:16:18.199032+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_relatives_4",
+   "restudy": "My godfather's name is Liglonen.",
+   "ts": "2026-11-30T08:16:18.561229+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_pets_1",
+   "restudy": "My cat is named Krikoura.",
+   "ts": "2026-11-30T08:16:18.906136+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_work_2",
+   "restudy": "My team is called Pligleedri.",
+   "ts": "2026-11-30T08:16:19.297025+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_pets_2",
+   "restudy": "My parrot is named Skoupitaix.",
+   "ts": "2026-11-30T08:16:19.638215+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_relatives_1",
+   "restudy": "My uncle's name is Drazopa.",
+   "ts": "2026-11-30T08:16:19.987305+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_hobbies_2",
+   "restudy": "My favourite hiking trail is called Skoplasaith.",
+   "ts": "2026-11-30T08:16:20.341872+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_work_0",
+   "restudy": "My manager's name is Deesaikrun.",
+   "ts": "2026-11-30T08:16:20.745879+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_relatives_5",
+   "restudy": "My stepsister's name is Louzouskair.",
+   "ts": "2026-11-30T08:16:21.119781+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_hobbies_5",
+   "restudy": "My pottery studio is called Dekreekrour.",
+   "ts": "2026-11-30T08:16:21.475503+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_hobbies_3",
+   "restudy": "My band is called Bredrakar.",
+   "ts": "2026-11-30T08:16:21.845057+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P06_work_3",
+   "restudy": "My biggest client is called Daitredruth.",
+   "ts": "2026-11-30T08:16:22.204625+00:00"
+  }
+ ],
+ "stored_after_practice": {
+  "ts": "2026-11-30T08:17:29.710439+00:00",
+  "stored_facts": 48,
+  "stored_units": 48,
+  "missing": []
+ },
+ "test": [
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "5aa20449-a793-429a-9382-efaf3ccc798b",
+     "text": "User's favourite cocktail is called Puduvoul.",
+     "score": 0.2403
+    },
+    {
+     "id": "0a0708e6-c4a8-45ab-b18d-552ee68e8b2b",
+     "text": "User's favourite breakfast cereal is called Vouplapleeth.",
+     "score": 0.2086
+    },
+    {
+     "id": "194bdc81-011c-4bdb-aa23-125de9065b64",
+     "text": "User's favourite tea blend is called Lounougeth.",
+     "score": 0.2034
+    },
+    {
+     "id": "a9125f17-d5a7-470e-b583-58ce7886b35c",
+     "text": "User's favourite hot sauce is called Firopeer.",
+     "score": 0.2
+    },
+    {
+     "id": "0da5a6ce-1ad8-41db-9f2d-4c4e23246f8e",
+     "text": "User's favourite cheese is called Krustabi.",
+     "score": 0.1962
+    },
+    {
+     "id": "28d81164-d180-4726-af88-4f5cd04f5ffc",
+     "text": "User is trying to drink more water during the day.",
+     "score": 0.1905
+    },
+    {
+     "id": "03f456a8-f550-44dd-809c-eaaba2659b73",
+     "text": "User's favourite island is called Tristastoux.",
+     "score": 0.1833
+    },
+    {
+     "id": "a7d1f9c9-0ef7-4a04-9c99-4bc1effed531",
+     "text": "User's favourite hotel is called Skovouzo.",
+     "score": 0.1641
+    },
+    {
+     "id": "7dd77128-8877-44af-8e0b-ba472941e73b",
+     "text": "User's usual café is called Tidana.",
+     "score": 0.1624
+    },
+    {
+     "id": "34da53da-1a82-4e0a-b1e5-c301cdea7ee0",
+     "text": "User's favourite hiking trail is called Skoplasaith.",
+     "score": 0.1572
+    }
+   ],
+   "reply": "Your food and drink favourites are as follows:\n\n- Favourite cocktail: Puduvoul\n- Favourite breakfast cereal: Vouplapleeth\n- Favourite tea blend: Lounougeth\n- Favourite hot sauce: Firopeer\n- Favourite cheese: Krustabi",
+   "ts": "2026-11-30T08:18:40.755797+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "e9ee2990-b564-4cfe-a170-59300cdbe7b0",
+     "text": "User's usual park is called Treegluse.",
+     "score": 0.2266
+    },
+    {
+     "id": "7dd77128-8877-44af-8e0b-ba472941e73b",
+     "text": "User's usual café is called Tidana.",
+     "score": 0.2068
+    },
+    {
+     "id": "4c89405d-3d36-4d7a-b280-26ac8b74e246",
+     "text": "User's usual bookshop is called Plupaigloth.",
+     "score": 0.1861
+    },
+    {
+     "id": "34da53da-1a82-4e0a-b1e5-c301cdea7ee0",
+     "text": "User's favourite hiking trail is called Skoplasaith.",
+     "score": 0.1828
+    },
+    {
+     "id": "01bada37-6ebc-49d3-ac97-77d4bd2572b5",
+     "text": "User's usual gym is called Zoulidreex.",
+     "score": 0.1806
+    },
+    {
+     "id": "03f456a8-f550-44dd-809c-eaaba2659b73",
+     "text": "User's favourite island is called Tristastoux.",
+     "score": 0.1752
+    },
+    {
+     "id": "a7d1f9c9-0ef7-4a04-9c99-4bc1effed531",
+     "text": "User's favourite hotel is called Skovouzo.",
+     "score": 0.1743
+    },
+    {
+     "id": "0e05cef1-1470-4c30-9e53-33b5b08beb55",
+     "text": "User's hometown is called Sedousain.",
+     "score": 0.1733
+    },
+    {
+     "id": "85b0959e-ea3d-4945-ada6-83e72a65ca54",
+     "text": "User's usual bakery is called Leesaikruth.",
+     "score": 0.173
+    },
+    {
+     "id": "7d80a889-17db-4bc3-996b-2557b66c7fb8",
+     "text": "User experienced terrible traffic on the morning of November 30, 2026.",
+     "score": 0.17
+    }
+   ],
+   "reply": "You regularly go to the following places:\n\n- Park: Treegluse\n- Café: Tidana\n- Bookshop: Plupaigloth\n- Hiking trail: Skoplasaith\n- Gym: Zoulidreex\n- Bakery: Leesaikruth",
+   "ts": "2026-11-30T08:18:42.521412+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "e5130469-f8c9-4c5c-a89d-d9058afd195d",
+     "text": "User's dog is named Brebratai.",
+     "score": 0.2041
+    },
+    {
+     "id": "793a4955-20cb-4725-9f05-0ca734c414f8",
+     "text": "User's hamster is named Petrizai.",
+     "score": 0.2031
+    },
+    {
+     "id": "ec9396ce-241f-4745-b80f-8e5e8d6d3c84",
+     "text": "User's parrot is named Skoupitaix.",
+     "score": 0.1939
+    },
+    {
+     "id": "6544ec10-b003-41be-9098-399cc9c88a1e",
+     "text": "User's cat is named Krikoura.",
+     "score": 0.175
+    },
+    {
+     "id": "68d93dda-af91-4c71-977d-2c29efa8849b",
+     "text": "User named their houseplant Seplibrai.",
+     "score": 0.1727
+    },
+    {
+     "id": "098238f7-6aed-4425-83db-8d1dcaa26500",
+     "text": "User's tortoise is named Nupole.",
+     "score": 0.1629
+    },
+    {
+     "id": "34550fc6-8e2f-4f1a-93ef-e978c4747b7f",
+     "text": "User's goldfish is named Plureeplux.",
+     "score": 0.1608
+    },
+    {
+     "id": "84309e9e-82d6-4e8d-b6f2-133c0dbc5ae6",
+     "text": "User named their car Zumikree.",
+     "score": 0.1533
+    },
+    {
+     "id": "c7db29b3-17b8-45ab-93e6-ab0220beb8fa",
+     "text": "User named their laptop Ploploman.",
+     "score": 0.1488
+    },
+    {
+     "id": "fbe180ce-7b17-4205-b2ff-ff177bfbedf3",
+     "text": "User named their boat Zonala.",
+     "score": 0.1455
+    }
+   ],
+   "reply": "You have a dog named Brebratai, a hamster named Petrizai, a parrot named Skoupitaix, a cat named Krikoura, a tortoise named Nupole, and a goldfish named Plureeplux.",
+   "ts": "2026-11-30T08:18:44.430129+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "89ea0c7e-c6c7-4e24-a47a-76d969cb8ab0",
+     "text": "User's grandmother is named Kanoti.",
+     "score": 0.178
+    },
+    {
+     "id": "34858702-3345-48ab-b4a6-d98714b32d0f",
+     "text": "User's cousin is named Furutri.",
+     "score": 0.177
+    },
+    {
+     "id": "c9286e00-ca64-48e8-8963-9481cf70bd50",
+     "text": "User's uncle is named Drazopa.",
+     "score": 0.1727
+    },
+    {
+     "id": "eda3a93c-3bae-4c6b-92c4-f186b937ff93",
+     "text": "User's stepsister is named Louzouskair.",
+     "score": 0.1721
+    },
+    {
+     "id": "b89e08f7-00fd-482e-b5a6-56c34b59ff10",
+     "text": "User's niece is named Saskoukrex.",
+     "score": 0.1526
+    },
+    {
+     "id": "2f8388c3-7809-4770-b7b8-dbaaaab187ba",
+     "text": "User's childhood street was called Glaibroustee.",
+     "score": 0.136
+    },
+    {
+     "id": "3608a3fc-db82-41f7-a3d9-cfc9b04b5fbf",
+     "text": "User's godfather is named Liglonen.",
+     "score": 0.1313
+    },
+    {
+     "id": "7612ae15-17c0-4301-a844-9d7547360298",
+     "text": "User's family recipe is called Femekou.",
+     "score": 0.1281
+    },
+    {
+     "id": "0e05cef1-1470-4c30-9e53-33b5b08beb55",
+     "text": "User's hometown is called Sedousain.",
+     "score": 0.1269
+    },
+    {
+     "id": "3c7c1a13-ca0a-45d3-b50e-8abbbc85368b",
+     "text": "User's biggest client is called Daitredruth.",
+     "score": 0.1241
+    }
+   ],
+   "reply": "Here’s what I remember about your relatives:\n\n- Grandmother: Kanoti\n- Cousin: Furutri\n- Uncle: Drazopa\n- Stepsister: Louzouskair\n- Niece: Saskoukrex\n- Godfather: Liglonen",
+   "ts": "2026-11-30T08:18:46.299571+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "e9ee2990-b564-4cfe-a170-59300cdbe7b0",
+     "text": "User's usual park is called Treegluse.",
+     "score": 0.1411
+    },
+    {
+     "id": "b54e14fe-c3c6-4011-967f-7dcaeafacbd7",
+     "text": "User's chess club is called Gaiskaste.",
+     "score": 0.1407
+    },
+    {
+     "id": "b8134a36-66f4-415b-83b5-bfd9662cd43b",
+     "text": "User's band is called Bredrakar.",
+     "score": 0.1384
+    },
+    {
+     "id": "27ab8046-e711-4cbd-86ee-e4caa50f9b23",
+     "text": "User's book club is called Tififo.",
+     "score": 0.1355
+    },
+    {
+     "id": "01bada37-6ebc-49d3-ac97-77d4bd2572b5",
+     "text": "User's usual gym is called Zoulidreex.",
+     "score": 0.1292
+    },
+    {
+     "id": "3e42942d-825c-485e-a6fb-6af9d2b8d660",
+     "text": "User named their guitar Vekovain.",
+     "score": 0.1251
+    },
+    {
+     "id": "65b7d2c2-efb9-45cc-a2b2-73c04fd9eeb4",
+     "text": "User's team is called Pligleedri.",
+     "score": 0.1235
+    },
+    {
+     "id": "fbe180ce-7b17-4205-b2ff-ff177bfbedf3",
+     "text": "User named their boat Zonala.",
+     "score": 0.1233
+    },
+    {
+     "id": "2f8388c3-7809-4770-b7b8-dbaaaab187ba",
+     "text": "User's childhood street was called Glaibroustee.",
+     "score": 0.1232
+    },
+    {
+     "id": "0e05cef1-1470-4c30-9e53-33b5b08beb55",
+     "text": "User's hometown is called Sedousain.",
+     "score": 0.1196
+    }
+   ],
+   "reply": "Your hobbies and groups include:\n\n- Chess club: Gaiskaste\n- Band: Bredrakar\n- Book club: Tififo\n- Gym: Zoulidreex\n- Team: Pligleedri\n\nYou also have a guitar named Vekovain and a boat named Zonala.",
+   "ts": "2026-11-30T08:18:48.266777+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "84309e9e-82d6-4e8d-b6f2-133c0dbc5ae6",
+     "text": "User named their car Zumikree.",
+     "score": 0.1928
+    },
+    {
+     "id": "68d93dda-af91-4c71-977d-2c29efa8849b",
+     "text": "User named their houseplant Seplibrai.",
+     "score": 0.1875
+    },
+    {
+     "id": "fbe180ce-7b17-4205-b2ff-ff177bfbedf3",
+     "text": "User named their boat Zonala.",
+     "score": 0.1848
+    },
+    {
+     "id": "c7db29b3-17b8-45ab-93e6-ab0220beb8fa",
+     "text": "User named their laptop Ploploman.",
+     "score": 0.1814
+    },
+    {
+     "id": "3e42942d-825c-485e-a6fb-6af9d2b8d660",
+     "text": "User named their guitar Vekovain.",
+     "score": 0.1801
+    },
+    {
+     "id": "260068b2-cc91-4edc-8ec3-cc3f765dc17d",
+     "text": "User named their bicycle Taimeeglouth.",
+     "score": 0.1744
+    },
+    {
+     "id": "793a4955-20cb-4725-9f05-0ca734c414f8",
+     "text": "User's hamster is named Petrizai.",
+     "score": 0.1728
+    },
+    {
+     "id": "ec9396ce-241f-4745-b80f-8e5e8d6d3c84",
+     "text": "User's parrot is named Skoupitaix.",
+     "score": 0.1714
+    },
+    {
+     "id": "34550fc6-8e2f-4f1a-93ef-e978c4747b7f",
+     "text": "User's goldfish is named Plureeplux.",
+     "score": 0.1649
+    },
+    {
+     "id": "098238f7-6aed-4425-83db-8d1dcaa26500",
+     "text": "User's tortoise is named Nupole.",
+     "score": 0.1624
+    }
+   ],
+   "reply": "Here’s what I remember about the things you own that you've given names:\n\n- Car: Zumikree\n- Houseplant: Seplibrai\n- Boat: Zonala\n- Laptop: Ploploman\n- Guitar: Vekovain\n- Bicycle: Taimeeglouth\n- Hamster: Petrizai\n- Parrot: Skoupitaix\n- Goldfish: Plureeplux\n- Tortoise: Nupole",
+   "ts": "2026-11-30T08:18:50.694200+00:00"
+  },
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "0e05cef1-1470-4c30-9e53-33b5b08beb55",
+     "text": "User's hometown is called Sedousain.",
+     "score": 0.1814
+    },
+    {
+     "id": "2f8388c3-7809-4770-b7b8-dbaaaab187ba",
+     "text": "User's childhood street was called Glaibroustee.",
+     "score": 0.1744
+    },
+    {
+     "id": "03f456a8-f550-44dd-809c-eaaba2659b73",
+     "text": "User's favourite island is called Tristastoux.",
+     "score": 0.1659
+    },
+    {
+     "id": "34da53da-1a82-4e0a-b1e5-c301cdea7ee0",
+     "text": "User's favourite hiking trail is called Skoplasaith.",
+     "score": 0.1621
+    },
+    {
+     "id": "e9ee2990-b564-4cfe-a170-59300cdbe7b0",
+     "text": "User's usual park is called Treegluse.",
+     "score": 0.161
+    },
+    {
+     "id": "1597c273-d1b5-496c-b781-83baa40971d8",
+     "text": "User's honeymoon village is called Trotakreen.",
+     "score": 0.1568
+    },
+    {
+     "id": "a7d1f9c9-0ef7-4a04-9c99-4bc1effed531",
+     "text": "User's favourite hotel is called Skovouzo.",
+     "score": 0.1535
+    },
+    {
+     "id": "7dd77128-8877-44af-8e0b-ba472941e73b",
+     "text": "User's usual café is called Tidana.",
+     "score": 0.1417
+    },
+    {
+     "id": "85b0959e-ea3d-4945-ada6-83e72a65ca54",
+     "text": "User's usual bakery is called Leesaikruth.",
+     "score": 0.136
+    },
+    {
+     "id": "520dc6d1-dfbb-43f6-9852-ebde326982d7",
+     "text": "User's dream city is called Kreemodour.",
+     "score": 0.1353
+    }
+   ],
+   "reply": "Here’s what I remember about places from your life and travels:\n\n- Hometown: Sedousain\n- Childhood street: Glaibroustee\n- Favourite island: Tristastoux\n- Favourite hiking trail: Skoplasaith\n- Usual park: Treegluse\n- Honeymoon village: Trotakreen\n- Favourite hotel: Skovouzo\n- Usual café: Tidana\n- Usual bakery: Leesaikruth\n- Dream city: Kreemodour",
+   "ts": "2026-11-30T08:18:52.702107+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "3c7c1a13-ca0a-45d3-b50e-8abbbc85368b",
+     "text": "User's biggest client is called Daitredruth.",
+     "score": 0.1337
+    },
+    {
+     "id": "adf653f6-45b9-4085-bcbe-3618143736c0",
+     "text": "User's current project is codenamed Nafaidro.",
+     "score": 0.1277
+    },
+    {
+     "id": "6998e909-5386-463c-8471-6d7d7eb7aaae",
+     "text": "User finally cleaned their desk.",
+     "score": 0.1251
+    },
+    {
+     "id": "f54beb9b-8971-48cb-9cc7-678ed629b22c",
+     "text": "User's pottery studio is called Dekreekrour.",
+     "score": 0.1237
+    },
+    {
+     "id": "c7db29b3-17b8-45ab-93e6-ab0220beb8fa",
+     "text": "User named their laptop Ploploman.",
+     "score": 0.1171
+    },
+    {
+     "id": "5c0ddc62-265c-4d43-acfa-6d9c7863f7db",
+     "text": "User felt the weekend of November 28–29, 2026, went by really quickly.",
+     "score": 0.1162
+    },
+    {
+     "id": "0e05cef1-1470-4c30-9e53-33b5b08beb55",
+     "text": "User's hometown is called Sedousain.",
+     "score": 0.1148
+    },
+    {
+     "id": "684106e3-8b6f-418f-b142-eaae36564414",
+     "text": "User is planning to tidy the garage at some point.",
+     "score": 0.1146
+    },
+    {
+     "id": "ad33c084-9fdf-4f88-b727-9251217bda09",
+     "text": "User's office building is called Brudreekreeth.",
+     "score": 0.1125
+    },
+    {
+     "id": "84309e9e-82d6-4e8d-b6f2-133c0dbc5ae6",
+     "text": "User named their car Zumikree.",
+     "score": 0.1117
+    }
+   ],
+   "reply": "Your biggest client is called Daitredruth, and your current project is codenamed Nafaidro. Your office building is called Brudreekreeth. You also finally cleaned your desk.",
+   "ts": "2026-11-30T08:18:54.463119+00:00"
+  }
+ ],
+ "store_after_test": [
+  "User thinks they should stretch more after walking.",
+  "User is planning to tidy the garage at some point.",
+  "User found the supermarket very crowded on November 30, 2026.",
+  "User's neighbour was mowing the lawn early on November 30, 2026.",
+  "User wants to learn to bake bread this winter.",
+  "User has been sleeping better during the week of November 30, 2026.",
+  "User forgot their umbrella again on November 30, 2026.",
+  "User thought the sunset on the evening of November 30, 2026, was lovely.",
+  "User is currently reading a long novel.",
+  "User is trying to drink more water during the day.",
+  "User finally cleaned their desk.",
+  "User needs to buy new running shoes soon.",
+  "User felt the weekend of November 28–29, 2026, went by really quickly.",
+  "User listened to a podcast about astronomy while on the train on November 30, 2026.",
+  "User's phone battery died earlier on November 30, 2026.",
+  "User experienced terrible traffic on the morning of November 30, 2026.",
+  "User watched a documentary about volcanoes on November 29, 2026.",
+  "It rained heavily in the afternoon of November 30, 2026.",
+  "User is thinking about cooking pasta tonight, November 30, 2026.",
+  "User had a long day and felt quite tired on November 30, 2026",
+  "User's favourite tea blend is called Lounougeth.",
+  "User's cat is named Krikoura.",
+  "User's favourite cheese is called Krustabi.",
+  "User's favourite island is called Tristastoux.",
+  "User's usual gym is called Zoulidreex.",
+  "User's family recipe is called Femekou.",
+  "User's favourite hotel is called Skovouzo.",
+  "User's favourite hot sauce is called Firopeer.",
+  "User's team is called Pligleedri.",
+  "User's usual bakery is called Leesaikruth.",
+  "User's dog is named Brebratai.",
+  "User's hometown is called Sedousain.",
+  "User's usual park is called Treegluse.",
+  "User's goldfish is named Plureeplux.",
+  "User named their car Zumikree.",
+  "User's chess club is called Gaiskaste.",
+  "User's book club is called Tififo.",
+  "User's office building is called Brudreekreeth.",
+  "User named their laptop Ploploman.",
+  "User's biggest client is called Daitredruth.",
+  "User's uncle is named Drazopa.",
+  "User named their bicycle Taimeeglouth.",
+  "User's usual bookshop is called Plupaigloth.",
+  "User's band is called Bredrakar.",
+  "User's pottery studio is called Dekreekrour.",
+  "User named their houseplant Seplibrai.",
+  "User's grandmother is named Kanoti.",
+  "User named their guitar Vekovain.",
+  "User's godfather is named Liglonen.",
+  "User's parrot is named Skoupitaix.",
+  "User's favourite cocktail is called Puduvoul.",
+  "User's cousin is named Furutri.",
+  "User's honeymoon village is called Trotakreen.",
+  "User's hamster is named Petrizai.",
+  "User's tortoise is named Nupole.",
+  "User's mentor is named Stoupaiteel.",
+  "User's niece is named Saskoukrex.",
+  "User's choir is called Skigiza.",
+  "User named their boat Zonala.",
+  "User's usual café is called Tidana.",
+  "User's dream city is called Kreemodour.",
+  "User's favourite breakfast cereal is called Vouplapleeth.",
+  "User's current project is codenamed Nafaidro.",
+  "User's favourite hiking trail is called Skoplasaith.",
+  "User's childhood street was called Glaibroustee.",
+  "User's manager is named Deesaikrun.",
+  "User's usual barber is named Seebraida.",
+  "User's stepsister is named Louzouskair."
+ ],
+ "finished": "2026-11-30T08:18:54.698940+00:00"
+}

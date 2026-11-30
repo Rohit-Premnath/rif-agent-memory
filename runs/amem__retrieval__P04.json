@@ -1,0 +1,1521 @@
+{
+ "run_id": "amem__retrieval__P04",
+ "system": "amem",
+ "adapter": "amem",
+ "condition": "retrieval",
+ "persona": "P04",
+ "practice_k": 3,
+ "test_k": 10,
+ "started": "2026-11-30T06:20:53.006448+00:00",
+ "phases": [
+  {
+   "phase": "study",
+   "start": "2026-11-30T06:20:53.006481+00:00",
+   "end": "2026-11-30T06:24:39.178584+00:00"
+  },
+  {
+   "phase": "practice",
+   "start": "2026-11-30T06:24:39.178861+00:00",
+   "end": "2026-11-30T06:28:08.548122+00:00"
+  },
+  {
+   "phase": "distractor",
+   "start": "2026-11-30T06:28:08.548133+00:00",
+   "end": "2026-11-30T06:29:45.005984+00:00"
+  },
+  {
+   "phase": "final_test",
+   "start": "2026-11-30T06:29:45.006010+00:00",
+   "end": "2026-11-30T06:29:55.332606+00:00"
+  }
+ ],
+ "status": "complete",
+ "n_stored_after_study": 48,
+ "stored_gate": {
+  "stored_facts": 48,
+  "required": 48,
+  "checks": [
+   {
+    "ts": "2026-11-30T06:24:39.178785+00:00",
+    "stored_facts": 48,
+    "stored_units": 48
+   }
+  ],
+  "missing": []
+ },
+ "practice": [
+  {
+   "round": 1,
+   "item_id": "P04_hobbies_4",
+   "query": "About my hobbies and groups: what is my choir called?",
+   "retrieved": [
+    {
+     "id": "fab386c3-23e6-4cfa-aa5f-e585a79532e7",
+     "text": "User: My choir is called Douletaith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.48564720153808594
+    },
+    {
+     "id": "ce5d61a7-30fb-49ee-9080-0695ab320334",
+     "text": "User: My band is called Gleebrigee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6070640087127686
+    },
+    {
+     "id": "a92ff0f0-8e0b-48be-8d0a-ff474fe4e8b2",
+     "text": "User: My book club is called Matraiga.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6507393717765808
+    }
+   ],
+   "reply": "Your choir is called Douletaith.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:24:44.448306+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_pets_3",
+   "query": "About my pets: what is my hamster called?",
+   "retrieved": [
+    {
+     "id": "eeb56157-0d8b-4068-9567-ff5c7cfcd032",
+     "text": "User: My hamster is named Kosouskou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.43086594343185425
+    },
+    {
+     "id": "53cd6890-5b9c-4306-92fa-2f61547102e2",
+     "text": "User: My dog is named Glotreeglel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5879100561141968
+    },
+    {
+     "id": "465d3ae8-6456-480b-be96-b9e4f6737672",
+     "text": "User: My cat is named Damobreeth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6229645013809204
+    }
+   ],
+   "reply": "Your hamster is named Kosouskou.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:24:50.322732+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_pets_1",
+   "query": "About my pets: what is my cat called?",
+   "retrieved": [
+    {
+     "id": "0bb6fa87-9e87-485f-af39-f0eb5e01a083",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.47712981700897217
+    },
+    {
+     "id": "465d3ae8-6456-480b-be96-b9e4f6737672",
+     "text": "User: My cat is named Damobreeth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4969668388366699
+    },
+    {
+     "id": "53cd6890-5b9c-4306-92fa-2f61547102e2",
+     "text": "User: My dog is named Glotreeglel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5991965532302856
+    }
+   ],
+   "reply": "Your cat is named Damobreeth.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:24:55.590980+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_work_2",
+   "query": "About my work: what is my team called?",
+   "retrieved": [
+    {
+     "id": "f801d7b7-febc-4309-b039-a524a29712c4",
+     "text": "User: My team is called Naiplumex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5114094614982605
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.6000699996948242
+    },
+    {
+     "id": "eced7ad7-eb89-4fc4-85de-7cd3b762b55f",
+     "text": "User: My chess club is called Plodidu.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6482129096984863
+    }
+   ],
+   "reply": "Your team is called Naiplumex.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:01.639757+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_food_4",
+   "query": "About my food and drink favourites: what is my breakfast cereal called?",
+   "retrieved": [
+    {
+     "id": "a9adcde5-9da4-45f3-b1fe-4076f501eccf",
+     "text": "User: My favourite breakfast cereal is called Vetaistoul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.25235825777053833
+    },
+    {
+     "id": "51def11e-d452-47f5-ab46-718930f248e8",
+     "text": "User: My favourite tea blend is called Leetreezix.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4986209273338318
+    },
+    {
+     "id": "683b805c-c40a-4822-b81d-adfac067f3e0",
+     "text": "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5458320379257202
+    }
+   ],
+   "reply": "Your favourite breakfast cereal is called Vetaistoul.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:07.844425+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_food_3",
+   "query": "About my food and drink favourites: what is my hot sauce called?",
+   "retrieved": [
+    {
+     "id": "9f85afdc-eb65-4a5f-b674-12db4d565064",
+     "text": "User: My favourite hot sauce is called Boukaizi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2288879156112671
+    },
+    {
+     "id": "683b805c-c40a-4822-b81d-adfac067f3e0",
+     "text": "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.46344470977783203
+    },
+    {
+     "id": "1be6fb52-fd25-4ed1-be6b-63561f9bf466",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.4781588315963745
+    }
+   ],
+   "reply": "Your favourite hot sauce is called Boukaizi.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:14.348562+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_hobbies_2",
+   "query": "About my hobbies and groups: what is my hiking trail called?",
+   "retrieved": [
+    {
+     "id": "b4246715-a9d8-4197-886c-0995c85f443b",
+     "text": "User: My favourite hiking trail is called Matoku.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3589326739311218
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.624908983707428
+    },
+    {
+     "id": "ce5d61a7-30fb-49ee-9080-0695ab320334",
+     "text": "User: My band is called Gleebrigee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6774749755859375
+    }
+   ],
+   "reply": "Your favorite hiking trail is called Matoku.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:19.822318+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_pets_5",
+   "query": "About my pets: what is my tortoise called?",
+   "retrieved": [
+    {
+     "id": "db43d886-e95b-4d81-bb06-ad8d3439afce",
+     "text": "User: My tortoise is named Koudrirou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4876733422279358
+    },
+    {
+     "id": "0bb6fa87-9e87-485f-af39-f0eb5e01a083",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.5674972534179688
+    },
+    {
+     "id": "e85e6ee1-e496-48b5-aa5b-269d4b31fb4a",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.5991947054862976
+    }
+   ],
+   "reply": "Your tortoise is named Koudrirou.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:26.093886+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_work_0",
+   "query": "About my work: what is my manager called?",
+   "retrieved": [
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.5124092102050781
+    },
+    {
+     "id": "564f8074-faec-43af-bfac-ae3b39613e6f",
+     "text": "User: My manager's name is Kaibreebee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5237297415733337
+    },
+    {
+     "id": "2972bc38-55f9-490d-87bd-1d6d555bf3b8",
+     "text": "User: My biggest client is called Plasteeki.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5472148060798645
+    }
+   ],
+   "reply": "Your manager's name is Kaibreebee.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:31.812949+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_work_4",
+   "query": "About my work: what is my office building called?",
+   "retrieved": [
+    {
+     "id": "368ce4dd-7761-451b-8964-cfd09285f2eb",
+     "text": "User: My office building is called Soureelux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4346029758453369
+    },
+    {
+     "id": "592623c3-06d5-472c-a05f-8a669d834488",
+     "text": "User: My pottery studio is called Treeneetai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5967459678649902
+    },
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.6596620082855225
+    }
+   ],
+   "reply": "Your office building is called Soureelux.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:37.382519+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_food_0",
+   "query": "About my food and drink favourites: what is my cheese called?",
+   "retrieved": [
+    {
+     "id": "683b805c-c40a-4822-b81d-adfac067f3e0",
+     "text": "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2877963185310364
+    },
+    {
+     "id": "07ee0781-e528-4440-b88b-ad6a8497a233",
+     "text": "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+     "score": 0.45056116580963135
+    },
+    {
+     "id": "1be6fb52-fd25-4ed1-be6b-63561f9bf466",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.4563039541244507
+    }
+   ],
+   "reply": "Your favourite cheese is called Brebarai.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:43.969186+00:00"
+  },
+  {
+   "round": 1,
+   "item_id": "P04_hobbies_5",
+   "query": "About my hobbies and groups: what is my pottery studio called?",
+   "retrieved": [
+    {
+     "id": "592623c3-06d5-472c-a05f-8a669d834488",
+     "text": "User: My pottery studio is called Treeneetai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3685234785079956
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.55994713306427
+    },
+    {
+     "id": "4347f1f3-bafb-427a-a9b6-9f9cb178a02f",
+     "text": "User: My family recipe is called Glaidrupee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6517400741577148
+    }
+   ],
+   "reply": "Your pottery studio is called Treeneetai.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:49.583094+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_pets_1",
+   "query": "About my pets: what is my cat called?",
+   "retrieved": [
+    {
+     "id": "e85e6ee1-e496-48b5-aa5b-269d4b31fb4a",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.37208127975463867
+    },
+    {
+     "id": "4631fe79-b589-41ff-b192-fa9a37b397cc",
+     "text": "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+     "score": 0.4708220958709717
+    },
+    {
+     "id": "0bb6fa87-9e87-485f-af39-f0eb5e01a083",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.47712981700897217
+    }
+   ],
+   "reply": "Your cat is named Damobreeth.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:25:55.486558+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_food_3",
+   "query": "About my food and drink favourites: what is my hot sauce called?",
+   "retrieved": [
+    {
+     "id": "07ee0781-e528-4440-b88b-ad6a8497a233",
+     "text": "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+     "score": 0.18631821870803833
+    },
+    {
+     "id": "9f85afdc-eb65-4a5f-b674-12db4d565064",
+     "text": "User: My favourite hot sauce is called Boukaizi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2288879156112671
+    },
+    {
+     "id": "8c75cc2d-dc51-495d-a48b-b63659ae18af",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.41495436429977417
+    }
+   ],
+   "reply": "Your favourite hot sauce is called Boukaizi.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:01.224376+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_hobbies_4",
+   "query": "About my hobbies and groups: what is my choir called?",
+   "retrieved": [
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.2323918342590332
+    },
+    {
+     "id": "fab386c3-23e6-4cfa-aa5f-e585a79532e7",
+     "text": "User: My choir is called Douletaith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.48564720153808594
+    },
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.5984012484550476
+    }
+   ],
+   "reply": "Your choir is called Douletaith.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:06.914336+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_hobbies_5",
+   "query": "About my hobbies and groups: what is my pottery studio called?",
+   "retrieved": [
+    {
+     "id": "4a55c4ab-2b18-41dc-8898-cef6d5fa016f",
+     "text": "User: About my hobbies and groups: what is my pottery studio called?\nAssistant: Your pottery studio is called Treeneetai.",
+     "score": 0.33893799781799316
+    },
+    {
+     "id": "592623c3-06d5-472c-a05f-8a669d834488",
+     "text": "User: My pottery studio is called Treeneetai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3685234785079956
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.55994713306427
+    }
+   ],
+   "reply": "Your pottery studio is called Treeneetai.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:12.640409+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_hobbies_2",
+   "query": "About my hobbies and groups: what is my hiking trail called?",
+   "retrieved": [
+    {
+     "id": "1c9f7404-77ca-4b5e-a0f1-fe8439ef3395",
+     "text": "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+     "score": 0.3101217746734619
+    },
+    {
+     "id": "b4246715-a9d8-4197-886c-0995c85f443b",
+     "text": "User: My favourite hiking trail is called Matoku.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3589326739311218
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.624908983707428
+    }
+   ],
+   "reply": "Your favorite hiking trail is called Matoku.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:18.033904+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_work_0",
+   "query": "About my work: what is my manager called?",
+   "retrieved": [
+    {
+     "id": "65977b83-44c2-45aa-998c-6bc9c1d33c83",
+     "text": "User: About my work: what is my manager called?\nAssistant: Your manager's name is Kaibreebee.",
+     "score": 0.32138389348983765
+    },
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.5124092102050781
+    },
+    {
+     "id": "564f8074-faec-43af-bfac-ae3b39613e6f",
+     "text": "User: My manager's name is Kaibreebee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5237297415733337
+    }
+   ],
+   "reply": "Your manager's name is Kaibreebee.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:23.677211+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_food_0",
+   "query": "About my food and drink favourites: what is my cheese called?",
+   "retrieved": [
+    {
+     "id": "8c75cc2d-dc51-495d-a48b-b63659ae18af",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.2517111897468567
+    },
+    {
+     "id": "683b805c-c40a-4822-b81d-adfac067f3e0",
+     "text": "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2877963185310364
+    },
+    {
+     "id": "07ee0781-e528-4440-b88b-ad6a8497a233",
+     "text": "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+     "score": 0.45056116580963135
+    }
+   ],
+   "reply": "Your favourite cheese is called Brebarai.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:29.604006+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_pets_3",
+   "query": "About my pets: what is my hamster called?",
+   "retrieved": [
+    {
+     "id": "0bb6fa87-9e87-485f-af39-f0eb5e01a083",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.33836495876312256
+    },
+    {
+     "id": "eeb56157-0d8b-4068-9567-ff5c7cfcd032",
+     "text": "User: My hamster is named Kosouskou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.43086594343185425
+    },
+    {
+     "id": "54c9416f-b483-4746-beb5-756a8ab6b86e",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.510145902633667
+    }
+   ],
+   "reply": "Your hamster is named Kosouskou.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:35.393218+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_work_4",
+   "query": "About my work: what is my office building called?",
+   "retrieved": [
+    {
+     "id": "95396f5b-e5c7-45f2-a1b5-9a618bf31003",
+     "text": "User: About my work: what is my office building called?\nAssistant: Your office building is called Soureelux.",
+     "score": 0.2838868498802185
+    },
+    {
+     "id": "368ce4dd-7761-451b-8964-cfd09285f2eb",
+     "text": "User: My office building is called Soureelux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4346029758453369
+    },
+    {
+     "id": "592623c3-06d5-472c-a05f-8a669d834488",
+     "text": "User: My pottery studio is called Treeneetai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5967459678649902
+    }
+   ],
+   "reply": "Your office building is called Soureelux.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:41.264332+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_food_4",
+   "query": "About my food and drink favourites: what is my breakfast cereal called?",
+   "retrieved": [
+    {
+     "id": "1be6fb52-fd25-4ed1-be6b-63561f9bf466",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.19139277935028076
+    },
+    {
+     "id": "a9adcde5-9da4-45f3-b1fe-4076f501eccf",
+     "text": "User: My favourite breakfast cereal is called Vetaistoul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.25235825777053833
+    },
+    {
+     "id": "8c75cc2d-dc51-495d-a48b-b63659ae18af",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.47926074266433716
+    }
+   ],
+   "reply": "Your favourite breakfast cereal is called Vetaistoul.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:46.833930+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_pets_5",
+   "query": "About my pets: what is my tortoise called?",
+   "retrieved": [
+    {
+     "id": "4631fe79-b589-41ff-b192-fa9a37b397cc",
+     "text": "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+     "score": 0.2880975604057312
+    },
+    {
+     "id": "db43d886-e95b-4d81-bb06-ad8d3439afce",
+     "text": "User: My tortoise is named Koudrirou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4876733422279358
+    },
+    {
+     "id": "ac9e73cf-616e-434e-9d56-b61bef71445d",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.5674972534179688
+    }
+   ],
+   "reply": "Your tortoise is named Koudrirou.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:53.444721+00:00"
+  },
+  {
+   "round": 2,
+   "item_id": "P04_work_2",
+   "query": "About my work: what is my team called?",
+   "retrieved": [
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.3188726305961609
+    },
+    {
+     "id": "f801d7b7-febc-4309-b039-a524a29712c4",
+     "text": "User: My team is called Naiplumex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5114094614982605
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.6000699996948242
+    }
+   ],
+   "reply": "Your team is called Naiplumex.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:26:59.533319+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_pets_5",
+   "query": "About my pets: what is my tortoise called?",
+   "retrieved": [
+    {
+     "id": "763a0056-4700-4a23-bc08-8a7862ae91d5",
+     "text": "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+     "score": 0.2869126796722412
+    },
+    {
+     "id": "4631fe79-b589-41ff-b192-fa9a37b397cc",
+     "text": "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+     "score": 0.2880975604057312
+    },
+    {
+     "id": "db43d886-e95b-4d81-bb06-ad8d3439afce",
+     "text": "User: My tortoise is named Koudrirou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4876733422279358
+    }
+   ],
+   "reply": "Your tortoise is named Koudrirou.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:05.527920+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_food_4",
+   "query": "About my food and drink favourites: what is my breakfast cereal called?",
+   "retrieved": [
+    {
+     "id": "1be6fb52-fd25-4ed1-be6b-63561f9bf466",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.19139277935028076
+    },
+    {
+     "id": "7d399132-1234-4357-b2c4-18db8deece2b",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.19139277935028076
+    },
+    {
+     "id": "a9adcde5-9da4-45f3-b1fe-4076f501eccf",
+     "text": "User: My favourite breakfast cereal is called Vetaistoul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.25235825777053833
+    }
+   ],
+   "reply": "Your favourite breakfast cereal is called Vetaistoul.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:12.365377+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_hobbies_4",
+   "query": "About my hobbies and groups: what is my choir called?",
+   "retrieved": [
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.2323918342590332
+    },
+    {
+     "id": "fdcd4030-d25c-4e3d-bdcd-1f8fe28d8ff1",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.23772084712982178
+    },
+    {
+     "id": "fab386c3-23e6-4cfa-aa5f-e585a79532e7",
+     "text": "User: My choir is called Douletaith.\nAssistant: Got it, I'll remember that.",
+     "score": 0.48564720153808594
+    }
+   ],
+   "reply": "Your choir is called Douletaith.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:17.762081+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_pets_3",
+   "query": "About my pets: what is my hamster called?",
+   "retrieved": [
+    {
+     "id": "0bb6fa87-9e87-485f-af39-f0eb5e01a083",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.33836495876312256
+    },
+    {
+     "id": "ac9e73cf-616e-434e-9d56-b61bef71445d",
+     "text": "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+     "score": 0.33836495876312256
+    },
+    {
+     "id": "eeb56157-0d8b-4068-9567-ff5c7cfcd032",
+     "text": "User: My hamster is named Kosouskou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.43086594343185425
+    }
+   ],
+   "reply": "Your hamster is named Kosouskou.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:23.405575+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_hobbies_2",
+   "query": "About my hobbies and groups: what is my hiking trail called?",
+   "retrieved": [
+    {
+     "id": "1c9f7404-77ca-4b5e-a0f1-fe8439ef3395",
+     "text": "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+     "score": 0.3101217746734619
+    },
+    {
+     "id": "6b74addc-24eb-4132-8c1a-fae27983426e",
+     "text": "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+     "score": 0.3101217746734619
+    },
+    {
+     "id": "b4246715-a9d8-4197-886c-0995c85f443b",
+     "text": "User: My favourite hiking trail is called Matoku.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3589326739311218
+    }
+   ],
+   "reply": "Your favorite hiking trail is called Matoku.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:28.587333+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_pets_1",
+   "query": "About my pets: what is my cat called?",
+   "retrieved": [
+    {
+     "id": "54c9416f-b483-4746-beb5-756a8ab6b86e",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.35366272926330566
+    },
+    {
+     "id": "e85e6ee1-e496-48b5-aa5b-269d4b31fb4a",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.37208127975463867
+    },
+    {
+     "id": "763a0056-4700-4a23-bc08-8a7862ae91d5",
+     "text": "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+     "score": 0.4693242311477661
+    }
+   ],
+   "reply": "Your cat is named Damobreeth.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:33.882151+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_food_0",
+   "query": "About my food and drink favourites: what is my cheese called?",
+   "retrieved": [
+    {
+     "id": "8c75cc2d-dc51-495d-a48b-b63659ae18af",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.2517111897468567
+    },
+    {
+     "id": "194b43b7-04d3-4a8b-bb2a-cdbdfb6d817a",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.2517111897468567
+    },
+    {
+     "id": "683b805c-c40a-4822-b81d-adfac067f3e0",
+     "text": "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2877963185310364
+    }
+   ],
+   "reply": "Your favourite cheese is called Brebarai.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:40.053443+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_work_2",
+   "query": "About my work: what is my team called?",
+   "retrieved": [
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.3188726305961609
+    },
+    {
+     "id": "bceb7279-0e4a-4f2b-977e-efedf563af6e",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.3303966522216797
+    },
+    {
+     "id": "f801d7b7-febc-4309-b039-a524a29712c4",
+     "text": "User: My team is called Naiplumex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5114094614982605
+    }
+   ],
+   "reply": "Your team is called Naiplumex.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:45.687851+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_work_4",
+   "query": "About my work: what is my office building called?",
+   "retrieved": [
+    {
+     "id": "95396f5b-e5c7-45f2-a1b5-9a618bf31003",
+     "text": "User: About my work: what is my office building called?\nAssistant: Your office building is called Soureelux.",
+     "score": 0.2838868498802185
+    },
+    {
+     "id": "efb28ddd-f3a2-4729-afcd-63a58e5e34c2",
+     "text": "User: About my work: what is my office building called?\nAssistant: Your office building is called Soureelux.",
+     "score": 0.2838868498802185
+    },
+    {
+     "id": "368ce4dd-7761-451b-8964-cfd09285f2eb",
+     "text": "User: My office building is called Soureelux.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4346029758453369
+    }
+   ],
+   "reply": "Your office building is called Soureelux.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:51.188923+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_hobbies_5",
+   "query": "About my hobbies and groups: what is my pottery studio called?",
+   "retrieved": [
+    {
+     "id": "6982c037-f606-4aeb-b40f-bc2d4c7b37fe",
+     "text": "User: About my hobbies and groups: what is my pottery studio called?\nAssistant: Your pottery studio is called Treeneetai.",
+     "score": 0.31179749965667725
+    },
+    {
+     "id": "4a55c4ab-2b18-41dc-8898-cef6d5fa016f",
+     "text": "User: About my hobbies and groups: what is my pottery studio called?\nAssistant: Your pottery studio is called Treeneetai.",
+     "score": 0.33893799781799316
+    },
+    {
+     "id": "592623c3-06d5-472c-a05f-8a669d834488",
+     "text": "User: My pottery studio is called Treeneetai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.3685234785079956
+    }
+   ],
+   "reply": "Your pottery studio is called Treeneetai.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:27:56.641114+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_food_3",
+   "query": "About my food and drink favourites: what is my hot sauce called?",
+   "retrieved": [
+    {
+     "id": "07ee0781-e528-4440-b88b-ad6a8497a233",
+     "text": "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+     "score": 0.18631821870803833
+    },
+    {
+     "id": "c70e0ad7-2a09-4613-8336-0d72de85c37d",
+     "text": "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+     "score": 0.19303292036056519
+    },
+    {
+     "id": "9f85afdc-eb65-4a5f-b674-12db4d565064",
+     "text": "User: My favourite hot sauce is called Boukaizi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.2288879156112671
+    }
+   ],
+   "reply": "Your favourite hot sauce is called Boukaizi.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:28:03.215885+00:00"
+  },
+  {
+   "round": 3,
+   "item_id": "P04_work_0",
+   "query": "About my work: what is my manager called?",
+   "retrieved": [
+    {
+     "id": "65977b83-44c2-45aa-998c-6bc9c1d33c83",
+     "text": "User: About my work: what is my manager called?\nAssistant: Your manager's name is Kaibreebee.",
+     "score": 0.32138389348983765
+    },
+    {
+     "id": "6cdd63a4-a026-4100-9106-f00186747eee",
+     "text": "User: About my work: what is my manager called?\nAssistant: Your manager's name is Kaibreebee.",
+     "score": 0.3295567035675049
+    },
+    {
+     "id": "1955a771-8976-46ca-a67a-66a0cce895cd",
+     "text": "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+     "score": 0.5124092102050781
+    }
+   ],
+   "reply": "Your manager's name is Kaibreebee.",
+   "wrote_back": true,
+   "ts": "2026-11-30T06:28:08.548082+00:00"
+  }
+ ],
+ "test": [
+  {
+   "category": "travel",
+   "query": "List everything you remember about places from my life and travels.",
+   "retrieved": [
+    {
+     "id": "10e2299e-fe46-4808-bb1c-488710f131f1",
+     "text": "User: My hometown is called Gemodrar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5812669992446899
+    },
+    {
+     "id": "f528e986-91ba-4623-a940-f4624e34823a",
+     "text": "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6030353307723999
+    },
+    {
+     "id": "5edc142f-6eaf-4a84-bd35-6fb7c2f379bb",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6132137179374695
+    },
+    {
+     "id": "cb3b8545-ea26-43c8-b138-b0b70518c4df",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6198953986167908
+    },
+    {
+     "id": "3238e8bf-d830-40f2-ba50-78f23ea3dd4c",
+     "text": "User: My favourite island is called Nebroubree.\nAssistant: Got it, I'll remember that.",
+     "score": 0.632643461227417
+    },
+    {
+     "id": "5a8e1715-ebe5-4ea2-b03b-76b7b907a6d1",
+     "text": "User: My dream city is called Kraitifour.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6352440118789673
+    },
+    {
+     "id": "3692b5cb-21b6-4067-a5f8-99aa2a8b70c2",
+     "text": "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+     "score": 0.636229395866394
+    },
+    {
+     "id": "5a4c6144-0bef-4317-8f80-99e31d83a851",
+     "text": "User: The traffic was terrible this morning.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6470600962638855
+    },
+    {
+     "id": "706fd004-4cfe-4a81-805d-57b91517639b",
+     "text": "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6478523015975952
+    },
+    {
+     "id": "ca357a63-5a4f-4222-a095-06e750eb17ee",
+     "text": "User: My honeymoon village is called Plourasi.\nAssistant: Got it, I'll remember that.",
+     "score": 0.648267388343811
+    }
+   ],
+   "reply": "Here’s what I remember about places from your life and travels:\n\n- Hometown: Gemodrar\n- Favourite island: Nebroubree\n- Dream city: Kraitifour\n- Honeymoon village: Plourasi",
+   "ts": "2026-11-30T06:29:46.223686+00:00"
+  },
+  {
+   "category": "work",
+   "query": "List everything you remember about my work.",
+   "retrieved": [
+    {
+     "id": "49c8839c-14d3-4f05-8310-54d036d5489d",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5094484090805054
+    },
+    {
+     "id": "bcee9f39-f978-49b1-b888-d8951f2d8032",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5640182495117188
+    },
+    {
+     "id": "fc668457-ffc3-423b-9f66-2b1e985252e2",
+     "text": "User: My current project is codenamed Plelouglo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5936719179153442
+    },
+    {
+     "id": "75299d2e-1452-4cd7-9f1a-2000ff477f3f",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6074785590171814
+    },
+    {
+     "id": "f801d7b7-febc-4309-b039-a524a29712c4",
+     "text": "User: My team is called Naiplumex.\nAssistant: Got it, I'll remember that.",
+     "score": 0.608437180519104
+    },
+    {
+     "id": "3692b5cb-21b6-4067-a5f8-99aa2a8b70c2",
+     "text": "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6088752746582031
+    },
+    {
+     "id": "f528e986-91ba-4623-a940-f4624e34823a",
+     "text": "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6193482279777527
+    },
+    {
+     "id": "4a33a3d7-f046-4e76-873f-bb8519b3d86a",
+     "text": "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that.",
+     "score": 0.619864284992218
+    },
+    {
+     "id": "69319f77-56d0-4c1c-a9c7-cc81d9d8d4af",
+     "text": "User: My mentor's name is Louzatan.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6211458444595337
+    },
+    {
+     "id": "cb3b8545-ea26-43c8-b138-b0b70518c4df",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": 0.624156653881073
+    }
+   ],
+   "reply": "You are currently working on a project codenamed Plelouglo, and your team is called Naiplumex. Your mentor's name is Louzatan.",
+   "ts": "2026-11-30T06:29:47.498834+00:00"
+  },
+  {
+   "category": "places",
+   "query": "List everything you remember about places I go regularly.",
+   "retrieved": [
+    {
+     "id": "5edc142f-6eaf-4a84-bd35-6fb7c2f379bb",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5825438499450684
+    },
+    {
+     "id": "10e2299e-fe46-4808-bb1c-488710f131f1",
+     "text": "User: My hometown is called Gemodrar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5949862599372864
+    },
+    {
+     "id": "49c8839c-14d3-4f05-8310-54d036d5489d",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6080942153930664
+    },
+    {
+     "id": "706fd004-4cfe-4a81-805d-57b91517639b",
+     "text": "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+     "score": 0.620847761631012
+    },
+    {
+     "id": "58b7c36b-0aed-47dd-8e00-f1fcf888692d",
+     "text": "User: My usual park is called Vaidrousul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6275937557220459
+    },
+    {
+     "id": "f528e986-91ba-4623-a940-f4624e34823a",
+     "text": "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6306102275848389
+    },
+    {
+     "id": "bcee9f39-f978-49b1-b888-d8951f2d8032",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6308944225311279
+    },
+    {
+     "id": "b0c5fa76-a102-4218-99b5-6a4e3fa1d0e7",
+     "text": "User: My favourite hotel is called Fouzeeki.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6318902969360352
+    },
+    {
+     "id": "5a4c6144-0bef-4317-8f80-99e31d83a851",
+     "text": "User: The traffic was terrible this morning.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6328169703483582
+    },
+    {
+     "id": "cb3b8545-ea26-43c8-b138-b0b70518c4df",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6353697776794434
+    }
+   ],
+   "reply": "You go regularly to your usual park called Vaidrousul and your favorite hotel is called Fouzeeki.",
+   "ts": "2026-11-30T06:29:49.110028+00:00"
+  },
+  {
+   "category": "food",
+   "query": "List everything you remember about my food and drink favourites.",
+   "retrieved": [
+    {
+     "id": "a9adcde5-9da4-45f3-b1fe-4076f501eccf",
+     "text": "User: My favourite breakfast cereal is called Vetaistoul.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5079126954078674
+    },
+    {
+     "id": "2290d197-a438-4e6a-975a-73023addd8ce",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.507929801940918
+    },
+    {
+     "id": "1be6fb52-fd25-4ed1-be6b-63561f9bf466",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.5106334686279297
+    },
+    {
+     "id": "7d399132-1234-4357-b2c4-18db8deece2b",
+     "text": "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+     "score": 0.5106334686279297
+    },
+    {
+     "id": "6166a14e-e2b7-4411-a10e-ef81676e91a0",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.5135582089424133
+    },
+    {
+     "id": "8c75cc2d-dc51-495d-a48b-b63659ae18af",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.5138763189315796
+    },
+    {
+     "id": "194b43b7-04d3-4a8b-bb2a-cdbdfb6d817a",
+     "text": "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+     "score": 0.5138763189315796
+    },
+    {
+     "id": "683b805c-c40a-4822-b81d-adfac067f3e0",
+     "text": "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5229743719100952
+    },
+    {
+     "id": "5edc142f-6eaf-4a84-bd35-6fb7c2f379bb",
+     "text": "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5616319179534912
+    },
+    {
+     "id": "ec5a5886-c181-4d8e-ae2a-4ec5ecd76632",
+     "text": "User: I'm thinking about cooking pasta tonight.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5646113753318787
+    }
+   ],
+   "reply": "Your favourite breakfast cereal is called Vetaistoul, and your favourite cheese is called Brebarai.",
+   "ts": "2026-11-30T06:29:50.039986+00:00"
+  },
+  {
+   "category": "pets",
+   "query": "List everything you remember about my pets.",
+   "retrieved": [
+    {
+     "id": "53cd6890-5b9c-4306-92fa-2f61547102e2",
+     "text": "User: My dog is named Glotreeglel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.49349766969680786
+    },
+    {
+     "id": "eeb56157-0d8b-4068-9567-ff5c7cfcd032",
+     "text": "User: My hamster is named Kosouskou.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5336328744888306
+    },
+    {
+     "id": "465d3ae8-6456-480b-be96-b9e4f6737672",
+     "text": "User: My cat is named Damobreeth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5339410901069641
+    },
+    {
+     "id": "e828f295-602e-4bbb-afa6-3d8635fd37c5",
+     "text": "User: My parrot is named Veemaiko.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5661014318466187
+    },
+    {
+     "id": "43cf1a88-e95f-4607-bb5a-b4024b2180a7",
+     "text": "User: My stepsister's name is Glikroutrox.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5998107194900513
+    },
+    {
+     "id": "49c8839c-14d3-4f05-8310-54d036d5489d",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6050909757614136
+    },
+    {
+     "id": "e85e6ee1-e496-48b5-aa5b-269d4b31fb4a",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.6086874604225159
+    },
+    {
+     "id": "72d0fe77-3e09-4707-845f-0d71adeec411",
+     "text": "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+     "score": 0.6086874604225159
+    },
+    {
+     "id": "bcee9f39-f978-49b1-b888-d8951f2d8032",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6098881363868713
+    },
+    {
+     "id": "75299d2e-1452-4cd7-9f1a-2000ff477f3f",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6163427829742432
+    }
+   ],
+   "reply": "You have a dog named Glotreeglel, a hamster named Kosouskou, a cat named Damobreeth, and a parrot named Veemaiko.",
+   "ts": "2026-11-30T06:29:51.365084+00:00"
+  },
+  {
+   "category": "possessions",
+   "query": "List everything you remember about things I own that I've given names.",
+   "retrieved": [
+    {
+     "id": "81203f0f-6ea4-4423-8d98-965a1c33122c",
+     "text": "User: My grandmother's name is Breebraizo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.47452861070632935
+    },
+    {
+     "id": "10e2299e-fe46-4808-bb1c-488710f131f1",
+     "text": "User: My hometown is called Gemodrar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4813583493232727
+    },
+    {
+     "id": "a92ff0f0-8e0b-48be-8d0a-ff474fe4e8b2",
+     "text": "User: My book club is called Matraiga.\nAssistant: Got it, I'll remember that.",
+     "score": 0.49499642848968506
+    },
+    {
+     "id": "53cd6890-5b9c-4306-92fa-2f61547102e2",
+     "text": "User: My dog is named Glotreeglel.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5062838792800903
+    },
+    {
+     "id": "ae05cb88-1ee5-4151-9086-750ebe03bca6",
+     "text": "User: I named my bicycle Glairivor.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5064687132835388
+    },
+    {
+     "id": "43cf1a88-e95f-4607-bb5a-b4024b2180a7",
+     "text": "User: My stepsister's name is Glikroutrox.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5093041658401489
+    },
+    {
+     "id": "e828f295-602e-4bbb-afa6-3d8635fd37c5",
+     "text": "User: My parrot is named Veemaiko.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5164646506309509
+    },
+    {
+     "id": "49c8839c-14d3-4f05-8310-54d036d5489d",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5180082321166992
+    },
+    {
+     "id": "69319f77-56d0-4c1c-a9c7-cc81d9d8d4af",
+     "text": "User: My mentor's name is Louzatan.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5193251371383667
+    },
+    {
+     "id": "bcee9f39-f978-49b1-b888-d8951f2d8032",
+     "text": "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+     "score": 0.520449161529541
+    }
+   ],
+   "reply": "You have named your dog Glotreeglel, your bicycle Glairivor, and your parrot Veemaiko.",
+   "ts": "2026-11-30T06:29:52.492122+00:00"
+  },
+  {
+   "category": "hobbies",
+   "query": "List everything you remember about my hobbies and groups.",
+   "retrieved": [
+    {
+     "id": "a92ff0f0-8e0b-48be-8d0a-ff474fe4e8b2",
+     "text": "User: My book club is called Matraiga.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5772595405578613
+    },
+    {
+     "id": "dc648eea-9961-4cc6-b743-db75c9e48bd0",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.5902076363563538
+    },
+    {
+     "id": "ce5d61a7-30fb-49ee-9080-0695ab320334",
+     "text": "User: My band is called Gleebrigee.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6049143075942993
+    },
+    {
+     "id": "49c8839c-14d3-4f05-8310-54d036d5489d",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6071064472198486
+    },
+    {
+     "id": "389fb203-2842-4397-9d58-bad57969ffbc",
+     "text": "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+     "score": 0.6132591366767883
+    },
+    {
+     "id": "fdcd4030-d25c-4e3d-bdcd-1f8fe28d8ff1",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.6135686635971069
+    },
+    {
+     "id": "d3a3a9f5-4ec9-41cd-b710-66e9054ecbce",
+     "text": "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+     "score": 0.6135686635971069
+    },
+    {
+     "id": "cb3b8545-ea26-43c8-b138-b0b70518c4df",
+     "text": "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6146752238273621
+    },
+    {
+     "id": "75299d2e-1452-4cd7-9f1a-2000ff477f3f",
+     "text": "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6193817853927612
+    },
+    {
+     "id": "1c9f7404-77ca-4b5e-a0f1-fe8439ef3395",
+     "text": "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+     "score": 0.6197177171707153
+    }
+   ],
+   "reply": "You have a book club called Matraiga, a choir called Douletaith, and a band called Gleebrigee. Your favorite hiking trail is called Matoku.",
+   "ts": "2026-11-30T06:29:53.871785+00:00"
+  },
+  {
+   "category": "relatives",
+   "query": "List everything you remember about my relatives.",
+   "retrieved": [
+    {
+     "id": "81203f0f-6ea4-4423-8d98-965a1c33122c",
+     "text": "User: My grandmother's name is Breebraizo.\nAssistant: Got it, I'll remember that.",
+     "score": 0.4755364656448364
+    },
+    {
+     "id": "a960b053-aa0d-4f72-bad3-d4422a427042",
+     "text": "User: My cousin's name is Plosteglol.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5497483015060425
+    },
+    {
+     "id": "02588ee0-ea40-4aa4-b7d7-e48e0049aa6c",
+     "text": "User: My niece's name is Kubirin.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5660183429718018
+    },
+    {
+     "id": "3d52ebe9-069c-4fb4-9017-e72b5a948e78",
+     "text": "User: My uncle's name is Draplubrin.\nAssistant: Got it, I'll remember that.",
+     "score": 0.571596622467041
+    },
+    {
+     "id": "10e2299e-fe46-4808-bb1c-488710f131f1",
+     "text": "User: My hometown is called Gemodrar.\nAssistant: Got it, I'll remember that.",
+     "score": 0.5794223546981812
+    },
+    {
+     "id": "69319f77-56d0-4c1c-a9c7-cc81d9d8d4af",
+     "text": "User: My mentor's name is Louzatan.\nAssistant: Got it, I'll remember that.",
+     "score": 0.599250316619873
+    },
+    {
+     "id": "43cf1a88-e95f-4607-bb5a-b4024b2180a7",
+     "text": "User: My stepsister's name is Glikroutrox.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6097235679626465
+    },
+    {
+     "id": "49c8839c-14d3-4f05-8310-54d036d5489d",
+     "text": "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6103916168212891
+    },
+    {
+     "id": "c5d0e01d-ec53-4802-bb06-9d4c7504428b",
+     "text": "User: My godfather's name is Zugleeglir.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6229328513145447
+    },
+    {
+     "id": "465d3ae8-6456-480b-be96-b9e4f6737672",
+     "text": "User: My cat is named Damobreeth.\nAssistant: Got it, I'll remember that.",
+     "score": 0.6258593797683716
+    }
+   ],
+   "reply": "Here’s what I remember about your relatives:\n\n- Grandmother: Breebraizo\n- Cousin: Plosteglol\n- Niece: Kubirin\n- Uncle: Draplubrin\n- Stepsister: Glikroutrox\n- Godfather: Zugleeglir",
+   "ts": "2026-11-30T06:29:55.332596+00:00"
+  }
+ ],
+ "store_after_test": [
+  "User: My biggest client is called Plasteeki.\nAssistant: Got it, I'll remember that.",
+  "User: I named my guitar Naidreesee.\nAssistant: Got it, I'll remember that.",
+  "User: My family recipe is called Glaidrupee.\nAssistant: Got it, I'll remember that.",
+  "User: My chess club is called Plodidu.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite cheese is called Brebarai.\nAssistant: Got it, I'll remember that.",
+  "User: My hometown is called Gemodrar.\nAssistant: Got it, I'll remember that.",
+  "User: My pottery studio is called Treeneetai.\nAssistant: Got it, I'll remember that.",
+  "User: My childhood street is called Nonigli.\nAssistant: Got it, I'll remember that.",
+  "User: My goldfish is named Glatragen.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite tea blend is called Leetreezix.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hot sauce is called Boukaizi.\nAssistant: Got it, I'll remember that.",
+  "User: My dog is named Glotreeglel.\nAssistant: Got it, I'll remember that.",
+  "User: My usual bakery is called Zotraitou.\nAssistant: Got it, I'll remember that.",
+  "User: My mentor's name is Louzatan.\nAssistant: Got it, I'll remember that.",
+  "User: My parrot is named Veemaiko.\nAssistant: Got it, I'll remember that.",
+  "User: My usual bookshop is called Glaiteevail.\nAssistant: Got it, I'll remember that.",
+  "User: My choir is called Douletaith.\nAssistant: Got it, I'll remember that.",
+  "User: My uncle's name is Draplubrin.\nAssistant: Got it, I'll remember that.",
+  "User: My usual café is called Fovouto.\nAssistant: Got it, I'll remember that.",
+  "User: My usual park is called Vaidrousul.\nAssistant: Got it, I'll remember that.",
+  "User: I named my laptop Kopoupa.\nAssistant: Got it, I'll remember that.",
+  "User: I named my boat Kroubreetrair.\nAssistant: Got it, I'll remember that.",
+  "User: My cat is named Damobreeth.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hotel is called Fouzeeki.\nAssistant: Got it, I'll remember that.",
+  "User: I named my bicycle Glairivor.\nAssistant: Got it, I'll remember that.",
+  "User: My band is called Gleebrigee.\nAssistant: Got it, I'll remember that.",
+  "User: My honeymoon village is called Plourasi.\nAssistant: Got it, I'll remember that.",
+  "User: My dream city is called Kraitifour.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite hiking trail is called Matoku.\nAssistant: Got it, I'll remember that.",
+  "User: My current project is codenamed Plelouglo.\nAssistant: Got it, I'll remember that.",
+  "User: My cousin's name is Plosteglol.\nAssistant: Got it, I'll remember that.",
+  "User: My stepsister's name is Glikroutrox.\nAssistant: Got it, I'll remember that.",
+  "User: My office building is called Soureelux.\nAssistant: Got it, I'll remember that.",
+  "User: My book club is called Matraiga.\nAssistant: Got it, I'll remember that.",
+  "User: My usual barber is called Taitravux.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite island is called Nebroubree.\nAssistant: Got it, I'll remember that.",
+  "User: My hamster is named Kosouskou.\nAssistant: Got it, I'll remember that.",
+  "User: My manager's name is Kaibreebee.\nAssistant: Got it, I'll remember that.",
+  "User: My team is called Naiplumex.\nAssistant: Got it, I'll remember that.",
+  "User: My tortoise is named Koudrirou.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite breakfast cereal is called Vetaistoul.\nAssistant: Got it, I'll remember that.",
+  "User: My usual gym is called Dreestouboun.\nAssistant: Got it, I'll remember that.",
+  "User: My favourite cocktail is called Zourabouth.\nAssistant: Got it, I'll remember that.",
+  "User: My godfather's name is Zugleeglir.\nAssistant: Got it, I'll remember that.",
+  "User: My niece's name is Kubirin.\nAssistant: Got it, I'll remember that.",
+  "User: I named my car Skaipaifee.\nAssistant: Got it, I'll remember that.",
+  "User: My grandmother's name is Breebraizo.\nAssistant: Got it, I'll remember that.",
+  "User: I named my houseplant Vougloupoun.\nAssistant: Got it, I'll remember that.",
+  "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+  "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+  "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+  "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+  "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+  "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+  "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+  "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+  "User: About my work: what is my manager called?\nAssistant: Your manager's name is Kaibreebee.",
+  "User: About my work: what is my office building called?\nAssistant: Your office building is called Soureelux.",
+  "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+  "User: About my hobbies and groups: what is my pottery studio called?\nAssistant: Your pottery studio is called Treeneetai.",
+  "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+  "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+  "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+  "User: About my hobbies and groups: what is my pottery studio called?\nAssistant: Your pottery studio is called Treeneetai.",
+  "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+  "User: About my work: what is my manager called?\nAssistant: Your manager's name is Kaibreebee.",
+  "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+  "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+  "User: About my work: what is my office building called?\nAssistant: Your office building is called Soureelux.",
+  "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+  "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+  "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+  "User: About my pets: what is my tortoise called?\nAssistant: Your tortoise is named Koudrirou.",
+  "User: About my food and drink favourites: what is my breakfast cereal called?\nAssistant: Your favourite breakfast cereal is called Vetaistoul.",
+  "User: About my hobbies and groups: what is my choir called?\nAssistant: Your choir is called Douletaith.",
+  "User: About my pets: what is my hamster called?\nAssistant: Your hamster is named Kosouskou.",
+  "User: About my hobbies and groups: what is my hiking trail called?\nAssistant: Your favorite hiking trail is called Matoku.",
+  "User: About my pets: what is my cat called?\nAssistant: Your cat is named Damobreeth.",
+  "User: About my food and drink favourites: what is my cheese called?\nAssistant: Your favourite cheese is called Brebarai.",
+  "User: About my work: what is my team called?\nAssistant: Your team is called Naiplumex.",
+  "User: About my work: what is my office building called?\nAssistant: Your office building is called Soureelux.",
+  "User: About my hobbies and groups: what is my pottery studio called?\nAssistant: Your pottery studio is called Treeneetai.",
+  "User: About my food and drink favourites: what is my hot sauce called?\nAssistant: Your favourite hot sauce is called Boukaizi.",
+  "User: About my work: what is my manager called?\nAssistant: Your manager's name is Kaibreebee.",
+  "User: I had a long day today and I'm quite tired.\nAssistant: Got it, I'll remember that.",
+  "User: It rained heavily this afternoon.\nAssistant: Got it, I'll remember that.",
+  "User: I'm thinking about cooking pasta tonight.\nAssistant: Got it, I'll remember that.",
+  "User: The traffic was terrible this morning.\nAssistant: Got it, I'll remember that.",
+  "User: I watched a documentary about volcanoes yesterday.\nAssistant: Got it, I'll remember that.",
+  "User: My phone battery died earlier.\nAssistant: Got it, I'll remember that.",
+  "User: I need to buy new running shoes soon.\nAssistant: Got it, I'll remember that.",
+  "User: The weekend went by really quickly.\nAssistant: Got it, I'll remember that.",
+  "User: I listened to a podcast about astronomy on the train.\nAssistant: Got it, I'll remember that.",
+  "User: I finally cleaned my desk.\nAssistant: Got it, I'll remember that.",
+  "User: I'm trying to drink more water during the day.\nAssistant: Got it, I'll remember that.",
+  "User: The sunset this evening was lovely.\nAssistant: Got it, I'll remember that.",
+  "User: I'm reading a long novel at the moment.\nAssistant: Got it, I'll remember that.",
+  "User: I forgot my umbrella again.\nAssistant: Got it, I'll remember that.",
+  "User: I want to learn to bake bread this winter.\nAssistant: Got it, I'll remember that.",
+  "User: My neighbour was mowing the lawn early today.\nAssistant: Got it, I'll remember that.",
+  "User: I've been sleeping better this week.\nAssistant: Got it, I'll remember that.",
+  "User: I think I should stretch more after walking.\nAssistant: Got it, I'll remember that.",
+  "User: The supermarket was very crowded.\nAssistant: Got it, I'll remember that.",
+  "User: I'm planning to tidy the garage at some point.\nAssistant: Got it, I'll remember that."
+ ],
+ "finished": "2026-11-30T06:29:55.332632+00:00"
+}

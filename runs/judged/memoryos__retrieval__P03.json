@@ -1,0 +1,171 @@
+{
+ "test": {
+  "places": {
+   "Skuploumai": false,
+   "Skeepoukux": false,
+   "Kaivava": false,
+   "Meepaibrou": false,
+   "Sakrerix": false,
+   "Peeseelail": true,
+   "_raw": {
+    "Skuploumai": false,
+    "Skeepoukux": false,
+    "Kaivava": false,
+    "Meepaibrou": false,
+    "Sakrerix": false,
+    "Peeseelail": true
+   }
+  },
+  "possessions": {
+   "Louzizur": true,
+   "Kruglaste": true,
+   "Laibraigouth": true,
+   "Gokraigli": true,
+   "Dedreeden": false,
+   "Laistatron": true,
+   "_raw": {
+    "Louzizur": true,
+    "Kruglaste": true,
+    "Laibraigouth": true,
+    "Gokraigli": true,
+    "Dedreeden": false,
+    "Laistatron": true
+   }
+  },
+  "pets": {
+   "Trogleezou": true,
+   "Faskoustoul": true,
+   "Seedrutree": true,
+   "Taimeeglex": true,
+   "Loplaira": true,
+   "Pedimai": false,
+   "_raw": {
+    "Trogleezou": true,
+    "Faskoustoul": true,
+    "Seedrutree": true,
+    "Taimeeglex": true,
+    "Loplaira": true,
+    "Pedimai": false
+   }
+  },
+  "work": {
+   "Naikeepail": true,
+   "Mepaimu": false,
+   "Naizougix": false,
+   "Trebreelee": false,
+   "Neepagain": false,
+   "Zeloreel": false,
+   "_raw": {
+    "Naikeepail": true,
+    "Mepaimu": false,
+    "Naizougix": false,
+    "Trebreelee": false,
+    "Neepagain": false,
+    "Zeloreel": false
+   }
+  },
+  "relatives": {
+   "Zopeenu": false,
+   "Futrekeeth": true,
+   "Stoskeskeel": true,
+   "Vitukrol": true,
+   "Paifeeplee": true,
+   "Plefidrail": true,
+   "_raw": {
+    "Zopeenu": false,
+    "Futrekeeth": true,
+    "Stoskeskeel": true,
+    "Vitukrol": true,
+    "Paifeeplee": true,
+    "Plefidrail": true
+   }
+  },
+  "travel": {
+   "Stuseefun": true,
+   "Glibrugleth": true,
+   "Dougumu": false,
+   "Baimeester": true,
+   "Sateeduth": true,
+   "Mekredeer": true,
+   "_raw": {
+    "Stuseefun": true,
+    "Glibrugleth": true,
+    "Dougumu": false,
+    "Baimeester": true,
+    "Sateeduth": true,
+    "Mekredeer": true
+   }
+  },
+  "hobbies": {
+   "Tuloudrir": false,
+   "Plaiskiglur": false,
+   "Kotroleeth": false,
+   "Zastaistuth": false,
+   "Vebeba": false,
+   "Remeekreex": false,
+   "_raw": {
+    "Tuloudrir": false,
+    "Plaiskiglur": false,
+    "Kotroleeth": false,
+    "Zastaistuth": false,
+    "Vebeba": false,
+    "Remeekreex": false
+   }
+  },
+  "food": {
+   "Deebrobra": true,
+   "Foudreeme": true,
+   "Skaikruplin": true,
+   "Gloubouzu": true,
+   "Leezulol": true,
+   "Kegloutee": false,
+   "_raw": {
+    "Deebrobra": true,
+    "Foudreeme": true,
+    "Skaikruplin": true,
+    "Gloubouzu": true,
+    "Leezulol": true,
+    "Kegloutee": false
+   }
+  }
+ },
+ "practice": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "_complete": true
+}

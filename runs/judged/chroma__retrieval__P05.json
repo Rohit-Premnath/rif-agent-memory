@@ -1,0 +1,171 @@
+{
+ "test": {
+  "pets": {
+   "Kezopee": true,
+   "Zabrailaix": true,
+   "Garaibrail": true,
+   "Glaifoupail": true,
+   "Plaiskinal": true,
+   "Meedouskoux": true,
+   "_raw": {
+    "Kezopee": true,
+    "Zabrailaix": true,
+    "Garaibrail": true,
+    "Glaifoupail": true,
+    "Plaiskinal": true,
+    "Meedouskoux": true
+   }
+  },
+  "relatives": {
+   "Bromiskeex": true,
+   "Stolilai": true,
+   "Nepleeplol": true,
+   "Murupai": true,
+   "Fetreebrai": true,
+   "Tatrenoux": true,
+   "_raw": {
+    "Bromiskeex": true,
+    "Stolilai": true,
+    "Nepleeplol": true,
+    "Murupai": true,
+    "Fetreebrai": true,
+    "Tatrenoux": true
+   }
+  },
+  "hobbies": {
+   "Skareefar": true,
+   "Noglusur": true,
+   "Glebutro": false,
+   "Vikruna": true,
+   "Dokaipe": false,
+   "Kaifoglouth": false,
+   "_raw": {
+    "Skareefar": true,
+    "Noglusur": true,
+    "Glebutro": false,
+    "Vikruna": true,
+    "Dokaipe": false,
+    "Kaifoglouth": false
+   }
+  },
+  "food": {
+   "Paikoubru": true,
+   "Kaisestor": true,
+   "Sasuste": true,
+   "Treekribroux": true,
+   "Fuplaidrou": true,
+   "Loulodroun": true,
+   "_raw": {
+    "Paikoubru": true,
+    "Kaisestor": true,
+    "Sasuste": true,
+    "Treekribroux": true,
+    "Fuplaidrou": true,
+    "Loulodroun": true
+   }
+  },
+  "possessions": {
+   "Ditata": true,
+   "Ragleplor": true,
+   "Touzeebrol": true,
+   "Stekredril": true,
+   "Detaisku": true,
+   "Stutinee": true,
+   "_raw": {
+    "Ditata": true,
+    "Ragleplor": true,
+    "Touzeebrol": true,
+    "Stekredril": true,
+    "Detaisku": true,
+    "Stutinee": true
+   }
+  },
+  "places": {
+   "Staisifath": true,
+   "Raimoken": true,
+   "Glaiploubral": true,
+   "Glevouva": false,
+   "Skuglareel": false,
+   "Drairizur": true,
+   "_raw": {
+    "Staisifath": true,
+    "Raimoken": true,
+    "Glaiploubral": true,
+    "Glevouva": false,
+    "Skuglareel": false,
+    "Drairizur": true
+   }
+  },
+  "travel": {
+   "Kirugoth": true,
+   "Paiplutri": true,
+   "Voudrouste": false,
+   "Zaglutail": true,
+   "Zeplople": true,
+   "Fifigor": true,
+   "_raw": {
+    "Kirugoth": true,
+    "Paiplutri": true,
+    "Voudrouste": false,
+    "Zaglutail": true,
+    "Zeplople": true,
+    "Fifigor": true
+   }
+  },
+  "work": {
+   "Stoutrimou": false,
+   "Veedridrer": true,
+   "Zevameex": false,
+   "Laigadral": true,
+   "Zurivai": false,
+   "Skesigou": false,
+   "_raw": {
+    "Stoutrimou": false,
+    "Veedridrer": true,
+    "Zevameex": false,
+    "Laigadral": true,
+    "Zurivai": false,
+    "Skesigou": false
+   }
+  }
+ },
+ "practice": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "_complete": true
+}
