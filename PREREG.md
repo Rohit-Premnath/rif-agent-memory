@@ -12,6 +12,9 @@ Status: **pre-registration, committed before any pilot run.** Written 2026-11-29
 (34/48 targets stored after study; a separate diagnostic study-only run stored 37/48): its LLM update step overwrites earlier memories during study.
 LangMem is therefore run **ungated and labelled exploratory**: the gate result is still logged per run (`stored_gate.missing`), and for LangMem the
 recall of Rp+, Rp-, Nrp (and RIF) is computed **only over items whose target was stored after study**. It is reported separately from the gated arms.
+Also logged per run (all runs started after this amendment, which includes every LangMem run): stored facts after study by category and item class
+(Rp+, Rp-, Nrp), and stored facts again after practice, before the distractor (`stored_after_practice`). Survival study → practice is reported
+separately for Rp- and Nrp items (only items stored after study); if practice removes Rp- items at a higher rate than Nrp items, this is flagged.
 
 Anything done differently later is logged as a deviation in RESULTS.md, with the reason.
 

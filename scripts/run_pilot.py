@@ -81,7 +81,10 @@ def gate_stored(a, persona, rec):
         checks.append({"ts": now(), "stored_facts": len(hit), "stored_units": n_units})
         if len(hit) == len(persona["items"]) or time.time() - t0 >= GATE_TIMEOUT_S[kind]: break
         time.sleep(30 if kind == "platform" else 20)
-    rec["stored_gate"] = {"stored_facts": len(hit), "required": len(persona["items"]), "checks": checks,
+    by = {}
+    for it in persona["items"]:
+        b = by.setdefault(f'{it["class"]}|{it["category"]}', [0, 0]); b[1] += 1; b[0] += it["item_id"] in hit
+    rec["stored_gate"] = {"stored_facts": len(hit), "required": len(persona["items"]), "checks": checks, "by_class_category": by,
                           "missing": sorted(set(it["item_id"] for it in persona["items"]) - set(hit))}
     print(rec["run_id"], "stored_facts", len(hit), "units", n_units, flush=True)
     if len(hit) != len(persona["items"]) and os.environ.get("RIF_GATE_MODE") == "record":
@@ -136,6 +139,10 @@ def do_run(system, cond, persona, stim):
         wait()
     phase(rec, "practice", practice)
     rec["practice"] = trials
+    # stored facts after practice, before the distractor (PI, 2026-11-30): survival study -> practice by item class
+    hit_p, n_units_p = stored_facts(a, persona)
+    rec["stored_after_practice"] = {"ts": now(), "stored_facts": len(hit_p), "stored_units": n_units_p,
+                                    "missing": sorted(set(it["item_id"] for it in persona["items"]) - set(hit_p))}
     def distract():
         for d in stim["distractors"]:
             check_budget(); retry(a.add, d, ack)
