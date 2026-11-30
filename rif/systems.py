@@ -10,8 +10,9 @@ SYSTEMS = {
     "memoryos":           ("memoryos", "rif.adapters.memoryos_adapter:MemoryOS", {}),
 }
 
-def make(system, run_id, workdir):
+def make(system, run_id, workdir, **extra):
     import importlib
     _, spec, kw = SYSTEMS[system]
+    kw = {**kw, **{k: v for k, v in extra.items() if v is not None}}
     mod, cls = spec.split(":")
     return getattr(importlib.import_module(mod), cls)(run_id, workdir, **kw)

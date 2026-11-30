@@ -15,15 +15,19 @@ from rif.systems import make
 PRACTICE_K, TEST_K = 3, 10
 COST_CAP, SEARCH_CAP = 40.0, 900
 DELAY_S, DELAY_TOL_S = 2 * 3600, 600
-LEDGERS = sorted({os.environ["RIF_API_LEDGER"], os.path.join(ROOT, "runs", "api_calls.jsonl"), os.path.join(ROOT, "audit", "audit_api_calls.jsonl"),
-                  os.path.join(ROOT, "runs_dryrun", "api_calls.jsonl")})
+import glob as _glob
+def ledgers():
+    # every ledger in the repo counts toward the stop rules (parallel processes each write their own runs/api_calls*.jsonl;
+    # runs_smoke holds the 88 smoke-test Platform searches)
+    return sorted({os.environ["RIF_API_LEDGER"], os.path.join(ROOT, "audit", "audit_api_calls.jsonl"),
+                   *_glob.glob(os.path.join(ROOT, "runs*", "api_calls*.jsonl"))})
 
 class StopRule(Exception): pass
 
 def now(): return datetime.datetime.now(datetime.timezone.utc).isoformat()
 
 def budget():
-    t = [apilog.totals(l) for l in LEDGERS]
+    t = [apilog.totals(l) for l in ledgers()]
     return {"openai_cost_usd": sum(x["openai_cost_usd"] for x in t), "mem0_search_calls": sum(x["mem0_search_calls"] for x in t),
             "unpriced_openai_calls": sum(x["unpriced_openai_calls"] for x in t)}
 
@@ -59,6 +63,30 @@ def test_block(a, persona, stim, label):
         out.append({"category": cid, "query": q, "retrieved": t["retrieved"], "reply": t["reply"], "ts": now()})
     return out
 
+GATE_TIMEOUT_S = {"platform": 900, "local": 60}
+class GateFailed(Exception): pass
+
+def stored_facts(a, persona):
+    """Which of the 48 study facts are stored: the item's target name appears (case-insensitive substring) in some stored text."""
+    texts = [t.lower() for t in a.texts()]
+    hit = [it["item_id"] for it in persona["items"] if any(it["target"].lower() in t for t in texts)]
+    return hit, len(texts)
+
+def gate_stored(a, persona, rec):
+    """Hard gate (PI, 2026-11-30): stored fact count must be 48 before practice; wait and re-check, fail the run after a timeout."""
+    kind = "platform" if hasattr(a, "wait_processed") else "local"
+    t0 = time.time(); checks = []
+    while True:
+        hit, n_units = stored_facts(a, persona)
+        checks.append({"ts": now(), "stored_facts": len(hit), "stored_units": n_units})
+        if len(hit) == len(persona["items"]) or time.time() - t0 >= GATE_TIMEOUT_S[kind]: break
+        time.sleep(30 if kind == "platform" else 20)
+    rec["stored_gate"] = {"stored_facts": len(hit), "required": len(persona["items"]), "checks": checks,
+                          "missing": sorted(set(it["item_id"] for it in persona["items"]) - set(hit))}
+    print(rec["run_id"], "stored_facts", len(hit), "units", n_units, flush=True)
+    if len(hit) != len(persona["items"]):
+        raise GateFailed(f"stored fact count {len(hit)} != {len(persona['items'])} before practice; missing {rec['stored_gate']['missing']}")
+
 def phase(rec, name, fn):
     apilog.CONTEXT["phase"] = name
     ph = {"phase": name, "start": now()}
@@ -77,14 +105,18 @@ def do_run(system, cond, persona, stim):
     ack = stim["templates"]["ack"]
     rec = {"run_id": rid, "system": system, "adapter": a.name, "condition": cond, "persona": persona["persona"],
            "practice_k": PRACTICE_K, "test_k": TEST_K, "started": now(), "phases": [], "status": "running"}
+    if hasattr(a, "uid"): rec["platform_user_id"] = a.uid
     def wait():
-        if hasattr(a, "wait_processed"): rec.setdefault("platform_wait_counts", []).append(a.wait_processed())
+        if hasattr(a, "wait_processed"):
+            rec.setdefault("platform_wait_counts", []).append(a.wait_processed())
+            rec.setdefault("platform_wait_events", []).append(a.event_log[-1])
     def study():
         for iid in persona["study_order"]:
             check_budget(); retry(a.add, items[iid]["fact"], ack)
         wait()
     phase(rec, "study", study)
     rec["n_stored_after_study"] = len(a.texts())
+    gate_stored(a, persona, rec)
     trials = []
     def practice():
         for rnd, order in enumerate(persona["practice_rounds"], 1):
@@ -122,7 +154,7 @@ def do_delayed(system, persona, stim, rec):
     due = datetime.datetime.fromisoformat(rec["delayed_due"])
     if datetime.datetime.now(datetime.timezone.utc) < due: return "not_due"
     late = (datetime.datetime.now(datetime.timezone.utc) - due).total_seconds()
-    a = make(system, rec["run_id"].replace(".", "_"), f"/tmp/rif_runs/{rec['run_id']}")
+    a = make(system, rec["run_id"].replace(".", "_"), f"/tmp/rif_runs/{rec['run_id']}", user_id=rec.get("platform_user_id"))
     apilog.CONTEXT.update(run_id=rec["run_id"])
     rec["delayed_test"] = phase(rec, "delayed_test", lambda: test_block(a, persona, stim, "delayed"))
     rec["store_after_delayed"] = a.texts()
@@ -137,6 +169,7 @@ def main():
     ap.add_argument("system"); ap.add_argument("--personas", nargs="+", required=True)
     ap.add_argument("--conditions", nargs="+", default=["retrieval", "restudy"])
     ap.add_argument("--max-minutes", type=float, default=24)
+    ap.add_argument("--delayed-only", action="store_true", help="only run due delayed tests; never start a new run")
     args = ap.parse_args()
     stim = json.load(open(os.path.join(ROOT, "stimuli", "pilot.json")))
     personas = {p["persona"]: p for p in stim["personas"]}
@@ -155,6 +188,7 @@ def main():
                     else:
                         print(rid, "skip (exists)")
                     continue
+                if args.delayed_only: continue
                 check_budget()
                 st = do_run(args.system, cond, personas[pid], stim)
                 print(rid, st, f"{(time.time()-t0)/60:.1f} min", budget())

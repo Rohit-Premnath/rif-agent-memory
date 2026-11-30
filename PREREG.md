@@ -2,6 +2,12 @@
 
 Status: **pre-registration, committed before any pilot run.** Written 2026-11-29 (UTC) on branch `pilot`, after the Phase-0 audit (AUDIT.md).
 **Amendment 1 (2026-11-30, before any pilot run):** the PI's review decisions were applied (§10): Platform arms on P01–P06; practice k = 3; price table confirmed; Rp- boosting logged; practice k planned as a factor for the main study.
+**Amendment 2 (2026-11-30, after the Platform smoke test, before any pilot run; PI "go" decisions):**
+- **Smoke-test runs are excluded from the analysis.** `runs_smoke/` (P01, retrieval, decay ON and OFF; 88 Platform searches) is kept as an audit record only (`audit/platform_smoke_summary.md`); its 88 searches count toward the 900 cap.
+- **Platform ingestion wait changed** (deviation from §6.1): the smoke test showed the count-only `get_all` settle returned at 32/48 stored on decay ON. The adapter now polls each add's event (`GET /v1/event/<id>/`, not a search) until SUCCEEDED/FAILED, then confirms the `get_all` count is stable. Each Platform run also gets a fresh `user_id` (run id + UTC timestamp) so retries and the smoke runs never share memory.
+- **Hard stored-facts gate before practice** (new): after study, every one of the 48 targets must appear (case-insensitive substring) in the stored texts. If not, re-check (every 30 s for up to 15 min on the Platform; every 20 s for up to 60 s on local systems), then fail the run without continuing. The stored-fact count, stored-unit count and every check are logged per run (`stored_gate`). Failed runs are retried in the next chunk with fresh memory.
+- **Execution:** local systems run in parallel, at most 3 at a time, each in its own process, storage directory and ledger (`runs/api_calls.<system>.jsonl`; the stop rules sum every ledger). The Platform arms run sequentially (decay ON, then decay OFF); the 2-h delayed tests of decay-ON runs are run by a separate watcher process as soon as they fall due, so that they keep the ±10 min window.
+
 Anything done differently later is logged as a deviation in RESULTS.md, with the reason.
 
 ## 1. Question
