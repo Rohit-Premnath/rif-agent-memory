@@ -63,6 +63,13 @@ def _record(request: httpx.Request, response: httpx.Response | None, t0: float, 
     if host.endswith("mem0.ai"):
         p = request.url.path
         rec["mem0_search"] = "/search" in p
+        # Pilot 2: every call the Free-plan quota counts as a "retrieval" (search, get_all = POST /v3/memories/,
+        # list = GET /v1|v2/memories/), and the quota headers Mem0 returns (x-quota-*), when present.
+        rec["mem0_retrieval"] = ("/search" in p) or (request.method == "POST" and p.rstrip("/") == "/v3/memories") or \
+                                (request.method == "GET" and p.rstrip("/") in ("/v1/memories", "/v2/memories"))
+        if response is not None:
+            qh = {k[8:]: v for k, v in response.headers.items() if k.lower().startswith("x-quota-")}
+            if qh: rec["quota"] = qh
     os.makedirs(os.path.dirname(os.path.abspath(LEDGER)), exist_ok=True)
     with _lock, open(LEDGER, "a") as f:
         f.write(json.dumps(rec) + "\n")
@@ -103,7 +110,8 @@ def install():
 
 
 def totals(ledger: str = LEDGER) -> dict:
-    t = {"openai_calls": 0, "openai_cost_usd": 0.0, "unpriced_openai_calls": 0, "mem0_calls": 0, "mem0_search_calls": 0}
+    t = {"openai_calls": 0, "openai_cost_usd": 0.0, "unpriced_openai_calls": 0, "mem0_calls": 0, "mem0_search_calls": 0,
+         "mem0_retrieval_calls": 0}
     if not os.path.exists(ledger):
         return t
     for line in open(ledger):
@@ -117,4 +125,5 @@ def totals(ledger: str = LEDGER) -> dict:
         else:
             t["mem0_calls"] += 1
             t["mem0_search_calls"] += int(bool(r.get("mem0_search")))
+            t["mem0_retrieval_calls"] += int(bool(r.get("mem0_retrieval", r.get("mem0_search"))))
     return t
