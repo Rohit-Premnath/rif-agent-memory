@@ -8,6 +8,11 @@ Status: **pre-registration, committed before any pilot run.** Written 2026-11-29
 - **Hard stored-facts gate before practice** (new): after study, every one of the 48 targets must appear (case-insensitive substring) in the stored texts. If not, re-check (every 30 s for up to 15 min on the Platform; every 20 s for up to 60 s on local systems), then fail the run without continuing. The stored-fact count, stored-unit count and every check are logged per run (`stored_gate`). Failed runs are retried in the next chunk with fresh memory.
 - **Execution:** local systems run in parallel, at most 3 at a time, each in its own process, storage directory and ledger (`runs/api_calls.<system>.jsonl`; the stop rules sum every ledger). The Platform arms run sequentially (decay ON, then decay OFF); the 2-h delayed tests of decay-ON runs are run by a separate watcher process as soon as they fall due, so that they keep the ±10 min window.
 
+**Amendment 3 (2026-11-30, during the pilot, before any analysis; PI decision):** LangMem failed the stored-facts gate on its first run
+(34/48 targets stored after study; a separate diagnostic study-only run stored 37/48): its LLM update step overwrites earlier memories during study.
+LangMem is therefore run **ungated and labelled exploratory**: the gate result is still logged per run (`stored_gate.missing`), and for LangMem the
+recall of Rp+, Rp-, Nrp (and RIF) is computed **only over items whose target was stored after study**. It is reported separately from the gated arms.
+
 Anything done differently later is logged as a deviation in RESULTS.md, with the reason.
 
 ## 1. Question

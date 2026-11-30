@@ -84,6 +84,9 @@ def gate_stored(a, persona, rec):
     rec["stored_gate"] = {"stored_facts": len(hit), "required": len(persona["items"]), "checks": checks,
                           "missing": sorted(set(it["item_id"] for it in persona["items"]) - set(hit))}
     print(rec["run_id"], "stored_facts", len(hit), "units", n_units, flush=True)
+    if len(hit) != len(persona["items"]) and os.environ.get("RIF_GATE_MODE") == "record":
+        rec["stored_gate"]["exempt"] = "PI decision 2026-11-30: LangMem runs ungated (exploratory); RIF scored on items stored after study"
+        return
     if len(hit) != len(persona["items"]):
         raise GateFailed(f"stored fact count {len(hit)} != {len(persona['items'])} before practice; missing {rec['stored_gate']['missing']}")
 
