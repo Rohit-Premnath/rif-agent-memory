@@ -168,3 +168,10 @@ All envs are Python 3.11 venvs built by uv 0.11.32 from the `.lock.txt` files (`
 - Top-k: one k for every system (see PREREG.md), which differs from OSS defaults (Mem0 1.0.11 limit 100, 2.2.1 top_k 20, MemoryOS queue 7). Platform v3 default is 10 (`docs/openapi.json`).
 - Mem0 telemetry disabled (`MEM0_TELEMETRY=False`).
 - Audit API spend: 725 OpenAI calls, $0.074 (ledger `audit/audit_api_calls.jsonl`). Mem0 Platform search calls so far: **0** (only project management endpoints were called).
+
+## Addendum (2026-11-30, during the pilot): Mem0 Platform Free-plan retrieval quota counts `get_all`
+At 07:3x UTC the Platform refused `POST /v3/memories/?page_size=1000` (`get_all`) with HTTP 429:
+"Monthly retrieval limit reached (1000 of 1000)", quota reset 2026-12-29. The API ledger at that point held 624 successful
+`/v3/memories/search/` calls and 377 successful `POST /v3/memories/` (`get_all`) calls: 624 + 377 = 1,001. So the Free-plan
+"retrieval" quota counts list calls as well as searches. `GET /v1/event/<id>/` (15,960 calls), adds and pings did not reach it.
+The pilot's 900-search stop rule counted searches only, so it did not prevent this. Platform runs were stopped at the refusal.
