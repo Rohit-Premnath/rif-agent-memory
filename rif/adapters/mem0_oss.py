@@ -36,6 +36,10 @@ class Mem0OSS(Adapter):
         else:
             r = self.m.search(query, user_id=self.run_id, limit=k)
         return [{"id": x["id"], "text": x["memory"], "score": x.get("score")} for x in r["results"]]
+    def texts(self):
+        vs = self.m.vector_store
+        pts, _ = vs.client.scroll(collection_name=vs.collection_name, limit=100000, with_payload=True, with_vectors=False)
+        return [p.payload.get("data", "") for p in pts]
     def snapshot(self):
         # raw Qdrant payloads (everything Mem0 stores per memory), not the filtered get_all view
         vs = self.m.vector_store

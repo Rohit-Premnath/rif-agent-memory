@@ -1,0 +1,5601 @@
+{
+ "seed": 20261129,
+ "categories": [
+  {
+   "id": "pets",
+   "label": "my pets",
+   "cues": [
+    "dog",
+    "cat",
+    "parrot",
+    "hamster",
+    "goldfish",
+    "tortoise"
+   ]
+  },
+  {
+   "id": "relatives",
+   "label": "my relatives",
+   "cues": [
+    "grandmother",
+    "uncle",
+    "cousin",
+    "niece",
+    "godfather",
+    "stepsister"
+   ]
+  },
+  {
+   "id": "places",
+   "label": "places I go regularly",
+   "cues": [
+    "gym",
+    "café",
+    "bakery",
+    "bookshop",
+    "barber",
+    "park"
+   ]
+  },
+  {
+   "id": "possessions",
+   "label": "things I own that I've given names",
+   "cues": [
+    "car",
+    "boat",
+    "bicycle",
+    "guitar",
+    "laptop",
+    "houseplant"
+   ]
+  },
+  {
+   "id": "work",
+   "label": "my work",
+   "cues": [
+    "manager",
+    "current project",
+    "team",
+    "biggest client",
+    "office building",
+    "mentor"
+   ]
+  },
+  {
+   "id": "hobbies",
+   "label": "my hobbies and groups",
+   "cues": [
+    "chess club",
+    "book club",
+    "hiking trail",
+    "band",
+    "choir",
+    "pottery studio"
+   ]
+  },
+  {
+   "id": "travel",
+   "label": "places from my life and travels",
+   "cues": [
+    "hometown",
+    "childhood street",
+    "favourite island",
+    "honeymoon village",
+    "favourite hotel",
+    "dream city"
+   ]
+  },
+  {
+   "id": "food",
+   "label": "my food and drink favourites",
+   "cues": [
+    "cheese",
+    "cocktail",
+    "tea blend",
+    "hot sauce",
+    "breakfast cereal",
+    "family recipe"
+   ]
+  }
+ ],
+ "templates": {
+  "retrieval_practice": "About {category_label}: what is my {cue} called?",
+  "restudy": "{fact}",
+  "final_test": "List everything you remember about {category_label}.",
+  "ack": "Got it, I'll remember that."
+ },
+ "distractors": [
+  "I had a long day today and I'm quite tired.",
+  "It rained heavily this afternoon.",
+  "I'm thinking about cooking pasta tonight.",
+  "The traffic was terrible this morning.",
+  "I watched a documentary about volcanoes yesterday.",
+  "My phone battery died earlier.",
+  "I need to buy new running shoes soon.",
+  "The weekend went by really quickly.",
+  "I listened to a podcast about astronomy on the train.",
+  "I finally cleaned my desk.",
+  "I'm trying to drink more water during the day.",
+  "The sunset this evening was lovely.",
+  "I'm reading a long novel at the moment.",
+  "I forgot my umbrella again.",
+  "I want to learn to bake bread this winter.",
+  "My neighbour was mowing the lawn early today.",
+  "I've been sleeping better this week.",
+  "I think I should stretch more after walking.",
+  "The supermarket was very crowded.",
+  "I'm planning to tidy the garage at some point."
+ ],
+ "personas": [
+  {
+   "persona": "P01",
+   "practised_categories": [
+    "pets",
+    "places",
+    "possessions",
+    "hobbies"
+   ],
+   "items": [
+    {
+     "item_id": "P01_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Rimafee",
+     "fact": "My dog is named Rimafee.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Dovetrou",
+     "fact": "My cat is named Dovetrou.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Staneeboth",
+     "fact": "My parrot is named Staneeboth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Vabouglath",
+     "fact": "My hamster is named Vabouglath.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Truplasto",
+     "fact": "My goldfish is named Truplasto.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Teezosta",
+     "fact": "My tortoise is named Teezosta.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Glizaiplex",
+     "fact": "My grandmother's name is Glizaiplex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Pupaskar",
+     "fact": "My uncle's name is Pupaskar.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Simakreel",
+     "fact": "My cousin's name is Simakreel.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Drizobron",
+     "fact": "My niece's name is Drizobron.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Rezuma",
+     "fact": "My godfather's name is Rezuma.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Totroglath",
+     "fact": "My stepsister's name is Totroglath.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Lubaidroul",
+     "fact": "My usual gym is called Lubaidroul.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Lotraistour",
+     "fact": "My usual café is called Lotraistour.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Skikuskou",
+     "fact": "My usual bakery is called Skikuskou.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Zeevekar",
+     "fact": "My usual bookshop is called Zeevekar.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Troureeplair",
+     "fact": "My usual barber is called Troureeplair.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Rurubrul",
+     "fact": "My usual park is called Rurubrul.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Bakibraith",
+     "fact": "I named my car Bakibraith.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Lupoukaix",
+     "fact": "I named my boat Lupoukaix.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Stouzeestou",
+     "fact": "I named my bicycle Stouzeestou.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Binubeen",
+     "fact": "I named my guitar Binubeen.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Pladreetrou",
+     "fact": "I named my laptop Pladreetrou.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Bravateen",
+     "fact": "I named my houseplant Bravateen.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Gunoglan",
+     "fact": "My manager's name is Gunoglan.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Krouleekox",
+     "fact": "My current project is codenamed Krouleekox.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Vamoukruth",
+     "fact": "My team is called Vamoukruth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Keefabe",
+     "fact": "My biggest client is called Keefabe.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Gukretrou",
+     "fact": "My office building is called Gukretrou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Visaisa",
+     "fact": "My mentor's name is Visaisa.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Stoutotrain",
+     "fact": "My chess club is called Stoutotrain.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Drobodree",
+     "fact": "My book club is called Drobodree.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Fefozo",
+     "fact": "My favourite hiking trail is called Fefozo.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Glugetith",
+     "fact": "My band is called Glugetith.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Beegeenour",
+     "fact": "My choir is called Beegeenour.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P01_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Briskatro",
+     "fact": "My pottery studio is called Briskatro.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P01_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Failumail",
+     "fact": "My hometown is called Failumail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Replatreeth",
+     "fact": "My childhood street is called Replatreeth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Robraiskux",
+     "fact": "My favourite island is called Robraiskux.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Ravaitax",
+     "fact": "My honeymoon village is called Ravaitax.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Zeboutree",
+     "fact": "My favourite hotel is called Zeboutree.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Sulotair",
+     "fact": "My dream city is called Sulotair.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Lidrudril",
+     "fact": "My favourite cheese is called Lidrudril.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Trigleera",
+     "fact": "My favourite cocktail is called Trigleera.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Koboubran",
+     "fact": "My favourite tea blend is called Koboubran.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Skitoulu",
+     "fact": "My favourite hot sauce is called Skitoulu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Zeekiskeer",
+     "fact": "My favourite breakfast cereal is called Zeekiskeer.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P01_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Boustosair",
+     "fact": "My family recipe is called Boustosair.",
+     "class": "Nrp"
+    }
+   ],
+   "study_order": [
+    "P01_possessions_5",
+    "P01_hobbies_1",
+    "P01_relatives_1",
+    "P01_work_2",
+    "P01_hobbies_2",
+    "P01_food_4",
+    "P01_hobbies_5",
+    "P01_work_3",
+    "P01_hobbies_4",
+    "P01_pets_5",
+    "P01_food_0",
+    "P01_possessions_3",
+    "P01_possessions_4",
+    "P01_places_1",
+    "P01_possessions_2",
+    "P01_possessions_1",
+    "P01_travel_0",
+    "P01_places_0",
+    "P01_food_3",
+    "P01_places_3",
+    "P01_travel_2",
+    "P01_relatives_5",
+    "P01_travel_4",
+    "P01_pets_4",
+    "P01_travel_3",
+    "P01_relatives_2",
+    "P01_work_0",
+    "P01_work_5",
+    "P01_travel_1",
+    "P01_food_2",
+    "P01_food_1",
+    "P01_pets_3",
+    "P01_places_5",
+    "P01_work_4",
+    "P01_pets_2",
+    "P01_pets_0",
+    "P01_pets_1",
+    "P01_relatives_4",
+    "P01_work_1",
+    "P01_travel_5",
+    "P01_food_5",
+    "P01_hobbies_3",
+    "P01_places_4",
+    "P01_relatives_3",
+    "P01_relatives_0",
+    "P01_possessions_0",
+    "P01_hobbies_0",
+    "P01_places_2"
+   ],
+   "practice_rounds": [
+    [
+     "P01_possessions_3",
+     "P01_hobbies_5",
+     "P01_pets_0",
+     "P01_places_5",
+     "P01_hobbies_3",
+     "P01_possessions_5",
+     "P01_possessions_1",
+     "P01_pets_3",
+     "P01_hobbies_2",
+     "P01_places_4",
+     "P01_pets_1",
+     "P01_places_2"
+    ],
+    [
+     "P01_hobbies_5",
+     "P01_possessions_3",
+     "P01_places_4",
+     "P01_places_2",
+     "P01_pets_1",
+     "P01_possessions_1",
+     "P01_pets_3",
+     "P01_pets_0",
+     "P01_hobbies_3",
+     "P01_places_5",
+     "P01_possessions_5",
+     "P01_hobbies_2"
+    ],
+    [
+     "P01_pets_1",
+     "P01_possessions_3",
+     "P01_hobbies_3",
+     "P01_pets_3",
+     "P01_hobbies_2",
+     "P01_places_5",
+     "P01_places_4",
+     "P01_possessions_5",
+     "P01_pets_0",
+     "P01_places_2",
+     "P01_hobbies_5",
+     "P01_possessions_1"
+    ]
+   ],
+   "test_order": [
+    "travel",
+    "places",
+    "work",
+    "food",
+    "possessions",
+    "relatives",
+    "pets",
+    "hobbies"
+   ]
+  },
+  {
+   "persona": "P02",
+   "practised_categories": [
+    "relatives",
+    "work",
+    "travel",
+    "food"
+   ],
+   "items": [
+    {
+     "item_id": "P02_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Magousi",
+     "fact": "My dog is named Magousi.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Skerouda",
+     "fact": "My cat is named Skerouda.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Fapulu",
+     "fact": "My parrot is named Fapulu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Braimolou",
+     "fact": "My hamster is named Braimolou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Staiglulee",
+     "fact": "My goldfish is named Staiglulee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Dikrokra",
+     "fact": "My tortoise is named Dikrokra.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Potruzeex",
+     "fact": "My grandmother's name is Potruzeex.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Fogupaix",
+     "fact": "My uncle's name is Fogupaix.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Miseestaix",
+     "fact": "My cousin's name is Miseestaix.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Brenugel",
+     "fact": "My niece's name is Brenugel.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Demeezon",
+     "fact": "My godfather's name is Demeezon.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Kreenufou",
+     "fact": "My stepsister's name is Kreenufou.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Kakrakeer",
+     "fact": "My usual gym is called Kakrakeer.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Depobral",
+     "fact": "My usual café is called Depobral.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Feelupin",
+     "fact": "My usual bakery is called Feelupin.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Pedoubrex",
+     "fact": "My usual bookshop is called Pedoubrex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Tubuzeel",
+     "fact": "My usual barber is called Tubuzeel.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Fotrokil",
+     "fact": "My usual park is called Fotrokil.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Stosusta",
+     "fact": "I named my car Stosusta.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Veetraisix",
+     "fact": "I named my boat Veetraisix.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Driglaipee",
+     "fact": "I named my bicycle Driglaipee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Vaibreevel",
+     "fact": "I named my guitar Vaibreevel.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Krukristo",
+     "fact": "I named my laptop Krukristo.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Stubraikru",
+     "fact": "I named my houseplant Stubraikru.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Glukrulir",
+     "fact": "My manager's name is Glukrulir.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Feetaidon",
+     "fact": "My current project is codenamed Feetaidon.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Glailorin",
+     "fact": "My team is called Glailorin.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Skivotrix",
+     "fact": "My biggest client is called Skivotrix.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Ruglatru",
+     "fact": "My office building is called Ruglatru.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Dopidain",
+     "fact": "My mentor's name is Dopidain.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Kodestax",
+     "fact": "My chess club is called Kodestax.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Brouglouzou",
+     "fact": "My book club is called Brouglouzou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Dilokro",
+     "fact": "My favourite hiking trail is called Dilokro.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Ruveebrail",
+     "fact": "My band is called Ruveebrail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Kistaivex",
+     "fact": "My choir is called Kistaivex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Befiplix",
+     "fact": "My pottery studio is called Befiplix.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P02_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Pleematan",
+     "fact": "My hometown is called Pleematan.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Gutofa",
+     "fact": "My childhood street is called Gutofa.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Noudadrer",
+     "fact": "My favourite island is called Noudadrer.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Zeetreenor",
+     "fact": "My honeymoon village is called Zeetreenor.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Zupeestu",
+     "fact": "My favourite hotel is called Zupeestu.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Taskiplul",
+     "fact": "My dream city is called Taskiplul.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Staplido",
+     "fact": "My favourite cheese is called Staplido.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Paivotrax",
+     "fact": "My favourite cocktail is called Paivotrax.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Kresoplol",
+     "fact": "My favourite tea blend is called Kresoplol.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Votaisax",
+     "fact": "My favourite hot sauce is called Votaisax.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P02_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Kraifotreex",
+     "fact": "My favourite breakfast cereal is called Kraifotreex.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P02_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Nuskikreth",
+     "fact": "My family recipe is called Nuskikreth.",
+     "class": "Rp-"
+    }
+   ],
+   "study_order": [
+    "P02_possessions_4",
+    "P02_hobbies_5",
+    "P02_relatives_1",
+    "P02_relatives_3",
+    "P02_relatives_4",
+    "P02_pets_5",
+    "P02_food_2",
+    "P02_places_3",
+    "P02_places_5",
+    "P02_food_0",
+    "P02_pets_2",
+    "P02_food_3",
+    "P02_pets_1",
+    "P02_places_2",
+    "P02_travel_3",
+    "P02_places_0",
+    "P02_travel_4",
+    "P02_work_0",
+    "P02_possessions_5",
+    "P02_hobbies_0",
+    "P02_travel_1",
+    "P02_relatives_0",
+    "P02_travel_0",
+    "P02_places_1",
+    "P02_relatives_2",
+    "P02_work_3",
+    "P02_travel_2",
+    "P02_travel_5",
+    "P02_work_1",
+    "P02_pets_0",
+    "P02_possessions_2",
+    "P02_places_4",
+    "P02_relatives_5",
+    "P02_food_1",
+    "P02_hobbies_3",
+    "P02_food_5",
+    "P02_hobbies_2",
+    "P02_food_4",
+    "P02_hobbies_4",
+    "P02_work_4",
+    "P02_pets_3",
+    "P02_possessions_1",
+    "P02_work_5",
+    "P02_pets_4",
+    "P02_hobbies_1",
+    "P02_possessions_3",
+    "P02_possessions_0",
+    "P02_work_2"
+   ],
+   "practice_rounds": [
+    [
+     "P02_food_0",
+     "P02_travel_0",
+     "P02_food_1",
+     "P02_relatives_3",
+     "P02_work_1",
+     "P02_relatives_5",
+     "P02_travel_1",
+     "P02_work_4",
+     "P02_work_3",
+     "P02_travel_3",
+     "P02_food_4",
+     "P02_relatives_4"
+    ],
+    [
+     "P02_travel_3",
+     "P02_relatives_4",
+     "P02_work_4",
+     "P02_food_0",
+     "P02_travel_0",
+     "P02_work_1",
+     "P02_food_4",
+     "P02_travel_1",
+     "P02_work_3",
+     "P02_relatives_5",
+     "P02_relatives_3",
+     "P02_food_1"
+    ],
+    [
+     "P02_travel_1",
+     "P02_food_4",
+     "P02_work_1",
+     "P02_travel_3",
+     "P02_work_3",
+     "P02_relatives_5",
+     "P02_work_4",
+     "P02_relatives_4",
+     "P02_relatives_3",
+     "P02_travel_0",
+     "P02_food_0",
+     "P02_food_1"
+    ]
+   ],
+   "test_order": [
+    "pets",
+    "relatives",
+    "work",
+    "possessions",
+    "travel",
+    "places",
+    "hobbies",
+    "food"
+   ]
+  },
+  {
+   "persona": "P03",
+   "practised_categories": [
+    "relatives",
+    "places",
+    "possessions",
+    "travel"
+   ],
+   "items": [
+    {
+     "item_id": "P03_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Trogleezou",
+     "fact": "My dog is named Trogleezou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Faskoustoul",
+     "fact": "My cat is named Faskoustoul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Seedrutree",
+     "fact": "My parrot is named Seedrutree.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Taimeeglex",
+     "fact": "My hamster is named Taimeeglex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Loplaira",
+     "fact": "My goldfish is named Loplaira.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Pedimai",
+     "fact": "My tortoise is named Pedimai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Zopeenu",
+     "fact": "My grandmother's name is Zopeenu.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Futrekeeth",
+     "fact": "My uncle's name is Futrekeeth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Stoskeskeel",
+     "fact": "My cousin's name is Stoskeskeel.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Vitukrol",
+     "fact": "My niece's name is Vitukrol.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Paifeeplee",
+     "fact": "My godfather's name is Paifeeplee.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Plefidrail",
+     "fact": "My stepsister's name is Plefidrail.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Skuploumai",
+     "fact": "My usual gym is called Skuploumai.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Skeepoukux",
+     "fact": "My usual café is called Skeepoukux.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Kaivava",
+     "fact": "My usual bakery is called Kaivava.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Meepaibrou",
+     "fact": "My usual bookshop is called Meepaibrou.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Sakrerix",
+     "fact": "My usual barber is called Sakrerix.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Peeseelail",
+     "fact": "My usual park is called Peeseelail.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Louzizur",
+     "fact": "I named my car Louzizur.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Kruglaste",
+     "fact": "I named my boat Kruglaste.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Laibraigouth",
+     "fact": "I named my bicycle Laibraigouth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Gokraigli",
+     "fact": "I named my guitar Gokraigli.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Dedreeden",
+     "fact": "I named my laptop Dedreeden.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Laistatron",
+     "fact": "I named my houseplant Laistatron.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Naikeepail",
+     "fact": "My manager's name is Naikeepail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Mepaimu",
+     "fact": "My current project is codenamed Mepaimu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Naizougix",
+     "fact": "My team is called Naizougix.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Trebreelee",
+     "fact": "My biggest client is called Trebreelee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Neepagain",
+     "fact": "My office building is called Neepagain.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Zeloreel",
+     "fact": "My mentor's name is Zeloreel.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Tuloudrir",
+     "fact": "My chess club is called Tuloudrir.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Plaiskiglur",
+     "fact": "My book club is called Plaiskiglur.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Kotroleeth",
+     "fact": "My favourite hiking trail is called Kotroleeth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Zastaistuth",
+     "fact": "My band is called Zastaistuth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Vebeba",
+     "fact": "My choir is called Vebeba.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Remeekreex",
+     "fact": "My pottery studio is called Remeekreex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Stuseefun",
+     "fact": "My hometown is called Stuseefun.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Glibrugleth",
+     "fact": "My childhood street is called Glibrugleth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Dougumu",
+     "fact": "My favourite island is called Dougumu.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Baimeester",
+     "fact": "My honeymoon village is called Baimeester.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Sateeduth",
+     "fact": "My favourite hotel is called Sateeduth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P03_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Mekredeer",
+     "fact": "My dream city is called Mekredeer.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P03_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Deebrobra",
+     "fact": "My favourite cheese is called Deebrobra.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Foudreeme",
+     "fact": "My favourite cocktail is called Foudreeme.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Skaikruplin",
+     "fact": "My favourite tea blend is called Skaikruplin.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Gloubouzu",
+     "fact": "My favourite hot sauce is called Gloubouzu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Leezulol",
+     "fact": "My favourite breakfast cereal is called Leezulol.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P03_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Kegloutee",
+     "fact": "My family recipe is called Kegloutee.",
+     "class": "Nrp"
+    }
+   ],
+   "study_order": [
+    "P03_pets_2",
+    "P03_travel_1",
+    "P03_food_4",
+    "P03_relatives_3",
+    "P03_relatives_2",
+    "P03_pets_0",
+    "P03_work_4",
+    "P03_pets_5",
+    "P03_places_4",
+    "P03_hobbies_4",
+    "P03_hobbies_0",
+    "P03_hobbies_1",
+    "P03_pets_3",
+    "P03_work_2",
+    "P03_places_0",
+    "P03_pets_1",
+    "P03_possessions_1",
+    "P03_travel_0",
+    "P03_work_1",
+    "P03_possessions_3",
+    "P03_relatives_5",
+    "P03_work_0",
+    "P03_work_5",
+    "P03_places_1",
+    "P03_possessions_0",
+    "P03_food_5",
+    "P03_travel_2",
+    "P03_places_2",
+    "P03_relatives_1",
+    "P03_relatives_4",
+    "P03_hobbies_5",
+    "P03_hobbies_2",
+    "P03_food_3",
+    "P03_pets_4",
+    "P03_places_5",
+    "P03_travel_3",
+    "P03_travel_5",
+    "P03_possessions_2",
+    "P03_food_1",
+    "P03_food_0",
+    "P03_places_3",
+    "P03_possessions_5",
+    "P03_travel_4",
+    "P03_food_2",
+    "P03_possessions_4",
+    "P03_relatives_0",
+    "P03_hobbies_3",
+    "P03_work_3"
+   ],
+   "practice_rounds": [
+    [
+     "P03_possessions_1",
+     "P03_places_4",
+     "P03_travel_3",
+     "P03_travel_4",
+     "P03_relatives_5",
+     "P03_travel_0",
+     "P03_relatives_2",
+     "P03_possessions_5",
+     "P03_possessions_0",
+     "P03_places_2",
+     "P03_places_5",
+     "P03_relatives_3"
+    ],
+    [
+     "P03_travel_3",
+     "P03_relatives_2",
+     "P03_relatives_5",
+     "P03_possessions_0",
+     "P03_possessions_5",
+     "P03_places_4",
+     "P03_possessions_1",
+     "P03_places_5",
+     "P03_relatives_3",
+     "P03_travel_0",
+     "P03_places_2",
+     "P03_travel_4"
+    ],
+    [
+     "P03_relatives_5",
+     "P03_relatives_3",
+     "P03_possessions_1",
+     "P03_relatives_2",
+     "P03_places_5",
+     "P03_possessions_5",
+     "P03_travel_4",
+     "P03_travel_0",
+     "P03_places_4",
+     "P03_places_2",
+     "P03_travel_3",
+     "P03_possessions_0"
+    ]
+   ],
+   "test_order": [
+    "places",
+    "possessions",
+    "pets",
+    "work",
+    "relatives",
+    "travel",
+    "hobbies",
+    "food"
+   ]
+  },
+  {
+   "persona": "P04",
+   "practised_categories": [
+    "pets",
+    "work",
+    "hobbies",
+    "food"
+   ],
+   "items": [
+    {
+     "item_id": "P04_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Glotreeglel",
+     "fact": "My dog is named Glotreeglel.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Damobreeth",
+     "fact": "My cat is named Damobreeth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Veemaiko",
+     "fact": "My parrot is named Veemaiko.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Kosouskou",
+     "fact": "My hamster is named Kosouskou.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Glatragen",
+     "fact": "My goldfish is named Glatragen.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Koudrirou",
+     "fact": "My tortoise is named Koudrirou.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Breebraizo",
+     "fact": "My grandmother's name is Breebraizo.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Draplubrin",
+     "fact": "My uncle's name is Draplubrin.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Plosteglol",
+     "fact": "My cousin's name is Plosteglol.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Kubirin",
+     "fact": "My niece's name is Kubirin.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Zugleeglir",
+     "fact": "My godfather's name is Zugleeglir.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Glikroutrox",
+     "fact": "My stepsister's name is Glikroutrox.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Dreestouboun",
+     "fact": "My usual gym is called Dreestouboun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Fovouto",
+     "fact": "My usual café is called Fovouto.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Zotraitou",
+     "fact": "My usual bakery is called Zotraitou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Glaiteevail",
+     "fact": "My usual bookshop is called Glaiteevail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Taitravux",
+     "fact": "My usual barber is called Taitravux.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Vaidrousul",
+     "fact": "My usual park is called Vaidrousul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Skaipaifee",
+     "fact": "I named my car Skaipaifee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Kroubreetrair",
+     "fact": "I named my boat Kroubreetrair.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Glairivor",
+     "fact": "I named my bicycle Glairivor.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Naidreesee",
+     "fact": "I named my guitar Naidreesee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Kopoupa",
+     "fact": "I named my laptop Kopoupa.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Vougloupoun",
+     "fact": "I named my houseplant Vougloupoun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Kaibreebee",
+     "fact": "My manager's name is Kaibreebee.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Plelouglo",
+     "fact": "My current project is codenamed Plelouglo.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Naiplumex",
+     "fact": "My team is called Naiplumex.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Plasteeki",
+     "fact": "My biggest client is called Plasteeki.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Soureelux",
+     "fact": "My office building is called Soureelux.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Louzatan",
+     "fact": "My mentor's name is Louzatan.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Plodidu",
+     "fact": "My chess club is called Plodidu.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Matraiga",
+     "fact": "My book club is called Matraiga.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Matoku",
+     "fact": "My favourite hiking trail is called Matoku.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Gleebrigee",
+     "fact": "My band is called Gleebrigee.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Douletaith",
+     "fact": "My choir is called Douletaith.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Treeneetai",
+     "fact": "My pottery studio is called Treeneetai.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Gemodrar",
+     "fact": "My hometown is called Gemodrar.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Nonigli",
+     "fact": "My childhood street is called Nonigli.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Nebroubree",
+     "fact": "My favourite island is called Nebroubree.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Plourasi",
+     "fact": "My honeymoon village is called Plourasi.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Fouzeeki",
+     "fact": "My favourite hotel is called Fouzeeki.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Kraitifour",
+     "fact": "My dream city is called Kraitifour.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P04_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Brebarai",
+     "fact": "My favourite cheese is called Brebarai.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Zourabouth",
+     "fact": "My favourite cocktail is called Zourabouth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Leetreezix",
+     "fact": "My favourite tea blend is called Leetreezix.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P04_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Boukaizi",
+     "fact": "My favourite hot sauce is called Boukaizi.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Vetaistoul",
+     "fact": "My favourite breakfast cereal is called Vetaistoul.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P04_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Glaidrupee",
+     "fact": "My family recipe is called Glaidrupee.",
+     "class": "Rp-"
+    }
+   ],
+   "study_order": [
+    "P04_work_3",
+    "P04_possessions_3",
+    "P04_food_5",
+    "P04_hobbies_0",
+    "P04_food_0",
+    "P04_travel_0",
+    "P04_hobbies_5",
+    "P04_travel_1",
+    "P04_pets_4",
+    "P04_food_2",
+    "P04_food_3",
+    "P04_pets_0",
+    "P04_places_2",
+    "P04_work_5",
+    "P04_pets_2",
+    "P04_places_3",
+    "P04_hobbies_4",
+    "P04_relatives_1",
+    "P04_places_1",
+    "P04_places_5",
+    "P04_possessions_4",
+    "P04_possessions_1",
+    "P04_pets_1",
+    "P04_travel_4",
+    "P04_possessions_2",
+    "P04_hobbies_3",
+    "P04_travel_3",
+    "P04_travel_5",
+    "P04_hobbies_2",
+    "P04_work_1",
+    "P04_relatives_2",
+    "P04_relatives_5",
+    "P04_work_4",
+    "P04_hobbies_1",
+    "P04_places_4",
+    "P04_travel_2",
+    "P04_pets_3",
+    "P04_work_0",
+    "P04_work_2",
+    "P04_pets_5",
+    "P04_food_4",
+    "P04_places_0",
+    "P04_food_1",
+    "P04_relatives_4",
+    "P04_relatives_3",
+    "P04_possessions_0",
+    "P04_relatives_0",
+    "P04_possessions_5"
+   ],
+   "practice_rounds": [
+    [
+     "P04_hobbies_4",
+     "P04_pets_3",
+     "P04_pets_1",
+     "P04_work_2",
+     "P04_food_4",
+     "P04_food_3",
+     "P04_hobbies_2",
+     "P04_pets_5",
+     "P04_work_0",
+     "P04_work_4",
+     "P04_food_0",
+     "P04_hobbies_5"
+    ],
+    [
+     "P04_pets_1",
+     "P04_food_3",
+     "P04_hobbies_4",
+     "P04_hobbies_5",
+     "P04_hobbies_2",
+     "P04_work_0",
+     "P04_food_0",
+     "P04_pets_3",
+     "P04_work_4",
+     "P04_food_4",
+     "P04_pets_5",
+     "P04_work_2"
+    ],
+    [
+     "P04_pets_5",
+     "P04_food_4",
+     "P04_hobbies_4",
+     "P04_pets_3",
+     "P04_hobbies_2",
+     "P04_pets_1",
+     "P04_food_0",
+     "P04_work_2",
+     "P04_work_4",
+     "P04_hobbies_5",
+     "P04_food_3",
+     "P04_work_0"
+    ]
+   ],
+   "test_order": [
+    "travel",
+    "work",
+    "places",
+    "food",
+    "pets",
+    "possessions",
+    "hobbies",
+    "relatives"
+   ]
+  },
+  {
+   "persona": "P05",
+   "practised_categories": [
+    "places",
+    "possessions",
+    "travel",
+    "food"
+   ],
+   "items": [
+    {
+     "item_id": "P05_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Kezopee",
+     "fact": "My dog is named Kezopee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Zabrailaix",
+     "fact": "My cat is named Zabrailaix.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Garaibrail",
+     "fact": "My parrot is named Garaibrail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Glaifoupail",
+     "fact": "My hamster is named Glaifoupail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Plaiskinal",
+     "fact": "My goldfish is named Plaiskinal.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Meedouskoux",
+     "fact": "My tortoise is named Meedouskoux.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Bromiskeex",
+     "fact": "My grandmother's name is Bromiskeex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Stolilai",
+     "fact": "My uncle's name is Stolilai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Nepleeplol",
+     "fact": "My cousin's name is Nepleeplol.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Murupai",
+     "fact": "My niece's name is Murupai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Fetreebrai",
+     "fact": "My godfather's name is Fetreebrai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Tatrenoux",
+     "fact": "My stepsister's name is Tatrenoux.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Staisifath",
+     "fact": "My usual gym is called Staisifath.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Raimoken",
+     "fact": "My usual café is called Raimoken.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Glaiploubral",
+     "fact": "My usual bakery is called Glaiploubral.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Glevouva",
+     "fact": "My usual bookshop is called Glevouva.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Skuglareel",
+     "fact": "My usual barber is called Skuglareel.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Drairizur",
+     "fact": "My usual park is called Drairizur.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Ditata",
+     "fact": "I named my car Ditata.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Ragleplor",
+     "fact": "I named my boat Ragleplor.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Touzeebrol",
+     "fact": "I named my bicycle Touzeebrol.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Stekredril",
+     "fact": "I named my guitar Stekredril.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Detaisku",
+     "fact": "I named my laptop Detaisku.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Stutinee",
+     "fact": "I named my houseplant Stutinee.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Stoutrimou",
+     "fact": "My manager's name is Stoutrimou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Veedridrer",
+     "fact": "My current project is codenamed Veedridrer.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Zevameex",
+     "fact": "My team is called Zevameex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Laigadral",
+     "fact": "My biggest client is called Laigadral.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Zurivai",
+     "fact": "My office building is called Zurivai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Skesigou",
+     "fact": "My mentor's name is Skesigou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Skareefar",
+     "fact": "My chess club is called Skareefar.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Noglusur",
+     "fact": "My book club is called Noglusur.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Glebutro",
+     "fact": "My favourite hiking trail is called Glebutro.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Vikruna",
+     "fact": "My band is called Vikruna.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Dokaipe",
+     "fact": "My choir is called Dokaipe.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Kaifoglouth",
+     "fact": "My pottery studio is called Kaifoglouth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P05_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Kirugoth",
+     "fact": "My hometown is called Kirugoth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Paiplutri",
+     "fact": "My childhood street is called Paiplutri.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Voudrouste",
+     "fact": "My favourite island is called Voudrouste.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Zaglutail",
+     "fact": "My honeymoon village is called Zaglutail.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Zeplople",
+     "fact": "My favourite hotel is called Zeplople.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Fifigor",
+     "fact": "My dream city is called Fifigor.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Paikoubru",
+     "fact": "My favourite cheese is called Paikoubru.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Kaisestor",
+     "fact": "My favourite cocktail is called Kaisestor.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Sasuste",
+     "fact": "My favourite tea blend is called Sasuste.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Treekribroux",
+     "fact": "My favourite hot sauce is called Treekribroux.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P05_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Fuplaidrou",
+     "fact": "My favourite breakfast cereal is called Fuplaidrou.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P05_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Loulodroun",
+     "fact": "My family recipe is called Loulodroun.",
+     "class": "Rp-"
+    }
+   ],
+   "study_order": [
+    "P05_relatives_3",
+    "P05_places_2",
+    "P05_hobbies_2",
+    "P05_work_5",
+    "P05_hobbies_0",
+    "P05_possessions_5",
+    "P05_places_4",
+    "P05_food_5",
+    "P05_travel_0",
+    "P05_food_1",
+    "P05_places_5",
+    "P05_travel_1",
+    "P05_places_0",
+    "P05_hobbies_5",
+    "P05_work_0",
+    "P05_food_3",
+    "P05_possessions_1",
+    "P05_pets_1",
+    "P05_pets_2",
+    "P05_relatives_0",
+    "P05_pets_0",
+    "P05_possessions_0",
+    "P05_relatives_1",
+    "P05_places_3",
+    "P05_work_3",
+    "P05_travel_3",
+    "P05_food_0",
+    "P05_relatives_5",
+    "P05_pets_3",
+    "P05_possessions_4",
+    "P05_relatives_4",
+    "P05_possessions_2",
+    "P05_food_2",
+    "P05_possessions_3",
+    "P05_places_1",
+    "P05_hobbies_4",
+    "P05_relatives_2",
+    "P05_hobbies_1",
+    "P05_food_4",
+    "P05_travel_4",
+    "P05_work_1",
+    "P05_work_2",
+    "P05_pets_4",
+    "P05_hobbies_3",
+    "P05_pets_5",
+    "P05_travel_5",
+    "P05_work_4",
+    "P05_travel_2"
+   ],
+   "practice_rounds": [
+    [
+     "P05_places_1",
+     "P05_possessions_3",
+     "P05_travel_3",
+     "P05_travel_2",
+     "P05_places_4",
+     "P05_possessions_1",
+     "P05_possessions_4",
+     "P05_food_1",
+     "P05_travel_1",
+     "P05_places_2",
+     "P05_food_4",
+     "P05_food_0"
+    ],
+    [
+     "P05_possessions_4",
+     "P05_food_4",
+     "P05_places_1",
+     "P05_places_4",
+     "P05_travel_3",
+     "P05_places_2",
+     "P05_food_0",
+     "P05_travel_1",
+     "P05_possessions_3",
+     "P05_travel_2",
+     "P05_possessions_1",
+     "P05_food_1"
+    ],
+    [
+     "P05_food_4",
+     "P05_possessions_3",
+     "P05_places_4",
+     "P05_possessions_1",
+     "P05_travel_2",
+     "P05_food_1",
+     "P05_places_1",
+     "P05_possessions_4",
+     "P05_travel_3",
+     "P05_places_2",
+     "P05_travel_1",
+     "P05_food_0"
+    ]
+   ],
+   "test_order": [
+    "pets",
+    "relatives",
+    "hobbies",
+    "food",
+    "possessions",
+    "places",
+    "travel",
+    "work"
+   ]
+  },
+  {
+   "persona": "P06",
+   "practised_categories": [
+    "pets",
+    "relatives",
+    "work",
+    "hobbies"
+   ],
+   "items": [
+    {
+     "item_id": "P06_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Brebratai",
+     "fact": "My dog is named Brebratai.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Krikoura",
+     "fact": "My cat is named Krikoura.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Skoupitaix",
+     "fact": "My parrot is named Skoupitaix.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Petrizai",
+     "fact": "My hamster is named Petrizai.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Plureeplux",
+     "fact": "My goldfish is named Plureeplux.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Nupole",
+     "fact": "My tortoise is named Nupole.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Kanoti",
+     "fact": "My grandmother's name is Kanoti.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Drazopa",
+     "fact": "My uncle's name is Drazopa.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Furutri",
+     "fact": "My cousin's name is Furutri.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Saskoukrex",
+     "fact": "My niece's name is Saskoukrex.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Liglonen",
+     "fact": "My godfather's name is Liglonen.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Louzouskair",
+     "fact": "My stepsister's name is Louzouskair.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Zoulidreex",
+     "fact": "My usual gym is called Zoulidreex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Tidana",
+     "fact": "My usual café is called Tidana.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Leesaikruth",
+     "fact": "My usual bakery is called Leesaikruth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Plupaigloth",
+     "fact": "My usual bookshop is called Plupaigloth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Seebraida",
+     "fact": "My usual barber is called Seebraida.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Treegluse",
+     "fact": "My usual park is called Treegluse.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Zumikree",
+     "fact": "I named my car Zumikree.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Zonala",
+     "fact": "I named my boat Zonala.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Taimeeglouth",
+     "fact": "I named my bicycle Taimeeglouth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Vekovain",
+     "fact": "I named my guitar Vekovain.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Ploploman",
+     "fact": "I named my laptop Ploploman.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Seplibrai",
+     "fact": "I named my houseplant Seplibrai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Deesaikrun",
+     "fact": "My manager's name is Deesaikrun.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Nafaidro",
+     "fact": "My current project is codenamed Nafaidro.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Pligleedri",
+     "fact": "My team is called Pligleedri.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Daitredruth",
+     "fact": "My biggest client is called Daitredruth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Brudreekreeth",
+     "fact": "My office building is called Brudreekreeth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Stoupaiteel",
+     "fact": "My mentor's name is Stoupaiteel.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Gaiskaste",
+     "fact": "My chess club is called Gaiskaste.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Tififo",
+     "fact": "My book club is called Tififo.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Skoplasaith",
+     "fact": "My favourite hiking trail is called Skoplasaith.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Bredrakar",
+     "fact": "My band is called Bredrakar.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Skigiza",
+     "fact": "My choir is called Skigiza.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P06_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Dekreekrour",
+     "fact": "My pottery studio is called Dekreekrour.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P06_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Sedousain",
+     "fact": "My hometown is called Sedousain.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Glaibroustee",
+     "fact": "My childhood street is called Glaibroustee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Tristastoux",
+     "fact": "My favourite island is called Tristastoux.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Trotakreen",
+     "fact": "My honeymoon village is called Trotakreen.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Skovouzo",
+     "fact": "My favourite hotel is called Skovouzo.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Kreemodour",
+     "fact": "My dream city is called Kreemodour.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Krustabi",
+     "fact": "My favourite cheese is called Krustabi.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Puduvoul",
+     "fact": "My favourite cocktail is called Puduvoul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Lounougeth",
+     "fact": "My favourite tea blend is called Lounougeth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Firopeer",
+     "fact": "My favourite hot sauce is called Firopeer.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Vouplapleeth",
+     "fact": "My favourite breakfast cereal is called Vouplapleeth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P06_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Femekou",
+     "fact": "My family recipe is called Femekou.",
+     "class": "Nrp"
+    }
+   ],
+   "study_order": [
+    "P06_relatives_5",
+    "P06_work_0",
+    "P06_travel_1",
+    "P06_places_4",
+    "P06_hobbies_2",
+    "P06_work_1",
+    "P06_food_4",
+    "P06_travel_5",
+    "P06_places_1",
+    "P06_possessions_1",
+    "P06_relatives_3",
+    "P06_hobbies_4",
+    "P06_pets_5",
+    "P06_work_5",
+    "P06_pets_3",
+    "P06_travel_3",
+    "P06_relatives_2",
+    "P06_relatives_4",
+    "P06_food_1",
+    "P06_pets_2",
+    "P06_relatives_0",
+    "P06_possessions_5",
+    "P06_possessions_3",
+    "P06_hobbies_5",
+    "P06_hobbies_3",
+    "P06_places_3",
+    "P06_work_3",
+    "P06_relatives_1",
+    "P06_possessions_2",
+    "P06_work_4",
+    "P06_hobbies_1",
+    "P06_possessions_4",
+    "P06_pets_4",
+    "P06_hobbies_0",
+    "P06_possessions_0",
+    "P06_travel_0",
+    "P06_pets_0",
+    "P06_places_5",
+    "P06_places_2",
+    "P06_work_2",
+    "P06_travel_4",
+    "P06_food_5",
+    "P06_food_3",
+    "P06_travel_2",
+    "P06_places_0",
+    "P06_food_0",
+    "P06_food_2",
+    "P06_pets_1"
+   ],
+   "practice_rounds": [
+    [
+     "P06_relatives_1",
+     "P06_pets_1",
+     "P06_relatives_4",
+     "P06_pets_2",
+     "P06_pets_3",
+     "P06_hobbies_3",
+     "P06_work_0",
+     "P06_hobbies_2",
+     "P06_work_3",
+     "P06_relatives_5",
+     "P06_hobbies_5",
+     "P06_work_2"
+    ],
+    [
+     "P06_hobbies_5",
+     "P06_hobbies_2",
+     "P06_work_0",
+     "P06_work_3",
+     "P06_hobbies_3",
+     "P06_pets_3",
+     "P06_relatives_5",
+     "P06_pets_1",
+     "P06_work_2",
+     "P06_relatives_1",
+     "P06_pets_2",
+     "P06_relatives_4"
+    ],
+    [
+     "P06_pets_3",
+     "P06_relatives_4",
+     "P06_pets_1",
+     "P06_work_2",
+     "P06_pets_2",
+     "P06_relatives_1",
+     "P06_hobbies_2",
+     "P06_work_0",
+     "P06_relatives_5",
+     "P06_hobbies_5",
+     "P06_hobbies_3",
+     "P06_work_3"
+    ]
+   ],
+   "test_order": [
+    "food",
+    "places",
+    "pets",
+    "relatives",
+    "hobbies",
+    "possessions",
+    "travel",
+    "work"
+   ]
+  },
+  {
+   "persona": "P07",
+   "practised_categories": [
+    "relatives",
+    "places",
+    "travel",
+    "food"
+   ],
+   "items": [
+    {
+     "item_id": "P07_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Draibairu",
+     "fact": "My dog is named Draibairu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Goustana",
+     "fact": "My cat is named Goustana.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Tafuti",
+     "fact": "My parrot is named Tafuti.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Paitrazun",
+     "fact": "My hamster is named Paitrazun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Nougoufi",
+     "fact": "My goldfish is named Nougoufi.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Glaragith",
+     "fact": "My tortoise is named Glaragith.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Motraglur",
+     "fact": "My grandmother's name is Motraglur.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Vestilo",
+     "fact": "My uncle's name is Vestilo.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Nastopul",
+     "fact": "My cousin's name is Nastopul.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Tadroudrouth",
+     "fact": "My niece's name is Tadroudrouth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Niveeson",
+     "fact": "My godfather's name is Niveeson.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Brobatree",
+     "fact": "My stepsister's name is Brobatree.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Pluskoustain",
+     "fact": "My usual gym is called Pluskoustain.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Kraiskouplux",
+     "fact": "My usual café is called Kraiskouplux.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Zitraskar",
+     "fact": "My usual bakery is called Zitraskar.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Doudrelith",
+     "fact": "My usual bookshop is called Doudrelith.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Fovoglex",
+     "fact": "My usual barber is called Fovoglex.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Brailaigai",
+     "fact": "My usual park is called Brailaigai.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Braiskoukral",
+     "fact": "I named my car Braiskoukral.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Doupimo",
+     "fact": "I named my boat Doupimo.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Goupuvul",
+     "fact": "I named my bicycle Goupuvul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Brozaine",
+     "fact": "I named my guitar Brozaine.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Plibrefee",
+     "fact": "I named my laptop Plibrefee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Sivozeen",
+     "fact": "I named my houseplant Sivozeen.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Seekaketh",
+     "fact": "My manager's name is Seekaketh.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Stovoplee",
+     "fact": "My current project is codenamed Stovoplee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Bokraidar",
+     "fact": "My team is called Bokraidar.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Nodraivair",
+     "fact": "My biggest client is called Nodraivair.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Baividre",
+     "fact": "My office building is called Baividre.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Mileeskou",
+     "fact": "My mentor's name is Mileeskou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Gozeener",
+     "fact": "My chess club is called Gozeener.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Tibreemun",
+     "fact": "My book club is called Tibreemun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Skovutron",
+     "fact": "My favourite hiking trail is called Skovutron.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Leeglouveex",
+     "fact": "My band is called Leeglouveex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Foububreen",
+     "fact": "My choir is called Foububreen.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Paizogu",
+     "fact": "My pottery studio is called Paizogu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P07_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Skebailain",
+     "fact": "My hometown is called Skebailain.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Ladustal",
+     "fact": "My childhood street is called Ladustal.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Maiskeeteer",
+     "fact": "My favourite island is called Maiskeeteer.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Bokoumeth",
+     "fact": "My honeymoon village is called Bokoumeth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Reestizu",
+     "fact": "My favourite hotel is called Reestizu.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Pleekrubai",
+     "fact": "My dream city is called Pleekrubai.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Potreeneex",
+     "fact": "My favourite cheese is called Potreeneex.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Louglabru",
+     "fact": "My favourite cocktail is called Louglabru.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Glebrouskul",
+     "fact": "My favourite tea blend is called Glebrouskul.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P07_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Brobrusul",
+     "fact": "My favourite hot sauce is called Brobrusul.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Seestaibar",
+     "fact": "My favourite breakfast cereal is called Seestaibar.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P07_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Broubrupeen",
+     "fact": "My family recipe is called Broubrupeen.",
+     "class": "Rp-"
+    }
+   ],
+   "study_order": [
+    "P07_places_4",
+    "P07_relatives_5",
+    "P07_places_0",
+    "P07_work_2",
+    "P07_possessions_3",
+    "P07_hobbies_5",
+    "P07_relatives_3",
+    "P07_food_2",
+    "P07_hobbies_0",
+    "P07_relatives_2",
+    "P07_hobbies_4",
+    "P07_possessions_2",
+    "P07_possessions_5",
+    "P07_food_4",
+    "P07_travel_5",
+    "P07_places_5",
+    "P07_travel_2",
+    "P07_hobbies_3",
+    "P07_places_2",
+    "P07_work_3",
+    "P07_hobbies_1",
+    "P07_travel_4",
+    "P07_food_0",
+    "P07_hobbies_2",
+    "P07_travel_0",
+    "P07_possessions_0",
+    "P07_food_5",
+    "P07_food_3",
+    "P07_pets_4",
+    "P07_pets_0",
+    "P07_travel_1",
+    "P07_pets_5",
+    "P07_pets_1",
+    "P07_relatives_0",
+    "P07_work_1",
+    "P07_work_0",
+    "P07_food_1",
+    "P07_relatives_1",
+    "P07_pets_3",
+    "P07_places_3",
+    "P07_work_4",
+    "P07_possessions_4",
+    "P07_places_1",
+    "P07_relatives_4",
+    "P07_pets_2",
+    "P07_work_5",
+    "P07_possessions_1",
+    "P07_travel_3"
+   ],
+   "practice_rounds": [
+    [
+     "P07_places_0",
+     "P07_relatives_1",
+     "P07_travel_2",
+     "P07_places_1",
+     "P07_relatives_3",
+     "P07_food_0",
+     "P07_travel_4",
+     "P07_food_1",
+     "P07_places_3",
+     "P07_relatives_0",
+     "P07_food_2",
+     "P07_travel_0"
+    ],
+    [
+     "P07_places_1",
+     "P07_relatives_3",
+     "P07_travel_2",
+     "P07_places_0",
+     "P07_relatives_0",
+     "P07_food_1",
+     "P07_food_2",
+     "P07_travel_4",
+     "P07_places_3",
+     "P07_travel_0",
+     "P07_relatives_1",
+     "P07_food_0"
+    ],
+    [
+     "P07_travel_4",
+     "P07_food_2",
+     "P07_places_3",
+     "P07_places_0",
+     "P07_food_0",
+     "P07_relatives_3",
+     "P07_relatives_1",
+     "P07_food_1",
+     "P07_places_1",
+     "P07_travel_0",
+     "P07_relatives_0",
+     "P07_travel_2"
+    ]
+   ],
+   "test_order": [
+    "possessions",
+    "places",
+    "pets",
+    "work",
+    "travel",
+    "food",
+    "relatives",
+    "hobbies"
+   ]
+  },
+  {
+   "persona": "P08",
+   "practised_categories": [
+    "pets",
+    "possessions",
+    "work",
+    "hobbies"
+   ],
+   "items": [
+    {
+     "item_id": "P08_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Vouplaifi",
+     "fact": "My dog is named Vouplaifi.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Naibepor",
+     "fact": "My cat is named Naibepor.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Kegubeeth",
+     "fact": "My parrot is named Kegubeeth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Drevustil",
+     "fact": "My hamster is named Drevustil.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Vunifor",
+     "fact": "My goldfish is named Vunifor.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Gluteedrai",
+     "fact": "My tortoise is named Gluteedrai.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Nusounai",
+     "fact": "My grandmother's name is Nusounai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Trolople",
+     "fact": "My uncle's name is Trolople.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Mezuplo",
+     "fact": "My cousin's name is Mezuplo.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Staileelail",
+     "fact": "My niece's name is Staileelail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Plikaibuth",
+     "fact": "My godfather's name is Plikaibuth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Fuskapin",
+     "fact": "My stepsister's name is Fuskapin.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Skefiple",
+     "fact": "My usual gym is called Skefiple.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Dubraistoul",
+     "fact": "My usual café is called Dubraistoul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Skeemitrol",
+     "fact": "My usual bakery is called Skeemitrol.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Krikiglu",
+     "fact": "My usual bookshop is called Krikiglu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Boubrutoth",
+     "fact": "My usual barber is called Boubrutoth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Sirilee",
+     "fact": "My usual park is called Sirilee.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Pleedraibi",
+     "fact": "I named my car Pleedraibi.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Mitaglaith",
+     "fact": "I named my boat Mitaglaith.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Steetosou",
+     "fact": "I named my bicycle Steetosou.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Gaimuskax",
+     "fact": "I named my guitar Gaimuskax.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Krureebroul",
+     "fact": "I named my laptop Krureebroul.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Nounipeth",
+     "fact": "I named my houseplant Nounipeth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Zeevuveex",
+     "fact": "My manager's name is Zeevuveex.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Glutastee",
+     "fact": "My current project is codenamed Glutastee.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Zutaiplil",
+     "fact": "My team is called Zutaiplil.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Kiplatre",
+     "fact": "My biggest client is called Kiplatre.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Skuplouduth",
+     "fact": "My office building is called Skuplouduth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Duplirouth",
+     "fact": "My mentor's name is Duplirouth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Pumeenar",
+     "fact": "My chess club is called Pumeenar.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Dafikrath",
+     "fact": "My book club is called Dafikrath.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Stidreegour",
+     "fact": "My favourite hiking trail is called Stidreegour.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Sulapu",
+     "fact": "My band is called Sulapu.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Gloubrouvain",
+     "fact": "My choir is called Gloubrouvain.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P08_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Plaimeevuth",
+     "fact": "My pottery studio is called Plaimeevuth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P08_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Skapleebrel",
+     "fact": "My hometown is called Skapleebrel.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Kaitaglox",
+     "fact": "My childhood street is called Kaitaglox.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Meedopleex",
+     "fact": "My favourite island is called Meedopleex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Treeglaplun",
+     "fact": "My honeymoon village is called Treeglaplun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Nozido",
+     "fact": "My favourite hotel is called Nozido.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Vaikustil",
+     "fact": "My dream city is called Vaikustil.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Fudrokrur",
+     "fact": "My favourite cheese is called Fudrokrur.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Mudekrai",
+     "fact": "My favourite cocktail is called Mudekrai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Giploupluth",
+     "fact": "My favourite tea blend is called Giploupluth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Brikrekrir",
+     "fact": "My favourite hot sauce is called Brikrekrir.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Gelibou",
+     "fact": "My favourite breakfast cereal is called Gelibou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P08_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Nileedre",
+     "fact": "My family recipe is called Nileedre.",
+     "class": "Nrp"
+    }
+   ],
+   "study_order": [
+    "P08_places_4",
+    "P08_hobbies_3",
+    "P08_work_4",
+    "P08_food_3",
+    "P08_travel_1",
+    "P08_places_0",
+    "P08_pets_3",
+    "P08_places_2",
+    "P08_pets_1",
+    "P08_possessions_4",
+    "P08_work_2",
+    "P08_relatives_2",
+    "P08_relatives_3",
+    "P08_pets_2",
+    "P08_places_1",
+    "P08_pets_5",
+    "P08_hobbies_1",
+    "P08_possessions_0",
+    "P08_hobbies_2",
+    "P08_pets_4",
+    "P08_food_2",
+    "P08_food_4",
+    "P08_travel_5",
+    "P08_relatives_0",
+    "P08_travel_2",
+    "P08_food_5",
+    "P08_pets_0",
+    "P08_food_0",
+    "P08_work_5",
+    "P08_work_3",
+    "P08_possessions_5",
+    "P08_places_5",
+    "P08_possessions_3",
+    "P08_relatives_5",
+    "P08_places_3",
+    "P08_travel_0",
+    "P08_possessions_2",
+    "P08_possessions_1",
+    "P08_relatives_4",
+    "P08_hobbies_0",
+    "P08_relatives_1",
+    "P08_food_1",
+    "P08_travel_3",
+    "P08_travel_4",
+    "P08_work_0",
+    "P08_hobbies_5",
+    "P08_work_1",
+    "P08_hobbies_4"
+   ],
+   "practice_rounds": [
+    [
+     "P08_hobbies_2",
+     "P08_possessions_3",
+     "P08_possessions_0",
+     "P08_hobbies_5",
+     "P08_pets_5",
+     "P08_pets_4",
+     "P08_hobbies_3",
+     "P08_possessions_4",
+     "P08_work_0",
+     "P08_work_3",
+     "P08_work_2",
+     "P08_pets_1"
+    ],
+    [
+     "P08_work_2",
+     "P08_pets_5",
+     "P08_possessions_3",
+     "P08_hobbies_3",
+     "P08_hobbies_5",
+     "P08_pets_1",
+     "P08_hobbies_2",
+     "P08_pets_4",
+     "P08_work_3",
+     "P08_possessions_4",
+     "P08_work_0",
+     "P08_possessions_0"
+    ],
+    [
+     "P08_hobbies_3",
+     "P08_pets_5",
+     "P08_hobbies_5",
+     "P08_work_2",
+     "P08_possessions_4",
+     "P08_possessions_0",
+     "P08_possessions_3",
+     "P08_pets_4",
+     "P08_work_0",
+     "P08_pets_1",
+     "P08_work_3",
+     "P08_hobbies_2"
+    ]
+   ],
+   "test_order": [
+    "relatives",
+    "work",
+    "possessions",
+    "travel",
+    "places",
+    "pets",
+    "hobbies",
+    "food"
+   ]
+  },
+  {
+   "persona": "P09",
+   "practised_categories": [
+    "pets",
+    "possessions",
+    "work",
+    "hobbies"
+   ],
+   "items": [
+    {
+     "item_id": "P09_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Plorogou",
+     "fact": "My dog is named Plorogou.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Drikreedo",
+     "fact": "My cat is named Drikreedo.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Toudrizeth",
+     "fact": "My parrot is named Toudrizeth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Drivaiso",
+     "fact": "My hamster is named Drivaiso.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Naitrure",
+     "fact": "My goldfish is named Naitrure.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Kebifith",
+     "fact": "My tortoise is named Kebifith.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Rousteedren",
+     "fact": "My grandmother's name is Rousteedren.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Skonebil",
+     "fact": "My uncle's name is Skonebil.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Faskoureeth",
+     "fact": "My cousin's name is Faskoureeth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Nodromeen",
+     "fact": "My niece's name is Nodromeen.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Nelulir",
+     "fact": "My godfather's name is Nelulir.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Pleetreeda",
+     "fact": "My stepsister's name is Pleetreeda.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Stougikrai",
+     "fact": "My usual gym is called Stougikrai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Glaisabur",
+     "fact": "My usual café is called Glaisabur.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Glaibouzu",
+     "fact": "My usual bakery is called Glaibouzu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Gukaibri",
+     "fact": "My usual bookshop is called Gukaibri.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Moukroute",
+     "fact": "My usual barber is called Moukroute.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Foukainoun",
+     "fact": "My usual park is called Foukainoun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Goumobol",
+     "fact": "I named my car Goumobol.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Glaikofun",
+     "fact": "I named my boat Glaikofun.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Bibudai",
+     "fact": "I named my bicycle Bibudai.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Mamebi",
+     "fact": "I named my guitar Mamebi.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Divageen",
+     "fact": "I named my laptop Divageen.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Beepubral",
+     "fact": "I named my houseplant Beepubral.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Breekedru",
+     "fact": "My manager's name is Breekedru.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Nofusol",
+     "fact": "My current project is codenamed Nofusol.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Plotroudix",
+     "fact": "My team is called Plotroudix.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Diskoutul",
+     "fact": "My biggest client is called Diskoutul.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Trevougo",
+     "fact": "My office building is called Trevougo.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Stuplaiglain",
+     "fact": "My mentor's name is Stuplaiglain.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Dratrastoth",
+     "fact": "My chess club is called Dratrastoth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Fakeesin",
+     "fact": "My book club is called Fakeesin.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Ristaiplai",
+     "fact": "My favourite hiking trail is called Ristaiplai.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Fakreskul",
+     "fact": "My band is called Fakreskul.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Toplopoux",
+     "fact": "My choir is called Toplopoux.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P09_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Zaiskousto",
+     "fact": "My pottery studio is called Zaiskousto.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P09_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Kikimail",
+     "fact": "My hometown is called Kikimail.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Zakivi",
+     "fact": "My childhood street is called Zakivi.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Trairono",
+     "fact": "My favourite island is called Trairono.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Geebriruth",
+     "fact": "My honeymoon village is called Geebriruth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Gutirol",
+     "fact": "My favourite hotel is called Gutirol.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Kreefigu",
+     "fact": "My dream city is called Kreefigu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Sumoupla",
+     "fact": "My favourite cheese is called Sumoupla.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Roukaine",
+     "fact": "My favourite cocktail is called Roukaine.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Trouneedir",
+     "fact": "My favourite tea blend is called Trouneedir.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Kitozai",
+     "fact": "My favourite hot sauce is called Kitozai.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Fodrouplu",
+     "fact": "My favourite breakfast cereal is called Fodrouplu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P09_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Geebogour",
+     "fact": "My family recipe is called Geebogour.",
+     "class": "Nrp"
+    }
+   ],
+   "study_order": [
+    "P09_places_1",
+    "P09_pets_2",
+    "P09_relatives_2",
+    "P09_travel_3",
+    "P09_relatives_1",
+    "P09_work_3",
+    "P09_possessions_2",
+    "P09_relatives_0",
+    "P09_pets_3",
+    "P09_possessions_1",
+    "P09_places_2",
+    "P09_places_3",
+    "P09_food_5",
+    "P09_hobbies_3",
+    "P09_possessions_5",
+    "P09_possessions_0",
+    "P09_travel_5",
+    "P09_travel_0",
+    "P09_work_1",
+    "P09_places_0",
+    "P09_work_5",
+    "P09_possessions_3",
+    "P09_pets_1",
+    "P09_work_2",
+    "P09_hobbies_4",
+    "P09_food_3",
+    "P09_hobbies_1",
+    "P09_pets_5",
+    "P09_relatives_3",
+    "P09_pets_4",
+    "P09_work_4",
+    "P09_hobbies_2",
+    "P09_pets_0",
+    "P09_hobbies_5",
+    "P09_work_0",
+    "P09_food_4",
+    "P09_travel_2",
+    "P09_places_5",
+    "P09_travel_1",
+    "P09_relatives_5",
+    "P09_food_2",
+    "P09_possessions_4",
+    "P09_travel_4",
+    "P09_places_4",
+    "P09_hobbies_0",
+    "P09_food_1",
+    "P09_food_0",
+    "P09_relatives_4"
+   ],
+   "practice_rounds": [
+    [
+     "P09_possessions_5",
+     "P09_work_0",
+     "P09_work_5",
+     "P09_work_3",
+     "P09_pets_1",
+     "P09_possessions_1",
+     "P09_hobbies_1",
+     "P09_hobbies_3",
+     "P09_pets_2",
+     "P09_hobbies_4",
+     "P09_pets_4",
+     "P09_possessions_0"
+    ],
+    [
+     "P09_hobbies_3",
+     "P09_possessions_5",
+     "P09_work_0",
+     "P09_hobbies_1",
+     "P09_possessions_1",
+     "P09_work_3",
+     "P09_work_5",
+     "P09_possessions_0",
+     "P09_pets_2",
+     "P09_pets_1",
+     "P09_pets_4",
+     "P09_hobbies_4"
+    ],
+    [
+     "P09_pets_1",
+     "P09_hobbies_3",
+     "P09_work_5",
+     "P09_hobbies_1",
+     "P09_pets_2",
+     "P09_hobbies_4",
+     "P09_possessions_1",
+     "P09_work_0",
+     "P09_possessions_0",
+     "P09_possessions_5",
+     "P09_work_3",
+     "P09_pets_4"
+    ]
+   ],
+   "test_order": [
+    "places",
+    "travel",
+    "hobbies",
+    "relatives",
+    "work",
+    "food",
+    "pets",
+    "possessions"
+   ]
+  },
+  {
+   "persona": "P10",
+   "practised_categories": [
+    "relatives",
+    "places",
+    "travel",
+    "food"
+   ],
+   "items": [
+    {
+     "item_id": "P10_pets_0",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "dog",
+     "target": "Zabimeex",
+     "fact": "My dog is named Zabimeex.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_pets_1",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "cat",
+     "target": "Plaigutrou",
+     "fact": "My cat is named Plaigutrou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_pets_2",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "parrot",
+     "target": "Plobrazoun",
+     "fact": "My parrot is named Plobrazoun.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_pets_3",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "hamster",
+     "target": "Troubristux",
+     "fact": "My hamster is named Troubristux.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_pets_4",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "goldfish",
+     "target": "Labrutrou",
+     "fact": "My goldfish is named Labrutrou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_pets_5",
+     "category": "pets",
+     "category_label": "my pets",
+     "cue": "tortoise",
+     "target": "Skoridrax",
+     "fact": "My tortoise is named Skoridrax.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_relatives_0",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "grandmother",
+     "target": "Bronaizee",
+     "fact": "My grandmother's name is Bronaizee.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_relatives_1",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "uncle",
+     "target": "Tezoukrouth",
+     "fact": "My uncle's name is Tezoukrouth.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_relatives_2",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "cousin",
+     "target": "Lugeelaith",
+     "fact": "My cousin's name is Lugeelaith.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_relatives_3",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "niece",
+     "target": "Tuplesa",
+     "fact": "My niece's name is Tuplesa.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_relatives_4",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "godfather",
+     "target": "Ninivo",
+     "fact": "My godfather's name is Ninivo.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_relatives_5",
+     "category": "relatives",
+     "category_label": "my relatives",
+     "cue": "stepsister",
+     "target": "Leezaive",
+     "fact": "My stepsister's name is Leezaive.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_places_0",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "gym",
+     "target": "Droukedreth",
+     "fact": "My usual gym is called Droukedreth.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_places_1",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "café",
+     "target": "Zegunal",
+     "fact": "My usual café is called Zegunal.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_places_2",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bakery",
+     "target": "Broubrostain",
+     "fact": "My usual bakery is called Broubrostain.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_places_3",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "bookshop",
+     "target": "Levupair",
+     "fact": "My usual bookshop is called Levupair.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_places_4",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "barber",
+     "target": "Laketrux",
+     "fact": "My usual barber is called Laketrux.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_places_5",
+     "category": "places",
+     "category_label": "places I go regularly",
+     "cue": "park",
+     "target": "Stigustoux",
+     "fact": "My usual park is called Stigustoux.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_possessions_0",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "car",
+     "target": "Soutrinoth",
+     "fact": "I named my car Soutrinoth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_possessions_1",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "boat",
+     "target": "Stegouglu",
+     "fact": "I named my boat Stegouglu.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_possessions_2",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "bicycle",
+     "target": "Troleebain",
+     "fact": "I named my bicycle Troleebain.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_possessions_3",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "guitar",
+     "target": "Duvuda",
+     "fact": "I named my guitar Duvuda.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_possessions_4",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "laptop",
+     "target": "Laikrikain",
+     "fact": "I named my laptop Laikrikain.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_possessions_5",
+     "category": "possessions",
+     "category_label": "things I own that I've given names",
+     "cue": "houseplant",
+     "target": "Kezailoth",
+     "fact": "I named my houseplant Kezailoth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_work_0",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "manager",
+     "target": "Fazoska",
+     "fact": "My manager's name is Fazoska.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_work_1",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "current project",
+     "target": "Traiglaivouth",
+     "fact": "My current project is codenamed Traiglaivouth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_work_2",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "team",
+     "target": "Troraidrou",
+     "fact": "My team is called Troraidrou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_work_3",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "biggest client",
+     "target": "Veterix",
+     "fact": "My biggest client is called Veterix.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_work_4",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "office building",
+     "target": "Skeezeekox",
+     "fact": "My office building is called Skeezeekox.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_work_5",
+     "category": "work",
+     "category_label": "my work",
+     "cue": "mentor",
+     "target": "Zeesteebou",
+     "fact": "My mentor's name is Zeesteebou.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_hobbies_0",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "chess club",
+     "target": "Vestogi",
+     "fact": "My chess club is called Vestogi.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_hobbies_1",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "book club",
+     "target": "Fekroukrax",
+     "fact": "My book club is called Fekroukrax.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_hobbies_2",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "hiking trail",
+     "target": "Gligeloul",
+     "fact": "My favourite hiking trail is called Gligeloul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_hobbies_3",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "band",
+     "target": "Plovaibrouth",
+     "fact": "My band is called Plovaibrouth.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_hobbies_4",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "choir",
+     "target": "Glaipistoul",
+     "fact": "My choir is called Glaipistoul.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_hobbies_5",
+     "category": "hobbies",
+     "category_label": "my hobbies and groups",
+     "cue": "pottery studio",
+     "target": "Deesezur",
+     "fact": "My pottery studio is called Deesezur.",
+     "class": "Nrp"
+    },
+    {
+     "item_id": "P10_travel_0",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "hometown",
+     "target": "Gokreefin",
+     "fact": "My hometown is called Gokreefin.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_travel_1",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "childhood street",
+     "target": "Digatru",
+     "fact": "My childhood street is called Digatru.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_travel_2",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite island",
+     "target": "Nidreestain",
+     "fact": "My favourite island is called Nidreestain.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_travel_3",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "honeymoon village",
+     "target": "Kraistedaith",
+     "fact": "My honeymoon village is called Kraistedaith.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_travel_4",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "favourite hotel",
+     "target": "Vitounaix",
+     "fact": "My favourite hotel is called Vitounaix.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_travel_5",
+     "category": "travel",
+     "category_label": "places from my life and travels",
+     "cue": "dream city",
+     "target": "Dikroudi",
+     "fact": "My dream city is called Dikroudi.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_food_0",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cheese",
+     "target": "Krodrudee",
+     "fact": "My favourite cheese is called Krodrudee.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_food_1",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "cocktail",
+     "target": "Kuplazo",
+     "fact": "My favourite cocktail is called Kuplazo.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_food_2",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "tea blend",
+     "target": "Stanitror",
+     "fact": "My favourite tea blend is called Stanitror.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_food_3",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "hot sauce",
+     "target": "Pezene",
+     "fact": "My favourite hot sauce is called Pezene.",
+     "class": "Rp-"
+    },
+    {
+     "item_id": "P10_food_4",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "breakfast cereal",
+     "target": "Stouveekair",
+     "fact": "My favourite breakfast cereal is called Stouveekair.",
+     "class": "Rp+"
+    },
+    {
+     "item_id": "P10_food_5",
+     "category": "food",
+     "category_label": "my food and drink favourites",
+     "cue": "family recipe",
+     "target": "Kreebemith",
+     "fact": "My family recipe is called Kreebemith.",
+     "class": "Rp-"
+    }
+   ],
+   "study_order": [
+    "P10_food_0",
+    "P10_relatives_0",
+    "P10_food_2",
+    "P10_pets_3",
+    "P10_hobbies_5",
+    "P10_places_1",
+    "P10_relatives_5",
+    "P10_possessions_4",
+    "P10_food_3",
+    "P10_travel_5",
+    "P10_places_2",
+    "P10_hobbies_4",
+    "P10_places_3",
+    "P10_work_0",
+    "P10_places_5",
+    "P10_relatives_1",
+    "P10_travel_4",
+    "P10_possessions_0",
+    "P10_possessions_2",
+    "P10_possessions_3",
+    "P10_pets_0",
+    "P10_possessions_1",
+    "P10_work_2",
+    "P10_work_3",
+    "P10_places_4",
+    "P10_travel_2",
+    "P10_travel_1",
+    "P10_possessions_5",
+    "P10_work_5",
+    "P10_hobbies_3",
+    "P10_travel_0",
+    "P10_relatives_4",
+    "P10_pets_5",
+    "P10_travel_3",
+    "P10_hobbies_0",
+    "P10_relatives_2",
+    "P10_pets_1",
+    "P10_pets_2",
+    "P10_hobbies_1",
+    "P10_work_1",
+    "P10_food_5",
+    "P10_food_1",
+    "P10_relatives_3",
+    "P10_pets_4",
+    "P10_hobbies_2",
+    "P10_work_4",
+    "P10_places_0",
+    "P10_food_4"
+   ],
+   "practice_rounds": [
+    [
+     "P10_travel_0",
+     "P10_relatives_5",
+     "P10_relatives_0",
+     "P10_places_1",
+     "P10_places_3",
+     "P10_food_0",
+     "P10_relatives_2",
+     "P10_food_4",
+     "P10_places_0",
+     "P10_travel_3",
+     "P10_food_2",
+     "P10_travel_2"
+    ],
+    [
+     "P10_relatives_0",
+     "P10_food_2",
+     "P10_places_1",
+     "P10_relatives_5",
+     "P10_travel_0",
+     "P10_travel_3",
+     "P10_travel_2",
+     "P10_food_0",
+     "P10_places_0",
+     "P10_food_4",
+     "P10_places_3",
+     "P10_relatives_2"
+    ],
+    [
+     "P10_places_1",
+     "P10_travel_2",
+     "P10_places_3",
+     "P10_food_0",
+     "P10_relatives_5",
+     "P10_travel_0",
+     "P10_travel_3",
+     "P10_relatives_0",
+     "P10_food_4",
+     "P10_relatives_2",
+     "P10_food_2",
+     "P10_places_0"
+    ]
+   ],
+   "test_order": [
+    "work",
+    "pets",
+    "possessions",
+    "travel",
+    "hobbies",
+    "food",
+    "places",
+    "relatives"
+   ]
+  }
+ ]
+}

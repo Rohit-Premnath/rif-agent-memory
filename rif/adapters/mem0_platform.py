@@ -32,6 +32,8 @@ class Mem0Platform(Adapter):
         r = self.c.search(query, filters={"user_id": self.uid}, top_k=k)
         res = r.get("results", r) if isinstance(r, dict) else r
         return [{"id": x["id"], "text": x["memory"], "score": x.get("score")} for x in res]
+    def texts(self):
+        return [x.get("memory", "") for x in self._all()]
     def snapshot(self):
         return {"items": sorted([{k: x.get(k) for k in ("id", "memory", "created_at", "updated_at", "metadata", "categories")}
                                  for x in self._all()], key=lambda x: x["id"])}

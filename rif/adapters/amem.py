@@ -27,6 +27,8 @@ class AMem(Adapter):
         self.m.add_note(content=f"User: {user}\nAssistant: {assistant}")
     def search(self, query, k):
         return [{"id": r["id"], "text": r["content"], "score": r.get("score")} for r in self.m.search(query, k)]
+    def texts(self):
+        return [n.content for n in self.m.memories.values()]
     def snapshot(self):
         notes = sorted([{"id": i, "content": n.content, "context": n.context, "keywords": list(n.keywords),
                          "tags": list(n.tags), "links": list(n.links), "retrieval_count": n.retrieval_count,

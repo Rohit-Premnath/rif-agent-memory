@@ -225,5 +225,8 @@ __marimo__/
 # local
 .venvs/
 runs/tmp/
+/tmp/rif_runs/
 .env
 vendor/
+runs_dryrun/*
+!runs_dryrun/api_calls.jsonl

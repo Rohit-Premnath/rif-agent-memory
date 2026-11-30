@@ -20,6 +20,8 @@ class ChromaControl(Adapter):
     def search(self, query, k):
         r = self.col.query(query_texts=[query], n_results=k, include=["documents", "distances"])
         return [{"id": i, "text": d, "score": 1 - s} for i, d, s in zip(r["ids"][0], r["documents"][0], r["distances"][0])]
+    def texts(self):
+        return self.col.get(include=["documents"])["documents"]
     def snapshot(self):
         g = self.col.get(include=["documents", "metadatas", "embeddings"])
         return {"items": sorted([{"id": i, "text": d, "meta": m, "emb": [round(float(x), 6) for x in e]}

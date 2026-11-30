@@ -27,13 +27,25 @@ class MemoryOS(Adapter):
         self.m.retriever.retrieval_queue_capacity = k
         r = self.m.retriever.retrieve_context(user_query=query, user_id=self.m.user_id)
         out = [{"id": p.get("page_id"), "text": f"User: {p.get('user_input','')}\nAssistant: {p.get('agent_response','')}",
-                "score": None, "src": "mid_term_page"} for p in r["retrieved_pages"]]
+                "score": None, "src": "mid_term_page"} for p in r["retrieved_pages"][:k]]
         out += [{"id": None, "text": kn.get("knowledge", ""), "score": None, "src": "user_knowledge"}
                 for kn in r["retrieved_user_knowledge"]]
         return out
     def context_extra(self):
         return "\n".join(f"User: {qa.get('user_input','')}\nAssistant: {qa.get('agent_response','')}"
                          for qa in self.m.short_term_memory.get_all())
+    def texts(self):
+        # every stored text: short-term turns, mid-term pages, long-term user/assistant knowledge and profile
+        out = []
+        def walk(o):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k in ("user_input", "agent_response", "knowledge", "summary", "profile", "data") and isinstance(v, str): out.append(v)
+                    else: walk(v)
+            elif isinstance(o, list):
+                for v in o: walk(v)
+        walk(self.snapshot()["files"])
+        return out
     def snapshot(self):
         files = {}
         for f in sorted(glob.glob(f"{self.workdir}/memoryos/**/*.json", recursive=True)):

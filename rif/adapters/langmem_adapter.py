@@ -34,6 +34,8 @@ class LangMem(Adapter):
     def search(self, query, k):
         res = self.store.search(self.ns, query=query, limit=k)
         return [{"id": it.key, "text": _text(it.value), "score": it.score} for it in res]
+    def texts(self):
+        return [_text(it.value) for it in self.store.search(self.ns, limit=100000)]
     def snapshot(self):
         res = self.store.search(self.ns, limit=100000)
         return {"items": sorted([{"key": it.key, "value": it.value, "created_at": str(it.created_at),
