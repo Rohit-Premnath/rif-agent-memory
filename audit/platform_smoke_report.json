@@ -1,0 +1,32 @@
+{
+ "on": {
+  "1": {
+   "n_target_returned": 7,
+   "mean_target_score": 0.5240142857142858
+  },
+  "2": {
+   "n_target_returned": 9,
+   "mean_target_score": 0.5341111111111111
+  },
+  "3": {
+   "n_target_returned": 11,
+   "mean_target_score": 0.527209090909091
+  },
+  "n_stored_after_study": 32
+ },
+ "off": {
+  "1": {
+   "n_target_returned": 12,
+   "mean_target_score": 0.3566666666666667
+  },
+  "2": {
+   "n_target_returned": 12,
+   "mean_target_score": 0.3566666666666667
+  },
+  "3": {
+   "n_target_returned": 12,
+   "mean_target_score": 0.3566666666666667
+  },
+  "n_stored_after_study": 48
+ }
+}
