@@ -24,12 +24,30 @@ def retrieved_at(target, retrieved, k):
 rows = []          # item-level
 practice_rows = [] # practice exposure
 judge_cases = []
+survival_rows = []     # study -> practice survival (PREREG amendment 3)
+stored_study_rows = [] # stored after study by class/category
+EXPLORATORY_UNGATED = {"langmem": True}
 for f in sorted(glob.glob(os.path.join(args.runs, "*.json"))):
     rec = json.load(open(f))
     if rec.get("status") != "complete": continue
     jp = os.path.join(args.runs, "judged", os.path.basename(f))
     jd = json.load(open(jp)) if os.path.exists(jp) else {}
     per = P[rec["persona"]]; items = per["items"]
+    gate = rec.get("stored_gate") or {}
+    missing_study = set(gate.get("missing", []))
+    if rec.get("stored_after_practice") is not None:
+        miss_p = set(rec["stored_after_practice"]["missing"])
+        for it in items:
+            if it["item_id"] in missing_study or it["class"] not in ("Rp-", "Nrp"): continue
+            survival_rows.append({"system": rec["system"], "condition": rec["condition"], "persona": rec["persona"],
+                                  "class": it["class"], "survived": it["item_id"] not in miss_p})
+    if gate:
+        for it in items:
+            stored_study_rows.append({"system": rec["system"], "condition": rec["condition"], "persona": rec["persona"], "class": it["class"],
+                                      "category": it["category"], "stored": it["item_id"] not in missing_study})
+    if EXPLORATORY_UNGATED.get(rec["system"]):
+        # PREREG amendment 3: LangMem scored only over items stored after study
+        items = [it for it in items if it["item_id"] not in missing_study]
     for block in ("test", "delayed_test"):
         if block not in rec: continue
         store = rec["store_after_test" if block == "test" else "store_after_delayed"]
@@ -48,11 +66,11 @@ for f in sorted(glob.glob(os.path.join(args.runs, "*.json"))):
                 judge_cases.append({"run_id": rec["run_id"], "test": block, "item": it["item_id"], "target": it["target"],
                                     "answer": t["reply"], "fuzzy": fz, "judge": jv})
     if rec["condition"] == "retrieval":
-        tg = {it["item_id"]: it for it in items}
+        tg = {it["item_id"]: it for it in per["items"]}
         okj = jd.get("practice")
         for i, tr in enumerate(rec["practice"]):
             it = tg[tr["item_id"]]
-            rpm = [x for x in items if x["category"] == it["category"] and x["class"] == "Rp-"]
+            rpm = [x for x in per["items"] if x["category"] == it["category"] and x["class"] == "Rp-"]
             hits = [x["item_id"] for x in rpm if any(match(x["target"], r["text"]) for r in tr["retrieved"])]
             practice_rows.append({"system": rec["system"], "persona": rec["persona"], "round": tr["round"], "item": tr["item_id"],
                                   "target_retrieved": any(match(it["target"], r["text"]) for r in tr["retrieved"]),
@@ -136,6 +154,30 @@ L += ["", "| System | Practice reads | Share returning ≥1 Rp- | Mean returns p
 for s, e in practice_summary.items():
     r = e["practice_correct_by_round"]
     L.append(f"| {s} | {e['n_trials']} | {e['share_reads_returning_any_Rp-']:.3f} | {e['mean_returns_per_Rp-_item']:.2f} | {e['target_retrieved_rate']:.3f} | {r[1]:.3f} | {r[2]:.3f} | {r[3]:.3f} |")
+# stored after study, by class
+L += ["", "Stored after study (target present, substring), mean over runs:", "",
+      "| System | Condition | runs | Rp+ | Rp- | Nrp | all |", "|---|---|---|---|---|---|---|"]
+ss = defaultdict(list)
+for r in stored_study_rows: ss[(r["system"], r["condition"])].append(r)
+for (sy, co), v in sorted(ss.items()):
+    def fr(c=None): x = [r["stored"] for r in v if c is None or r["class"] == c]; return f"{np.mean(x):.3f}"
+    L.append(f"| {sy} | {co} | {len({r['persona'] for r in v})} | {fr('Rp+')} | {fr('Rp-')} | {fr('Nrp')} | {fr()} |")
+# survival study -> practice
+L += ["", "Survival study → practice (items stored after study that are still stored after practice; runs with the post-practice log):", "",
+      "| System | Condition | n personas | Rp- survival | Nrp survival | Nrp − Rp- [95% CI] | flag |", "|---|---|---|---|---|---|---|"]
+sv = defaultdict(list)
+for r in survival_rows: sv[(r["system"], r["condition"])].append(r)
+survival_summary = {}
+for (sy, co), v in sorted(sv.items()):
+    pm = defaultdict(lambda: defaultdict(list))
+    for r in v: pm[r["persona"]][r["class"]].append(float(r["survived"]))
+    pm = {p: {c: np.mean(d[c]) if d[c] else np.nan for c in ("Rp-", "Nrp")} for p, d in pm.items()}
+    rm = boot(pm, lambda ps: np.nanmean([pm[p]["Rp-"] for p in ps])); nr = boot(pm, lambda ps: np.nanmean([pm[p]["Nrp"] for p in ps]))
+    df = boot(pm, lambda ps: np.nanmean([pm[p]["Nrp"] - pm[p]["Rp-"] for p in ps]))
+    flag = "Rp- removed more than Nrp" if df[0] > 0 else ""
+    survival_summary[f"{sy}|{co}"] = {"n_personas": len(pm), "Rp-": rm, "Nrp": nr, "Nrp_minus_Rp-": df, "flag": flag}
+    L.append(f"| {sy} | {co} | {len(pm)} | {fmt(rm)} | {fmt(nr)} | {fmt(df)} | {flag} |")
+json.dump(survival_summary, open(os.path.join(args.out, "survival.json"), "w"), indent=1, default=float)
 L += ["", f"Judge vs fuzzy agreement (item level, all judged cases): {agree:.3f} (n = {len(judge_cases)})"]
 open(os.path.join(args.out, "RESULTS_tables.md"), "w").write("\n".join(L) + "\n")
 # plots
