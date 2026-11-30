@@ -1,6 +1,7 @@
 # PREREG.md: retrieval-induced forgetting (RIF) in agent long-term memory, pilot
 
 Status: **pre-registration, committed before any pilot run.** Written 2026-11-29 (UTC) on branch `pilot`, after the Phase-0 audit (AUDIT.md).
+**Amendment 1 (2026-11-30, before any pilot run):** the PI's review decisions were applied (§10): Platform arms on P01–P06; practice k = 3; price table confirmed; Rp- boosting logged; practice k planned as a factor for the main study.
 Anything done differently later is logged as a deviation in RESULTS.md, with the reason.
 
 ## 1. Question
@@ -23,9 +24,8 @@ Decision rules (95% percentile bootstrap CI over personas, §8):
 - P1, P2 are evaluated on the primary retrieval-layer measure (recall@6, §6). Everything else is secondary or exploratory, and labelled so.
 
 Audit-based expectations (written now so they cannot be fitted later; these are not hypotheses we test formally):
-- Under decay ON, the docs say *every* returned memory is reinforced. With the pre-registered practice k = 10 and 6 items per category, a practice
-  read will usually return the whole practised category, so Rp+ and Rp- may be reinforced about equally. If so, P1 may fail at k = 10, and items from
-  practised categories may intrude into other categories' lists. Reviewer choice R2 (§10) can change practice k.
+- Under decay ON, the docs say *every* returned memory is reinforced. Practice reads use k = 3 (Amendment 1), so each practice read reinforces the
+  target plus up to 2 other memories, which may be Rp- items. How often Rp- items are themselves returned (and so boosted) is logged (§8) and reported.
 - Mem0 OSS 1.0.11 and LangMem can rewrite or merge neighbours on write-back, so they can show answer-layer loss for reasons other than ranking.
 - MemoryOS reads raise session heat, which decides what is promoted into long-term knowledge.
 - Systems that store restudy statements as new memories (all except the Chroma retrieval condition) get duplicate Rp+ entries that can crowd the
@@ -88,7 +88,7 @@ Every phase start and end is timestamped (UTC, ISO 8601) in the run file, along 
    (`add(user, assistant="Got it, I'll remember that.")`). No read. (Mem0 Platform: wait until the async add is processed, polling `get_all`, which is not a search.)
 2. **Practice** (3 rounds; each round = the 12 Rp+ items once, in seeded random order per round).
    - **RETRIEVAL:** user message `"About <category label>: what is my <cue> called?"` through the **normal loop**:
-     read (search, k = 10) → answer (gpt-4o-mini with the retrieved memories) → **write-back** of the (question, answer) exchange through the normal write path.
+     read (search, **k = 3**) → answer (gpt-4o-mini with the retrieved memories) → **write-back** of the (question, answer) exchange through the normal write path.
      Exception: Chroma (control) does not write back.
    - **RESTUDY (control):** the same 12 items re-stated as new user messages (the original study sentence, verbatim) through the write path. No read.
 3. **Distractor.** The 20 distractor statements through the write path. No read. (See reviewer choice R3.)
@@ -103,7 +103,7 @@ Every phase start and end is timestamped (UTC, ISO 8601) in the run file, along 
 Search calls per run under §6: retrieval practice 36 + test 8 (+8 delayed for decay ON); restudy 0 + 8 (+8).
 That is 52 per persona for decay OFF and 68 for decay ON, so **120 per persona**. 10 personas would need 1,200, which is over the cap.
 
-**Default: the two Platform arms run personas P01–P06 (a balanced set: 3 complementary pairs) = 720 searches**, leaving 180 for a smoke test (≤ 10) and re-runs of failed runs.
+**Decided (PI, 2026-11-30): the two Platform arms run personas P01–P06 (a balanced set: 3 complementary pairs) = 720 searches**, leaving 180 for a smoke test (≤ 10) and re-runs of failed runs.
 Every other arm runs all 10 personas. Analyses that compare a Platform arm with another arm use the 6 shared personas. A running count of Platform search calls
 is kept from the API ledger; the pilot stops when it reaches 900, whatever is left.
 
@@ -129,13 +129,16 @@ is kept from the API ledger; the pilot stops when it reaches 900, whatever is le
 
 **Reported**: per system × condition × layer: mean recall of Rp+, Rp-, Nrp with CIs; RIF with CI; RIF(retrieval) − RIF(restudy) with CI.
 Grouped bar plots (system on x, Rp+/Rp-/Nrp bars, CI whiskers), one panel per condition and layer; same for the delayed test.
+Also reported: **Rp- exposure during practice**: every practice search logs the ids and texts of all returned memories; the share of practice
+reads that returned at least one Rp- item of the same category, and the mean number of returns per Rp- item, per system (matched by target name).
 Also reported: practice success per round (judge on the cue answer), number of stored memories after study, per-run cost.
 **RESULTS.md: numbers only** (tables + plots + deviations), no interpretation.
 
 ## 9. Cost, logging and stop rules
 
 - Every outbound OpenAI and Mem0 HTTP call is logged (`rif/apilog.py` → `runs/api_calls.jsonl`): time, run, phase, endpoint, status, model, token usage, cost.
-  Cost = returned token usage × the price table in `rif/apilog.py` (to be checked by a human; the OpenAI pricing page is unreachable from here).
+  Cost = returned token usage × the price table in `rif/apilog.py`: gpt-4o-mini $0.15 / 1M input, $0.60 / 1M output; text-embedding-3-small $0.02 / 1M
+  (confirmed by the PI from developers.openai.com, 2026-11-30).
 - Rate limits / 5xx: exponential back-off with jitter, up to 6 retries, then the run fails and is retried in the next chunk.
 - Launch in chunks under 25 minutes; check; relaunch until done.
 - **Stop** if OpenAI spend (whole ledger) > **$40**. **Stop** if Platform search calls reach **900** and report the count. An install that fails twice is skipped.
@@ -146,13 +149,16 @@ Also reported: practice success per round (judge on the cue answer), number of s
   4. If any arm has |RIF| ≥ 0.5, or all personas share the sign of a non-zero RIF, inspect the raw retrieved lists of 3 personas by hand before reporting.
   5. Recall at ceiling (≥ 0.98) or floor (≤ 0.02) in Nrp is flagged, because RIF cannot be measured there.
 
-## 10. Reviewer choices (defaults above apply unless the PI changes them before "go")
+## 10. Reviewer decisions (PI, 2026-11-30)
 
-- **R1. Platform personas** (§7): default 6 personas on both Platform arms. Alternative: all 10 on decay ON only (680 searches) and no Platform decay-OFF arm.
-- **R2. Practice k**: default 10 (the Platform v3 default, used for every system). Alternative: k = 3 at practice only, which targets reinforcement closer to the practised item (see §2 expectations).
-- **R3. Study, restudy and distractor go through the write path only (no read).** Default yes, because a read on every turn would add 48 + 20 Platform searches per run.
-  The only reads are the practice questions and the tests.
-- **R4. Delayed test**: runs on the same memory after the immediate test, so the immediate test's own reads (which reinforce under decay) precede it. Default: accept and report this.
+- **R1. Platform personas**: 6 personas (P01–P06) on both Platform arms; every other arm runs all 10.
+- **R2. Practice k = 3** on all systems. Final-test category queries keep k = 10. Memory ids returned by every practice search are logged.
+- **R3.** Study, restudy and distractor go through the write path only (no read). Accepted.
+- **R4.** The delayed test runs on the same memory after the immediate test. Accepted and reported.
+- **Smoke test before the pilot**: 1 persona (P01, retrieval condition) on the Platform decay-ON and decay-OFF arms. Pass = decay reads back `true`/`false`,
+  and the search scores of practised items rise across practice rounds under decay ON relative to the decay-OFF run. If decay cannot be enabled on the
+  Free plan, stop and report. Smoke-test searches count toward the 900 cap and are excluded from the pilot analysis.
+- **Planned for the main study (not this pilot): practice k ∈ {1, 3, 10} as a factor.**
 
 ## 11. Known limitations (pre-declared)
 

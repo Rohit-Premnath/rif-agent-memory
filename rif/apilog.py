@@ -5,8 +5,7 @@ OpenAI through the openai SDK, langchain-openai or litellm (all use httpx). Each
 as one JSON line to the ledger (default runs/api_calls.jsonl, override RIF_API_LEDGER).
 
 Cost is computed from the `usage` block the API returns (never estimated) times PRICES below.
-PRICES are USD per 1M tokens as published by OpenAI for these models; the pricing page is not
-reachable from the cloud environment, so the table is recorded here and must be checked by a human.
+PRICES are USD per 1M tokens; confirmed by the PI from developers.openai.com on 2026-11-30.
 
 Keys are never logged: only method, host, path, model, usage, status and timing are written.
 """
