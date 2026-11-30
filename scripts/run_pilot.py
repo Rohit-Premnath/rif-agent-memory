@@ -19,7 +19,7 @@ import glob as _glob
 def ledgers():
     # every ledger in the repo counts toward the stop rules (parallel processes each write their own runs/api_calls*.jsonl;
     # runs_smoke holds the 88 smoke-test Platform searches)
-    return sorted({os.environ["RIF_API_LEDGER"], os.path.join(ROOT, "audit", "audit_api_calls.jsonl"),
+    return sorted({os.path.abspath(os.environ["RIF_API_LEDGER"]), os.path.join(ROOT, "audit", "audit_api_calls.jsonl"),
                    *_glob.glob(os.path.join(ROOT, "runs*", "api_calls*.jsonl"))})
 
 class StopRule(Exception): pass
