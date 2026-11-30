@@ -1,0 +1,14 @@
+{
+ "off": {
+  "key_project": "proj_7RwlqOnNvuxdGRPfM6m0PhW02JO5QCuUfwdkW0IV",
+  "expected_project": "proj_7RwlqOnNvuxdGRPfM6m0PhW02JO5QCuUfwdkW0IV",
+  "decay_readback": false,
+  "ok": true
+ },
+ "on": {
+  "key_project": "proj_i2InFMSS5QVgn4Jxjec8WcVV2fPXbCvsHXUrkbtz",
+  "expected_project": "proj_i2InFMSS5QVgn4Jxjec8WcVV2fPXbCvsHXUrkbtz",
+  "decay_readback": true,
+  "ok": true
+ }
+}
